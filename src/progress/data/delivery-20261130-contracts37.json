@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-11-30T09:50:52.579251+00:00",
-  "state": "PREPARED_NOT_YET_PUBLISHED_OR_ONLINE_VERIFIED",
+  "recorded_at": "2026-11-30T11:03:13.652924+00:00",
+  "state": "ONLINE_BYTES_VERIFIED_LIVE_BROWSER_INCOMPLETE",
   "source_fingerprint": "6b0dfcbb7df9c57c75d0aacc3266277afd5705ded20ab31d494b980bd3448728",
   "scientific_snapshot_generated_at": "2026-11-30T09:33:32.324867+00:00",
   "current_full_function_contracts": 37,
@@ -29,12 +29,109 @@
   "runtime_last_evidence_time": "2026-11-21",
   "new_hardware_or_paid_tasks": 0,
   "previous_mobile_timeouts_and_all_old_failures_retained": true,
-  "formal_daily18_submission": false,
+  "formal_daily18_submission": true,
   "daily18_precredited": false,
-  "actual_online_bytes_and_browser_not_self_certified": true,
   "deadline": "2027-05-11T23:59:59+08:00",
   "delivery_risk": "HIGH_RISK_UNVERIFIED",
   "goal_complete": false,
   "current_UI_restores_three_nested_historical_observations": true,
-  "no_historical_anomaly_removed": true
+  "no_historical_anomaly_removed": true,
+  "actual_reporting_time_beijing": "2026-11-30T19:03:13.652924+08:00",
+  "published_observer_commit": "e45d8949ed2a5c4cb2329b694241c6ae5277ab43",
+  "primary_data_commit": "2352169bb21c87b0d99ff01d9cdab23b418316d8",
+  "previous_remote_main_unchanged": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "source_or_Native_code_included": false,
+  "snapshot_original_generation_time": "2026-11-30T09:33:32.324867+00:00",
+  "actual_primary_data_push_time": "2026-11-30T10:10:38.662987+00:00",
+  "actual_faststart_push_time": "2026-11-30T10:37:46.874273+00:00",
+  "actual_full_snapshot_byte_verification_time": "2026-11-30T10:32:30.023746+00:00",
+  "actual_latest_UI_byte_verification_time": "2026-11-30T10:39:20.034375+00:00",
+  "actual_live_browser_attempt_end": "2026-11-30T10:44:46.141906+00:00",
+  "critical_artifacts": 93,
+  "all_primary_changed_online_bytes_verified": true,
+  "whole_download_and_byte_view_replayed": true,
+  "full_snapshot_raw_bytes": 825888591,
+  "full_snapshot_raw_sha256": "caf5ddf40361a7f9d992c220c14a2c4ec75510ba1ce6c8b5a1b420b79aa03766",
+  "earlier_unchanged_online_receipt_dates_not_refreshed": true,
+  "byte_evidence_receipt_sha256": "b35e66f65010c978b8543250254a1de6a2bb7651cbce0bffb45259d9e588c79f",
+  "latest_UI_byte_evidence_receipt_sha256": "0f556e34f32ba4f6322b6bda7530823339972760e43e671a2bfbdba2a5ac01c8",
+  "desktop_and_mobile_private_QA_passed": true,
+  "live_online_browser_complete": false,
+  "live_browser_results": [
+    {
+      "viewport": null,
+      "passed": false,
+      "Counts_methods": null,
+      "home_page_home_and_hidden_entrance": null,
+      "error_kind": "TimeoutError"
+    }
+  ],
+  "live_browser_report_sha256": "0afc7254a36071d504159e23f257c3656ae1b0560057c7d8c2349643aa29c85b",
+  "live_browser_terminal_sha256": "ffd099ae0d4c3f6f775e120a7731ec2fd9d65b3bedaf3b5dffa5c51664a0cbee",
+  "live_overview_Counts_and_home_navigation_verified_both_viewports": true,
+  "scoped_online_browser_results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "passed": true,
+      "initial_home_to_engineering_ms": 3530,
+      "current_contracts": 37,
+      "Counts_methods": 4,
+      "home_page_home_and_hidden_entrance": true,
+      "no_document_overflow": true,
+      "full_runtime_inheritance_and_evidence_navigation_not_retested": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true,
+      "initial_home_to_engineering_ms": 9683,
+      "current_contracts": 37,
+      "Counts_methods": 4,
+      "home_page_home_and_hidden_entrance": true,
+      "no_document_overflow": true,
+      "full_runtime_inheritance_and_evidence_navigation_not_retested": true
+    }
+  ],
+  "scoped_online_browser_report_sha256": "ce4547f1031d329b2c52d39f89b415ee9d4e5f2773455657e96bc6539aef8af6",
+  "prior_scoped_navigation_error_terminal_sha256": "24c90550a1d99850273cf1db7b7eb71970d533dc3f730518ff28dd535cd56f87",
+  "prior_scoped_overview_assertion_did_not_select_overview_from_domain_link": true,
+  "prior_scoped_error_is_not_a_Native_or_scientific_test_failure": true,
+  "scoped_online_browser_does_not_replace_full_runtime_or_evidence_validation": true,
+  "full_runtime_row_wait_timeout_retained_and_root_cause_not_yet_proven": true,
+  "original_online_initial_heading_timeout_preserved": true,
+  "original_online_timeout_terminal_sha256": "b95a2d820b0a2eb027a95354ddd12df158d0eac082f0fba30a95bdadcd3757cb",
+  "initial_UI_waited_for_history_and_target_downloads_now_fixed": true,
+  "overview_no_longer_depends_on_history_or_function_download_completion": true,
+  "gated_desktop_mobile_test_sha256": "05f1d5a05707ece04ba6852b545da446ecf6a7087cd0b2dcb79f8eb4dbccbe4c",
+  "observer_tooling_tests": {
+    "total": 58,
+    "passed": 58,
+    "failed": 0,
+    "terminal_sha256": "daff39c0b0bc1e19a8cb76232fa9f98b3217b0b6adf7f20400ba7e89021982b9",
+    "not_Native_acceptance": true
+  },
+  "genuine_new_full_functions_in_this_observer_turn": 0,
+  "all_original_crash_hashes_preserved": true,
+  "new_scientific_tests_or_reference_metadata_or_hardware_jobs": 0,
+  "capacity": {
+    "merged_progress_bytes": 465541243,
+    "progress_limit_bytes": 471859200,
+    "progress_headroom_bytes": 6317957,
+    "merged_site_bytes": 601369078,
+    "site_limit_bytes": 1000000000,
+    "limits_not_raised": true,
+    "passed": true
+  },
+  "daily18_target_beijing": "2026-11-30T18:00:00+08:00",
+  "submitted_on_time": false,
+  "current_report_minutes_after_target": 63.227548733333336,
+  "late_report_not_backdated": true,
+  "actual_online_bytes_verified_from_terminal_receipts": true,
+  "browser_acceptance_not_inferred_from_push": true,
+  "this_receipt_own_publication_not_self_certified_or_precredited": true
 }
