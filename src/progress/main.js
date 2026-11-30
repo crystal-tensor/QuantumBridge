@@ -1,6 +1,6 @@
 import { domains, directions } from "../framework/data.js";
 import { resources, engineeringReviewDownload, resourceHref } from "../framework/resources.js?observer=20261119-review";
-import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename } from "./model.js?manifest=bind-20261125";
+import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename } from "./model.js?manifest=counts37-20261130";
 import { verifiedJSON, verifiedEvidence } from "./transport.js?http=no-store-20261128";
 import { scheduleIconLibrary } from "../icon-library.js";
 import { restoreMigrationPool } from "./migration-pool.js?observer=delivery-20261123";
@@ -10,9 +10,11 @@ import { historyIndexReference, historyIndexSpanFormat, restoreHistoryIndex } fr
 const root = document.querySelector("#engineering-app");
 const params = new URLSearchParams(location.search);
 const state = { en: params.get("lang") === "en", tab: params.has("domain") ? "domains" : "overview", dataset: "target", query: "", family: "", module: "", status: "", kind: "", hardware: "", page: 0, evidencePage: 0, domain: params.get("domain") || "" };
-let manifest, history, historyTransport, archiveInfo, datasets = {};
+let manifest, history = null, historyTransport, archiveInfo, datasets = {};
 let evidencePromise, viewGeneration = 0;
 const runtimeDetails = new Map();
+const datasetPromises = new Map();
+let targetLoadError, historyLoadError;
 const t = (zh, en) => state.en ? en : zh;
 const tr = value => value[state.en ? "en" : "zh-CN"];
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -45,14 +47,20 @@ async function loadEvidence() {
 }
 async function loadDataset(id) {
   if (datasets[id]) return datasets[id];
-  const descriptor = manifest.datasets.find(x => x.id === id);
-  datasets[id] = await verifiedDataset(descriptor.browser || descriptor);
-  return datasets[id];
+  if (!datasetPromises.has(id)) {
+    const descriptor = manifest.datasets.find(x => x.id === id);
+    datasetPromises.set(id, verifiedDataset(descriptor.browser || descriptor)
+      .then(rows => { datasets[id] = rows; return rows; })
+      .finally(() => datasetPromises.delete(id)));
+  }
+  return datasetPromises.get(id);
 }
 function bars(counts, total) {
   return `<div class="stack" role="img" aria-label="${esc(statuses.map(s => `${statusNames[s][state.en ? 1 : 0]} ${counts[s] || 0}`).join(", "))}">${statuses.map(s => `<span class="${s}" style="width:${total ? (counts[s] || 0) / total * 100 : 0}%" title="${statusNames[s][state.en ? 1 : 0]}: ${counts[s] || 0}"></span>`).join("")}</div>`;
 }
 function moduleRows() {
+  if (!datasets.target) return targetLoadError ? `<p role="alert">${esc(targetLoadError)}</p>` :
+    `<p class="loading" role="status">${t("正在读取模块清单…", "Loading module register…")}</p>`;
   const groups = aggregate(datasets.target);
   const present = new Set(groups.map(g => g.name));
   const pending = [...new Set(manifest.profiles.flatMap(p => p.packages.map(x => x.name)))].filter(name => !present.has(name)).sort();
@@ -83,7 +91,7 @@ function overview() {
   const acceptanceNote = target.status_counts.implemented ? (manifest.source.dirty ? t("本地冻结合同", "Local frozen contracts") : t("唯一函数计数，不代表 SDK 完成率", "Distinct functions, not SDK completion")) : t("不能据此推断已有功能为零", "Not a claim that no functionality exists");
   return `<section class="metrics"><div><small>${t("目标 API 候选项", "Target API candidates")}</small><strong>${fmt(target.count)}</strong><span>${t("含类、方法与历史导出；待审计去重", "Classes, methods & exports; audit pending")}</span></div><div><small>${t("Native 定义项", "Native definitions")}</small><strong>${fmt(manifest.datasets.find(x => x.id === "native").count)}</strong><span>${manifest.source.python_files} ${t("个 Python 文件（含内部帮助函数）", "Python files (includes internal helpers)")}</span></div><div><small>${t("已按完整合同验收", "Full-contract accepted")}</small><strong>${target.status_counts.implemented || 0}</strong><span>${acceptanceNote}</span></div><div><small>${t("交付硬截止", "Delivery deadline")}</small><strong class="deadline">2027-05-11</strong><span>${t("六个月计划约束，非完成保证", "Six-month constraint, not a guarantee")}</span></div></section>
   <section class="band"><div class="section-heading"><h2>${t("目标模块验收分布", "Target-module acceptance")}</h2><button data-tab="functions">${t("查看逐函数清单", "Open function register")}${ic("arrow-up-right")}</button></div><div class="legend">${statuses.map(s => badge(s)).join("")}</div><div class="module-bars">${moduleRows()}</div></section>
-  <section class="band split"><div><h2>${t("当前阻塞与下一步", "Blockers & next acceptance")}</h2><ol class="blockers"><li>${t(`严格失败台账已登记 ${backlogCount} 项；局部通过不是最终修复验收，详见“测试与真机”。`, `Strict backlog: ${backlogCount} cases; a selected pass is not final resolution. See Tests & hardware.`)}</li><li>${t("TensorFlow 缓存图导数边界正在修复；原始失败、混合求导与资源门禁分别保留，不掩盖失败。", "TensorFlow cached derivative boundaries are under repair; original failures, mixed AD and resource gates remain separately visible.")}</li><li>${t("公共 API 别名、继承方法、动态扩展与 Native 对应关系尚未完成逐函数审核。", "Public aliases, inherited methods, dynamic extensions and Native mappings need per-function audit.")}</li><li>${t("首先封闭验收清单并修复严格失败，然后按模块推进；Studio 最后。", "Close the acceptance register and fix strict failures first, then advance modules. Studio last.")}</li></ol></div><div><h2>${t("快照身份", "Snapshot identity")}</h2><dl><dt>HEAD</dt><dd><code>${manifest.source.head}</code></dd><dt>${t("源码指纹", "Source fingerprint")}</dt><dd><code>${manifest.source.fingerprint}</code></dd><dt>${t("工作区", "Working tree")}</dt><dd>${t(manifest.source.dirty ? "存在未提交核心修改；不等于远端 main" : "核心源码已提交", manifest.source.dirty ? "Uncommitted core changes; not remote main" : "Core source committed")}</dd><dt>${t("解析错误", "Parse errors")}</dt><dd>${manifest.source.parse_errors.length}</dd><dt>${t("历史快照", "Prior snapshots")}</dt><dd>${history.length}</dd></dl></div></section>`;
+  <section class="band split"><div><h2>${t("当前阻塞与下一步", "Blockers & next acceptance")}</h2><ol class="blockers"><li>${t(`严格失败台账已登记 ${backlogCount} 项；局部通过不是最终修复验收，详见“测试与真机”。`, `Strict backlog: ${backlogCount} cases; a selected pass is not final resolution. See Tests & hardware.`)}</li><li>${t("TensorFlow 缓存图导数边界正在修复；原始失败、混合求导与资源门禁分别保留，不掩盖失败。", "TensorFlow cached derivative boundaries are under repair; original failures, mixed AD and resource gates remain separately visible.")}</li><li>${t("公共 API 别名、继承方法、动态扩展与 Native 对应关系尚未完成逐函数审核。", "Public aliases, inherited methods, dynamic extensions and Native mappings need per-function audit.")}</li><li>${t("首先封闭验收清单并修复严格失败，然后按模块推进；Studio 最后。", "Close the acceptance register and fix strict failures first, then advance modules. Studio last.")}</li></ol></div><div><h2>${t("快照身份", "Snapshot identity")}</h2><dl><dt>HEAD</dt><dd><code>${manifest.source.head}</code></dd><dt>${t("源码指纹", "Source fingerprint")}</dt><dd><code>${manifest.source.fingerprint}</code></dd><dt>${t("工作区", "Working tree")}</dt><dd>${t(manifest.source.dirty ? "存在未提交核心修改；不等于远端 main" : "核心源码已提交", manifest.source.dirty ? "Uncommitted core changes; not remote main" : "Core source committed")}</dd><dt>${t("解析错误", "Parse errors")}</dt><dd>${manifest.source.parse_errors.length}</dd><dt>${t("历史快照", "Prior snapshots")}</dt><dd>${history ? fmt(history.length) : historyLoadError ? t("读取失败", "Unavailable") : t("待读取", "Pending")}</dd></dl></div></section>`;
 }
 function functionView() {
   const rows = datasets[state.dataset];
@@ -245,6 +253,18 @@ function milestoneView() {
 async function renderView() {
   const generation = ++viewGeneration, tab = state.tab;
   root.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tab === state.tab)));
+  if (tab === "functions" && !datasets[state.dataset]) {
+    root.setAttribute("aria-busy", "true");
+    root.querySelector("#view").innerHTML = `<p role="status">${t("正在读取函数清单…", "Loading function register…")}</p>`;
+    try { await loadDataset(state.dataset); }
+    catch (error) {
+      if (generation !== viewGeneration) return;
+      root.setAttribute("aria-busy", "false");
+      root.querySelector("#view").innerHTML = `<p role="alert">${esc(error.message)}</p><button class="icon-button" data-retry title="${t("重试加载", "Retry loading")}" aria-label="${t("重试加载", "Retry loading")}">${ic("rotate-cw")}</button>`;
+      icons(); return;
+    }
+    if (generation !== viewGeneration) return;
+  }
   if (["evidence", "plan"].includes(tab) && manifest.deferred_evidence) {
     root.setAttribute("aria-busy", "true");
     root.querySelector("#view").innerHTML = `<p role="status">${t("正在读取完整证据…", "Loading complete evidence…")}</p>`;
@@ -342,13 +362,20 @@ root.addEventListener("change", event => { const field = event.target.dataset.fi
 root.addEventListener("input", event => { if (event.target.id !== "query") return; const selection = event.target.selectionStart; state.query = event.target.value; state.page = 0; renderView(); const input = root.querySelector("#query"); input.focus(); input.setSelectionRange(selection, selection); });
 try {
   manifest = await json(new URL("./data/manifest-browser.json.gz", import.meta.url));
-  const historyURL = new URL("./data/history.json", import.meta.url);
-  const historyWire = await json(historyURL);
-  historyTransport = historyIndexReference(historyWire);
-  history = await restoreHistoryIndex(historyWire, historyURL);
-  try { archiveInfo = archiveDescriptor(await json(new URL("./data/history-archive.json", import.meta.url))); }
-  catch { archiveInfo = null; }
-  await loadDataset("target"); shell();
+  shell();
+  const refreshOverview = () => { if (state.tab === "overview") renderView(); };
+  const targetReady = loadDataset("target").then(() => { targetLoadError = undefined; refreshOverview(); })
+    .catch(error => { targetLoadError = error.message; refreshOverview(); });
+  const historyReady = (async () => {
+    const historyURL = new URL("./data/history.json", import.meta.url);
+    const historyWire = await json(historyURL);
+    historyTransport = historyIndexReference(historyWire);
+    history = await restoreHistoryIndex(historyWire, historyURL);
+    try { archiveInfo = archiveDescriptor(await json(new URL("./data/history-archive.json", import.meta.url))); }
+    catch { archiveInfo = null; }
+    refreshOverview();
+  })().catch(error => { historyLoadError = error.message; refreshOverview(); });
+  void Promise.allSettled([targetReady, historyReady]);
   setInterval(() => { const stale = isStale(manifest.generated_at); if (stale && !root.querySelector(".snapshot .stale")) shell(); }, 60000);
 } catch (error) {
   root.setAttribute("aria-busy", "false"); root.innerHTML = `<main><h1>${t("工程快照暂不可用", "Engineering snapshot unavailable")}</h1><p>${esc(error.message)}</p><a href="./framework.html">${t("返回首页", "Return home")}</a></main>`;
