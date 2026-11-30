@@ -132,10 +132,34 @@ export function currentVerification(manifest) {
       Array.isArray(value.profiles.find(row => row.profile === profile)?.current_selected_unique_failure_ids)));
   const failureIds = profile => Object.hasOwn(profile || {}, "current_selected_unique_failure_ids") ?
     profile.current_selected_unique_failure_ids : profile?.current_selected_unique_native_failure_ids;
+  const workerProfiles = [];
+  if (!Array.isArray(reviewBatch?.profiles) && Array.isArray(reviewBatch?.workers)) {
+    const declared = reviewBatch.current_selected_strict_failure_ids;
+    if (declared && Object.keys(declared).length === 2) for (const profile of ["main", "alternate"]) {
+      const ids = declared[profile];
+      const workers = reviewBatch.workers.filter(worker => worker && worker.profile === profile && worker.lane === "strict" &&
+        worker.source_fingerprint === manifest.source.fingerprint);
+      if (!Array.isArray(ids) || ids.some(id => typeof id !== "string" || !id) || new Set(ids).size !== ids.length || workers.length !== 1) continue;
+      const worker = workers[0], proof = rows.find(row => row.name === worker.name && row.profile === profile &&
+        row.evidence_hash === worker.evidence_hash && row.source_manifest_sha256 === worker.source_manifest_sha256);
+      if (!proof?.test_context_match || !proof.process_terminal_match ||
+          proof.source_manifest_sha256 !== reviewBatch.source_manifest_sha256 ||
+          proof.source_fingerprint !== reviewBatch.source_fingerprint ||
+          proof.recorded_at !== worker.recorded_at || worker.actual_exit !== proof.process_terminal_validation?.exit ||
+          worker.actual_exit !== (proof.failed ? 1 : 0) ||
+          !["total", "passed", "failed", "skipped"].every(key => Number.isSafeInteger(proof[key]) && proof[key] >= 0 && worker[key] === proof[key]) ||
+          proof.total !== proof.cases.length || proof.skipped !== 0 || proof.failed !== ids.length ||
+          proof.total !== proof.passed + proof.failed + proof.skipped) continue;
+      const actual = [...new Set(proof.cases.filter(item => item.status === "failed").map(item => item.id))].sort();
+      if (actual.length !== ids.length || actual.some((id, i) => id !== [...ids].sort()[i])) continue;
+      workerProfiles.push({profile, current_selected_unique_native_failure_ids: ids});
+    }
+  }
+  const reviewProfiles = reviewBatch?.profiles || (workerProfiles.length === 2 ? workerProfiles : []);
   const reviewedFailures = Object.fromEntries(["main", "alternate"].map(profile => [profile,
-    [...new Set(failureIds(reviewBatch?.profiles?.find(row => row.profile === profile)) || [])].sort()]));
+    [...new Set(failureIds(reviewProfiles.find(row => row.profile === profile)) || [])].sort()]));
   const reviewedProfiles = Object.fromEntries(["main", "alternate"].map(profile => [profile,
-    (reviewBatch?.profiles || []).filter(row => row.profile === profile)]));
+    reviewProfiles.filter(row => row.profile === profile)]));
   const reviewShape = Object.values(reviewedProfiles).every(profiles => profiles.length === 1 &&
     Array.isArray(failureIds(profiles[0])));
   const nativeCounts = batch?.current_selected_unique_native_failures_each_profile;

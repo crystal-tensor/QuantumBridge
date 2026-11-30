@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-11-30T21:04:08.947622+00:00",
+  "state": "PREPARED_NOT_YET_PUBLISHED_OR_ONLINE_VERIFIED",
+  "source_fingerprint": "221c15c7a2606674737a8214f10dc60df63780df7dbf7a7350c734c3b221d22b",
+  "scientific_snapshot_generated_at": "2026-11-30T20:29:05.154492+00:00",
+  "current_full_function_contracts": 38,
+  "new_full_contracts_relative_to_previous_public_snapshot": 1,
+  "observer_is_not_new_scientific_execution": true,
+  "full_strict_suite_accepted": false,
+  "public_api_denominator_closed": false,
+  "count_marginals_and_full_Result_Counts_class_ABI_complete": false,
+  "current_Native_strict_failures_each_profile": {
+    "main": 4,
+    "alternate": 4
+  },
+  "current_scoped_reference_failures_each_profile": {
+    "main": 0,
+    "alternate": 0
+  },
+  "broader_historical_reference_failures_not_erased": true,
+  "retained_diagnostic_groups": 69,
+  "retained_abnormal_UI_observations": 12,
+  "retained_named_initial_crashes": 3,
+  "previous_unique_crash_hash_set_unchanged": true,
+  "canonical_verification_rows": 16054,
+  "original_migration_files": 53,
+  "original_migration_cases": 116,
+  "new_migrations": 0,
+  "hardware_last_evidence_time": "2026-11-19",
+  "runtime_last_evidence_time": "2026-11-21",
+  "new_hardware_or_paid_tasks": 0,
+  "previous_mobile_timeouts_and_all_old_failures_retained": true,
+  "formal_daily18_submission": false,
+  "daily18_precredited": false,
+  "actual_online_bytes_and_browser_not_self_certified": true,
+  "deadline": "2027-05-11T23:59:59+08:00",
+  "delivery_risk": "HIGH_RISK_UNVERIFIED",
+  "goal_complete": false
+}

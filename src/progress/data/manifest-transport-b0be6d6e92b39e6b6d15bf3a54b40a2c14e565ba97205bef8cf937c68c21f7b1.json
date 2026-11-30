@@ -1,0 +1,58 @@
+{
+  "format": "quantumbridge.snapshot-transport.v2",
+  "purpose": "TRANSPORT_REPLAY_NOT_NEW_VERIFICATION",
+  "snapshot_identity": {
+    "generated_at": "2026-11-30T09:33:32.324867+00:00",
+    "source_fingerprint": "6b0dfcbb7df9c57c75d0aacc3266277afd5705ded20ab31d494b980bd3448728"
+  },
+  "compact_json": {
+    "bytes": 825888591,
+    "sha256": "caf5ddf40361a7f9d992c220c14a2c4ec75510ba1ce6c8b5a1b420b79aa03766"
+  },
+  "original_json": {
+    "bytes": 825888591,
+    "sha256": "caf5ddf40361a7f9d992c220c14a2c4ec75510ba1ce6c8b5a1b420b79aa03766"
+  },
+  "original_index": {
+    "file": "manifest-full-index-f612fb3e6dd15cdb977b7f9511fd2890e9cea442ab6214d74e24dd9d08e0ccbb.json.gz",
+    "bytes": 593,
+    "sha256": "f612fb3e6dd15cdb977b7f9511fd2890e9cea442ab6214d74e24dd9d08e0ccbb",
+    "encoding": "gzip-bytes"
+  },
+  "current_index": {
+    "file": "manifest.json",
+    "bytes": 810,
+    "sha256": "c8265bd719891505e7eb923301c26e87e66c7e7aaa97e1213db242152cefc632"
+  },
+  "complete_download": {
+    "file": "manifest.json.gz",
+    "bytes": 46316545,
+    "sha256": "a94994aa6df17363fc420c5053f73a9316fc127847987a01be8819abfa34f3b4"
+  },
+  "previous_base": {
+    "file": "manifest-index-ea9f94d8cf27486dce6e71f47c58fef9b1f2a4527e282f46579fa102e920b7c8.json.gz",
+    "bytes": 974618,
+    "sha256": "ea9f94d8cf27486dce6e71f47c58fef9b1f2a4527e282f46579fa102e920b7c8",
+    "snapshot_identity": {
+      "generated_at": "2026-11-30T02:54:58.938877+00:00",
+      "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+    },
+    "restored_original_bytes": 804363555,
+    "restored_original_sha256": "83a7452f4746128e91e481c3504f6f78e734bb09f6507b5ae4b134b1f18ba69e"
+  },
+  "prior_encoding_receipt": {
+    "file": "manifest-transport-7bb7435bf62e05e0a2402eb0cb8298f22d6e4f31dc7d26bd4b5b67299b7b9984.json",
+    "bytes": 2360,
+    "sha256": "7bb7435bf62e05e0a2402eb0cb8298f22d6e4f31dc7d26bd4b5b67299b7b9984"
+  },
+  "structured_json_transport": {
+    "complete_snapshot_bytes_unchanged": true,
+    "largest_leaf_bytes": 8161226,
+    "leaf_byte_limit": 8388608
+  },
+  "same_json_values": true,
+  "exact_original_json_bytes_retained": true,
+  "original_collection_time_unchanged": true,
+  "original_failures_and_receipts_retained": true,
+  "new_function_acceptances": 0
+}
