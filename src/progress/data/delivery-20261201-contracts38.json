@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-11-30T21:04:08.947622+00:00",
-  "state": "PREPARED_NOT_YET_PUBLISHED_OR_ONLINE_VERIFIED",
+  "recorded_at": "2026-11-30T21:47:14.834004+00:00",
+  "state": "ONLINE_BYTES_AND_FULL_DESKTOP_MOBILE_NAVIGATION_VERIFIED",
   "source_fingerprint": "221c15c7a2606674737a8214f10dc60df63780df7dbf7a7350c734c3b221d22b",
   "scientific_snapshot_generated_at": "2026-11-30T20:29:05.154492+00:00",
   "current_full_function_contracts": 38,
@@ -32,8 +32,64 @@
   "previous_mobile_timeouts_and_all_old_failures_retained": true,
   "formal_daily18_submission": false,
   "daily18_precredited": false,
-  "actual_online_bytes_and_browser_not_self_certified": true,
   "deadline": "2027-05-11T23:59:59+08:00",
   "delivery_risk": "HIGH_RISK_UNVERIFIED",
-  "goal_complete": false
+  "goal_complete": false,
+  "actual_reporting_time_beijing": "2026-12-01T05:47:14.834004+08:00",
+  "published_observer_commit": "253d4b99bdde1f733e50423c20a17251427d02e8",
+  "previous_remote_main_unchanged": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "source_or_Native_code_included": false,
+  "observer_UI_source_included": true,
+  "worker_receipt_schema_repair_is_not_Native_function_acceptance": true,
+  "half_day_due_beijing": "2026-12-01T05:33:32+08:00",
+  "half_day_late_not_backdated": true,
+  "actual_primary_data_push_time": "2026-11-30T21:37:54.955844+00:00",
+  "actual_full_snapshot_byte_verification_time": "2026-11-30T21:42:10.899244+00:00",
+  "critical_artifacts": 98,
+  "all_primary_changed_online_bytes_verified": true,
+  "whole_download_and_byte_view_replayed": true,
+  "full_snapshot_raw_bytes": 855320919,
+  "full_snapshot_raw_sha256": "5ef15c0da94d249bd227495e333add313ab84addc0c85ee42ffaa09219bc569d",
+  "earlier_unchanged_online_receipt_dates_not_refreshed": true,
+  "byte_evidence_receipt_sha256": "1f709a00ab9425eb0ca33ac4659b16791ed32cafee064ce0b1207e3649cfa0ce",
+  "desktop_and_mobile_private_QA_passed": true,
+  "live_online_browser_complete": true,
+  "live_browser_results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "passed": true,
+      "Counts_contracts": 5,
+      "home_page_home_and_hidden_entrance": true,
+      "error_kind": null
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true,
+      "Counts_contracts": 5,
+      "home_page_home_and_hidden_entrance": true,
+      "error_kind": null
+    }
+  ],
+  "live_browser_report_sha256": "9129d1b2b08b801a090a1f4255bb1d31be95521f3bf8f53b82d1d3d37620b704",
+  "live_browser_terminal_sha256": "6f46380289c5c5a2b0192091e86637b7198a59b9351c0d8ddffc115687c91782",
+  "previous_full_online_runtime_timeout_not_erased": true,
+  "new_scientific_tests_or_hardware_jobs": 0,
+  "capacity": {
+    "merged_progress_bytes": 470993606,
+    "progress_limit_bytes": 471859200,
+    "progress_headroom_bytes": 865594,
+    "merged_site_bytes": 606821489,
+    "site_limit_bytes": 1000000000,
+    "passed": true,
+    "limits_not_raised": true
+  },
+  "actual_online_bytes_verified_from_terminal_receipts": true,
+  "browser_acceptance_not_inferred_from_push": true,
+  "this_receipt_own_publication_not_self_certified_or_precredited": true
 }
