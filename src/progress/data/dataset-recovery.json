@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T03:06:46.792035+00:00",
+  "recorded_at": "2026-11-30T09:50:52.373964+00:00",
   "purpose": "HISTORICAL_MUTABLE_AND_RETIRED_ANCHOR_RECOVERY_NOT_NEW_VERIFICATION",
   "previous_published_tree": "cd32b32d5505840a110497478405d0de2e0fe096",
   "aliases": [
@@ -1857,6 +1857,166 @@
       },
       "public_content_preexisted_this_batch": true,
       "new_scientific_verification": false
+    },
+    {
+      "original_mutable_file": "history.json",
+      "original_compressed_sha256": "4d52ad61363c5b435dd16862aedfa96eef23d47bbf398ed7d1bcd5f589cc2101",
+      "bytes": 1855,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/history.json",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/history.json"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "manifest-browser.json.gz",
+      "original_compressed_sha256": "d46cc401234c62fef5e6b592e9194dc5807fbf20927eabd80e4b9ea349b5385c",
+      "bytes": 32836,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/manifest-browser.json.gz",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/manifest-browser.json.gz"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "manifest-evidence.json.gz",
+      "original_compressed_sha256": "944dcc829aca7ee236f02516247ef605398779bf72d9377674261999f11de569",
+      "bytes": 130072,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/manifest-evidence.json.gz",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/manifest-evidence.json.gz"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "manifest-transport.json",
+      "original_compressed_sha256": "7bb7435bf62e05e0a2402eb0cb8298f22d6e4f31dc7d26bd4b5b67299b7b9984",
+      "bytes": 2360,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/manifest-transport.json",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/manifest-transport.json"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "manifest.json",
+      "original_compressed_sha256": "afcec484a5d3cf844814886c814a7e70bb1bbfd23c9519cd418e009e158ed87f",
+      "bytes": 809,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/manifest.json",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/manifest.json"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "manifest.json.gz",
+      "original_compressed_sha256": "e2abd87ae411c50ad100c0b92aca572924cd46956da99c4f9505230872a0eb1a",
+      "bytes": 45049496,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/manifest.json.gz",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/manifest.json.gz"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "native.json.gz",
+      "original_compressed_sha256": "97f65e6459a6bccf1f810d664c90fe7cd6471d5289db42f5768db5b1332fefc2",
+      "bytes": 316404,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/native.json.gz",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/native.json.gz"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "original_mutable_file": "target.json.gz",
+      "original_compressed_sha256": "782dcb8c6c66988dc0dbe2853b282f806f154ac843a08dad84ee418b7b77eb7c",
+      "bytes": 516288,
+      "original_snapshot_identity": {
+        "generated_at": "2026-11-30T02:54:58.938877+00:00",
+        "source_fingerprint": "67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b"
+      },
+      "immutable_revision_archive": {
+        "provider": "github_raw_immutable_commit",
+        "repository": "crystal-tensor/QuantumBridge",
+        "commit": "e10f42d9228579261dcdfe0f7dbd6cccabfc30e1",
+        "path": "src/progress/data/target.json.gz",
+        "source_url": "https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/e10f42d9228579261dcdfe0f7dbd6cccabfc30e1/src/progress/data/target.json.gz"
+      },
+      "exact_bytes_preserved_in_local_base_and_reachable_Git_parent": true,
+      "online_byte_verification_not_newly_claimed": true,
+      "restoration_is_not_new_scientific_verification": true,
+      "new_function_acceptances": 0
     }
   ],
   "immutable_revision_retention_receipt": {
@@ -1864,9 +2024,9 @@
     "sha256": "06155308d9b25c3b3b24bb536eea37950dc8abdf941700c5e15949fafd082ae7"
   },
   "previous_recovery": {
-    "file": "dataset-recovery-c76337126c5c416c79d6707ee334de0b216379af4b499177c1fde917b89d3d76.json",
-    "bytes": 45732,
-    "sha256": "c76337126c5c416c79d6707ee334de0b216379af4b499177c1fde917b89d3d76"
+    "file": "dataset-recovery-3951ac1d1fb53573c66cc70017c684dc116331897c690300ffb02653222b70fc.json",
+    "bytes": 82117,
+    "sha256": "3951ac1d1fb53573c66cc70017c684dc116331897c690300ffb02653222b70fc"
   },
   "runtime_exact_gzip_recipe_receipt": "dataset-transport-3b4b667b300470278239b97b74491bb697cd2676d6132a403ddaf02843873330.json",
   "older_unmatched_mutable_dataset_hashes": "MISSING_MATCHING_FROZEN_BYTES_NOT_RECREATED_OR_CLAIMED_ACCESSIBLE",
@@ -1875,5 +2035,6 @@
   "new_function_acceptances": 0,
   "original_current_download_retained_at_verified_immutable_Git_revision": true,
   "original_archived_names_IDs_bytes_dates_failures_and_hashes_preserved": true,
-  "original_55_entry_history_catalog_unchanged": true
+  "original_55_entry_history_catalog_unchanged": true,
+  "original_IDs_dates_hashes_and_exit_receipts_preserved": true
 }

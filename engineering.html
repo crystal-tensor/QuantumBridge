@@ -9,16 +9,16 @@
   <link rel="stylesheet" href="./src/progress/progress.css?observer=source-20261130">
 </head>
 <body>
-  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="33" data-contract-source="67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b" data-checkpoint-phase="halfday">
-    <strong>2026-11-30 工程进展更新：半日快照</strong>
-    <p>完整合同验收 33 项（本地冻结合同）。本批基线 33 项，Native 源码与原数学测试未改；本批新增 0 项、失效或回退 0 项、净增 0 项。已有 33 项合同上次复验于 11 月 28 日，保留原验证时间；重复验证、诊断和网页维护均不计新增函数。</p>
-    <p>快照采集于 2026-11-30 10:54:58（北京时间）。发布身份、线上字节及桌面/手机实际核验时间另见交付收据；本次更新不预记今天 18:00 的日报。<a href="./src/progress/data/delivery-20261130-halfday.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史同名数据恢复收据</a>。</p>
-    <p data-halfday-publication="2026-11-30" data-browser-status="degraded"><strong>线上核验未全部完成。</strong>快照文件字节已于 2026-11-30 11:38:31（北京时间）核对，桌面全链路已通过；手机端测试与真机详情仍超时，不计为完整浏览器验收。保留失败记录，不预记今天 18:00 日报。<a href="./src/progress/data/delivery-20261130-halfday.json" download>下载本次半日更新与核验收据</a>。</p>
+  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="37" data-contract-source="6b0dfcbb7df9c57c75d0aacc3266277afd5705ded20ab31d494b980bd3448728" data-checkpoint-phase="current-contracts">
+    <strong>2026-11-30 工程进展更新：37 项完整合同</strong>
+    <p>完整合同验收 37 项（本地冻结合同）。本批基线 33 项，新增 4 项、失效或回退 0 项、净增 4 项：Counts.shots、Counts.most_frequent、Counts.int_outcomes、Counts.hex_outcomes。原有 33 项已在新源码下重新执行对应合同；别名、重复环境、重复测试及网页更新不计新增函数。</p>
+    <p>快照采集于 2026-11-30 17:33:32（北京时间）。实际发布身份、线上字节及桌面/手机核验时间另见交付收据，不预记 18:00 日报。<a href="./src/progress/data/delivery-20261130-contracts37.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史同名数据恢复收据</a>。</p>
+    <p data-halfday-publication="2026-11-30" data-browser-status="pending"><strong>本次发布核验另行登记。</strong>上午快照的手机详情超时及原失败记录保留；本快照不沿用上午的浏览器通过结论，也不把文件推送成功当作线上部署完成。</p>
     <details><summary>查看合同范围、严格失败与证据边界</summary>
-      <p>冻结源码指纹：<code>67025fb74d1e335e234f5575b6c7d9b7eda03ea87db2f61ecf8d9291ef7de43b</code>。本批实际重跑原始缓存 TensorFlow 数学组：两个既有环境各 16 项，12 通过、4 失败；原输入、容差、断言和真实子进程退出回执均保留。这是一个选定小组，不是完整严格套件，也不替代此前其他范围的证据。</p>
-      <p>私有来源调用与内联原型各 14/16，反向 Tape 原型 12/16；缓存混合导数、三阶拒绝、工作量、Hessian 上限和持有者生命周期尚未完成共同验收，均未进入生产。上次选定参考范围仍有主环境 7 项、备用环境 9 项失败；各范围不相加为全套通过。</p>
-      <p>原保护基线 1373 个文件：1320 个未迁移，53 个文件的 116 个案例有精确授权记录；本批没有迁移科学测试。60 组诊断、12 项去重异常及原始三条具名崩溃保留；新的失败复现不抹掉旧失败，归档和恢复不刷新科学证据时间。</p>
-      <p>本批仅调整重复 JSON 字节的无损传输，保留完整下载、原始 ID、来源、日期、哈希与退出回执。既有读取格式、单项资源边界、450 MiB 数据门禁及 1 GB 站点门禁不放宽；固定 Git 提交中的历史原件可按恢复收据核对。</p>
+      <p>冻结源码指纹：<code>6b0dfcbb7df9c57c75d0aacc3266277afd5705ded20ab31d494b980bd3448728</code>。Counts 定向测试两个环境各 68/68；选定 Native 回归各 3211/3211，参考范围各 8869/8869；SDK-free 实际安装 3225/3225。原严格边界组各 144 项，140 通过、4 失败。范围交叠，不能相加成全库通过。</p>
+      <p>新增四个查询方法已逐项核对签名、缓存与修改、错误、数值和资源边界。Counts 构造器、重初始化失败副作用和整个类 ABI 仍为部分实现，不能算作额外验收函数。原 TensorFlow 缓存混合导数四项失败继续保留，未经验证的原型没有进入生产；历史更广参考范围的 7/9 失败不被本次选定通过覆盖。</p>
+      <p>原保护基线 1373 个文件：1320 个未迁移，53 个文件的 116 个案例有精确授权记录；本批没有迁移科学测试。62 组诊断、12 项去重异常及原始三条具名崩溃保留，嵌套历史记录也在异常列表中展示。15993 个批次均保留原始 ID、来源、日期、哈希及实际退出回执，不把局部通过认证为全套通过。</p>
+      <p>本次网页发布只是观察已完成的核心合同验收，不额外增加函数。完整下载与历史恢复保留，JSON 传输为无损字节复用；既有读取格式、单项资源边界、450 MiB 数据门禁及 1 GB 站点门禁不放宽。</p>
       <p>运行时元数据保留 11 月 21 日原采集时间；27 条真机收据保留 11 月 19 日原时间，不代表十九方向业务均已验收。本批没有硬件或收费任务。逐函数分母仍未封闭，首次审查已逾期；2027 年 5 月 11 日硬截止不变，交付预测仍为高风险、未验证。</p>
     </details>
   </aside>

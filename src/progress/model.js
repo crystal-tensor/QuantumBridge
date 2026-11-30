@@ -226,9 +226,19 @@ export function currentVerification(manifest) {
 }
 export function abnormalObservations(goal = {}) {
   const observations = new Map();
-  for (const value of Object.values(goal)) for (const row of Array.isArray(value?.abnormal_process_observations) ? value.abnormal_process_observations : []) {
-    const key = row.crash_report_sha256 || JSON.stringify([row.profile, row.selection, row.recorded_at]);
-    if (!observations.has(key)) observations.set(key, row);
+  const visited = new WeakSet();
+  const pending = [goal];
+  while (pending.length) {
+    const value = pending.pop();
+    if (!value || typeof value !== "object" || visited.has(value)) continue;
+    visited.add(value);
+    for (const row of Array.isArray(value.abnormal_process_observations) ? value.abnormal_process_observations : []) {
+      if (!row || typeof row !== "object") continue;
+      const key = row.crash_report_sha256 || JSON.stringify([row.profile, row.selection, row.recorded_at]);
+      if (!observations.has(key)) observations.set(key, row);
+    }
+    const children = Object.values(value);
+    for (let index = children.length - 1; index >= 0; index--) pending.push(children[index]);
   }
   return [...observations.values()];
 }
