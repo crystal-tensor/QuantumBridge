@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-12-01T09:03:54.479281+00:00",
-  "state": "PREPARED_NOT_YET_ONLINE_VERIFIED",
+  "recorded_at": "2026-12-01T09:27:50.320131+00:00",
+  "state": "VERIFIED_INITIAL_DEPLOYMENT",
   "source_fingerprint": "221c15c7a2606674737a8214f10dc60df63780df7dbf7a7350c734c3b221d22b",
   "snapshot_generated_at": "2026-12-01T08:19:34.770653+00:00",
   "previous_pages_commit": "f4e289d1d4ad306f4eb807308dbe3834ade6e44b",
@@ -40,10 +40,248 @@
   "old_failure_dates_not_refreshed": true,
   "original_index_and_snapshot_JSON_bytes_retained": true,
   "new_SDK_reference_or_global_config_changes": false,
-  "online_byte_checks_and_browsers_pending": true,
+  "online_byte_checks_and_browsers_pending": false,
   "ordinary_push_is_not_deployment_proof": true,
   "daily18_not_precredited": true,
   "original12h_due": "2026-12-01T08:29:05+00:00",
   "deadline": "2027-05-11T23:59:59+08:00",
-  "delivery_risk": "HIGH_RISK_UNVERIFIED"
+  "delivery_risk": "HIGH_RISK_UNVERIFIED",
+  "initial_publication_commit": "7b843c9cbfa31aad1748f056df05504b143f122a",
+  "initial_online_byte_verification": {
+    "recorded_at": "2026-12-01T09:19:50.077666+00:00",
+    "commit": "7b843c9cbfa31aad1748f056df05504b143f122a",
+    "remote_refs": {
+      "refs/heads/gh-pages": "7b843c9cbfa31aad1748f056df05504b143f122a",
+      "refs/heads/main": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510"
+    },
+    "files": [
+      {
+        "path": "engineering.html",
+        "bytes": 4120,
+        "sha256": "69fd76f6bba7ee756921f8ea7c5957916a4a6dbedf64b8ccdafdd83f07952a34",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:13.963895+00:00"
+      },
+      {
+        "path": "src/progress/main.js",
+        "bytes": 74498,
+        "sha256": "2fd620cc028861cac13cf593366c5500c917e1d37a74e0bf4e31aa152de7c41b",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:15.464487+00:00"
+      },
+      {
+        "path": "src/progress/data/delivery-20261201-tf-request-inline.json",
+        "bytes": 1726,
+        "sha256": "520a60796f732e6f8b98cc98cf42b5627eeccab67ec6fca568e4ac5a9358ae6f",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:16.790410+00:00"
+      },
+      {
+        "path": "src/progress/data/json-piece-c613de1dbc57012030590ad26d011026f2fabbf8d4f94f831f2e2498c5513a13.bin.gz",
+        "bytes": 267683,
+        "sha256": "c613de1dbc57012030590ad26d011026f2fabbf8d4f94f831f2e2498c5513a13",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:18.701469+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest.json.gz",
+        "bytes": 47929255,
+        "sha256": "6ab7719ae6b62919a534fd117caf67d832506b81033246c8729c87b3435d889b",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:33.703095+00:00"
+      },
+      {
+        "path": "src/progress/data/history.json",
+        "bytes": 2785,
+        "sha256": "e0e0461f286918844828acd2bcb08e433f37fbda8be47450f5b95ceda904f295",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:34.706261+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-transport-58ec3839ed44bf8c88d2a829fd8374646d242542c8440a2b50a4ee71bd503e33.json",
+        "bytes": 2287,
+        "sha256": "58ec3839ed44bf8c88d2a829fd8374646d242542c8440a2b50a4ee71bd503e33",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:35.698976+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-full-index-8cee96672ace66bf6ac449b5d55e19c91dc5cda0e51e5f7672ca469b5fe0474c.json.gz",
+        "bytes": 362,
+        "sha256": "0cbe3d5a75b4d324cfb0931e33d0044d9e031342a5147b89f55ec68e01f61738",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:36.717434+00:00"
+      },
+      {
+        "path": "src/progress/data/dataset-recovery-7dcac3ddf576368f4bbe6885180c97bd54cfa2546afd0d09c7b5fcb429a46a6e.json",
+        "bytes": 99176,
+        "sha256": "7dcac3ddf576368f4bbe6885180c97bd54cfa2546afd0d09c7b5fcb429a46a6e",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:38.318793+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-browser.json.gz",
+        "bytes": 55665,
+        "sha256": "3d896b0a7451ad1a6a8074821d14d12c26e2ef546ebd0bffc61cc03110108465",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:39.705930+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-index-acf9d31422b2ff710f98de476ac1c9990dffffa4755de53062f7a4d8d5101888.json.gz",
+        "bytes": 1179430,
+        "sha256": "acf9d31422b2ff710f98de476ac1c9990dffffa4755de53062f7a4d8d5101888",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:42.078791+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-transport.json",
+        "bytes": 3653,
+        "sha256": "852d65f27f12e34dfcd16ab0d128df54389100e26eaaf03b5bf634e34ad2c7c3",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:43.059956+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest.json",
+        "bytes": 810,
+        "sha256": "394b447d4f44ddbb9f98ad78a1c52163af48693db8076a4e44e74a79362bac10",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:44.052319+00:00"
+      },
+      {
+        "path": "src/progress/data/dataset-recovery.json",
+        "bytes": 72434,
+        "sha256": "2893355861ff7f58ee184cc12f810d9cd2e4ac5ec7efb6fba2748e5979c333b5",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:45.442307+00:00"
+      },
+      {
+        "path": "src/progress/data/manifest-evidence.json.gz",
+        "bytes": 133389,
+        "sha256": "0a1d978bb3b6e9e5578e54d4b01bed212ac1a28e85492ee5dc70fc4a2dfdf724",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:47.062424+00:00"
+      },
+      {
+        "path": "src/progress/data/history-span-adf132394f34dabc5f0dbc97a3c9f21f25ad84515386472484a2798c65be7f7a.bin.gz",
+        "bytes": 12394,
+        "sha256": "adf132394f34dabc5f0dbc97a3c9f21f25ad84515386472484a2798c65be7f7a",
+        "HTTP_status": 200,
+        "observed_at": "2026-12-01T09:19:48.565529+00:00"
+      }
+    ],
+    "client": {
+      "binary_sha256": "b6f8c43b623b760e2fa95910e3f62bb518257c48b4ef54ed09285e49d6d1b85f",
+      "version": "curl 8.7.1 (x86_64-apple-darwin26.0) libcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0",
+      "default_certificate_validation": true,
+      "no_CA_TLS_authentication_or_global_settings_changed": true
+    },
+    "attempts": [
+      {
+        "attempt": 1,
+        "recorded_at": "2026-12-01T09:19:48.565553+00:00",
+        "checked": 16,
+        "expected": 16,
+        "pending": []
+      }
+    ],
+    "all_changed_online_bytes_match": true,
+    "default_index_unchanged": true,
+    "previous12h_due": "2026-12-01T08:29:05+00:00",
+    "later_than_previous12h_due": true,
+    "current_complete_contracts": 38,
+    "new_function_acceptances": 0,
+    "diagnostics": 75,
+    "no_core_source_or_main_update": true,
+    "actual_browser_validation_still_required": true
+  },
+  "initial_online_browser_verification": {
+    "recorded_at": "2026-12-01T09:24:49.292Z",
+    "online": true,
+    "base": "https://crystal-tensor.github.io/QuantumBridge",
+    "variant": "public-release",
+    "results": [
+      {
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        },
+        "passed": true,
+        "Counts_contracts": 5,
+        "constructor_complete": true,
+        "marginal_counts_still_partial": true,
+        "home_page_home_and_hidden_entrance": true,
+        "strict_failures_each": 4,
+        "diagnostics": 75,
+        "crashes": 12,
+        "migrations": 116
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "passed": true,
+        "Counts_contracts": 5,
+        "constructor_complete": true,
+        "marginal_counts_still_partial": true,
+        "home_page_home_and_hidden_entrance": true,
+        "strict_failures_each": 4,
+        "diagnostics": 75,
+        "crashes": 12,
+        "migrations": 116
+      }
+    ]
+  },
+  "actual_online_browser_terminal_sha256": "e87327450c59851d35afb02bf0f6c081646525a3b4bae25ce12e29b080880909",
+  "first_actual_online_byte_check_completed_at": "2026-12-01T09:19:50.077666+00:00",
+  "first_actual_online_browser_check_completed_at": "2026-12-01T09:24:49.537844+00:00",
+  "self_certifies_commit_containing_this_receipt": false,
+  "verification_scope": "The recorded checks certify the explicitly named initial commit; this receipt update requires its own byte check.",
+  "previous_receipt": {
+    "commit": "7b843c9cbfa31aad1748f056df05504b143f122a",
+    "file": "src/progress/data/delivery-20261201-tf-request-inline.json",
+    "sha256": "520a60796f732e6f8b98cc98cf42b5627eeccab67ec6fca568e4ac5a9358ae6f"
+  },
+  "actual_normal_meta_QA": {
+    "node_cases": 134,
+    "python_cases_each_original_profile": 52,
+    "census_fixture_cases_each_original_profile": 171
+  },
+  "original_scientific_assertions_and_test_migrations_unchanged": true,
+  "strict_failures_fixed": 0,
+  "Native_source_changed": false,
+  "new_full_function_acceptances": 0,
+  "default_certificate_validation_kept": true,
+  "Python_local_issuer_failure_not_waived": true,
+  "rejected_maintenance_attempts_retained": [
+    {
+      "label": "observer-build",
+      "exit": 1,
+      "terminal_sha256": "86375c25563ca83a0b18c470b63ccbaeaccb29dc40eda85ddaa9834dfbcc5587"
+    },
+    {
+      "label": "observer-build-v2",
+      "exit": 1,
+      "terminal_sha256": "c05fd34f01bb36108d645f0d4f0df764ec8c73a8bb6a4de22e29564fcb0c6853"
+    },
+    {
+      "label": "observer-package",
+      "exit": 1,
+      "terminal_sha256": "dfbfe0ef96e253282acc69a7f7d02f64590d37c918bbd7287c48092d6bce6cd1"
+    },
+    {
+      "label": "observer-post-qa",
+      "exit": 1,
+      "terminal_sha256": "af9db072e6be889f6e023aff57030a5fd79ae8495f5dbade20dd11c92f07eb72"
+    },
+    {
+      "label": "browser-release-private",
+      "exit": 1,
+      "terminal_sha256": "4f2a4ce0cb78c960c0a0d6589e7eeaa6d0a9807f077c3de98c72571936425af8"
+    },
+    {
+      "label": "verify-online",
+      "exit": -15,
+      "terminal_sha256": "9801956a3155ea84d8d8989a61173f7edaf5da7df3930249cad833ed1e4f96fe"
+    }
+  ]
 }
