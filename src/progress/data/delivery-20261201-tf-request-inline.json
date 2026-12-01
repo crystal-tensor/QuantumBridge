@@ -1,0 +1,49 @@
+{
+  "recorded_at": "2026-12-01T09:03:54.479281+00:00",
+  "state": "PREPARED_NOT_YET_ONLINE_VERIFIED",
+  "source_fingerprint": "221c15c7a2606674737a8214f10dc60df63780df7dbf7a7350c734c3b221d22b",
+  "snapshot_generated_at": "2026-12-01T08:19:34.770653+00:00",
+  "previous_pages_commit": "f4e289d1d4ad306f4eb807308dbe3834ade6e44b",
+  "previous_complete_contracts": 38,
+  "current_complete_contracts": 38,
+  "new_complete_contracts": 0,
+  "canonical_rows": 16076,
+  "previous_public_canonical_rows": 16054,
+  "diagnostics": 75,
+  "previous_public_diagnostics": 69,
+  "normal_records_include_failures_and_overlaps": true,
+  "original_strict_failures_each_profile": 4,
+  "full_strict_suite_accepted": false,
+  "public_function_denominator_closed": false,
+  "old_broad_context_changed_file": "scripts/engineering_snapshot_store.py",
+  "latest_scoped_root_groups_each_profile": [
+    {
+      "group": "requests_jacobians",
+      "passed": 301,
+      "failed": 0
+    },
+    {
+      "group": "inline_lowering",
+      "passed": 333,
+      "failed": 0
+    }
+  ],
+  "private_candidate_each_profile": {
+    "total": 68,
+    "passed": 64,
+    "failed": 4,
+    "not_integrated": true
+  },
+  "old_hardware_evidence_date": "2026-11-19",
+  "old_runtime_metadata_date": "2026-11-21",
+  "new_hardware_or_paid_jobs": 0,
+  "old_failure_dates_not_refreshed": true,
+  "original_index_and_snapshot_JSON_bytes_retained": true,
+  "new_SDK_reference_or_global_config_changes": false,
+  "online_byte_checks_and_browsers_pending": true,
+  "ordinary_push_is_not_deployment_proof": true,
+  "daily18_not_precredited": true,
+  "original12h_due": "2026-12-01T08:29:05+00:00",
+  "deadline": "2027-05-11T23:59:59+08:00",
+  "delivery_risk": "HIGH_RISK_UNVERIFIED"
+}
