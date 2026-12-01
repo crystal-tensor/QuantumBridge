@@ -162,7 +162,8 @@ export function currentVerification(manifest) {
     reviewProfiles.filter(row => row.profile === profile)]));
   const reviewShape = Object.values(reviewedProfiles).every(profiles => profiles.length === 1 &&
     Array.isArray(failureIds(profiles[0])));
-  const nativeCounts = batch?.current_selected_unique_native_failures_each_profile;
+  const nativeCounts = batch?.current_selected_unique_native_failures_each_profile ??
+    batch?.retained_original_cached_mixed_AD_failures_each_profile;
   const declaredCounts = coreKey ? Object.fromEntries(Object.entries(reviewedProfiles).map(([profile, profiles]) =>
     [profile, profiles.length === 1 ? (Object.hasOwn(profiles[0], "native_strict_failures") ?
       profiles[0].native_strict_failures : Number.isSafeInteger(nativeCounts) ? nativeCounts : nativeCounts?.[profile]) : undefined])) :
