@@ -1,4 +1,4 @@
-# Published catalog-transport extension of own source SHA-256: 82061d1a3cc90bceb65a7f20f99fb6ad24622c093754ad2d15b11d6de67c2416
+# Published catalog-transport extension of own source SHA-256: d27ce909311e94778a0505b2ebe95eda6dc41975b0565c7fde4e190bb3697506
 """Lossless historical transport. Replaying an archive is not new verification.
 
 The downloadable copy needs only Python's standard library to list and restore
@@ -33,9 +33,11 @@ MAX_PIECES = 500000
 MAX_ENTRIES = 4096
 XZ_MEMORY_LIMIT = 64 * 1024**2
 ORIGINAL = re.compile(r'manifest-(?:preserved-)?[0-9a-f]{64}\.json\.gz\Z')
-ASSET = re.compile(r'(?:chunk-[0-9a-f]{64}\.bin\.(?:gz|xz)|(?:recipe|catalog)-[0-9a-f]{64}\.json(?:\.gz)?)\Z')
-METADATA = re.compile(r'(?:recipe-[0-9a-f]{64}\.json(?:\.gz)?|catalog-[0-9a-f]{64}\.json)\Z')
+ASSET = re.compile(r'(?:(?:chunk|metadata)-[0-9a-f]{64}\.bin\.(?:gz|xz)|(?:recipe|catalog)-[0-9a-f]{64}\.json(?:\.gz)?)\Z')
+METADATA = re.compile(r'(?:recipe|catalog)-[0-9a-f]{64}\.json(?:\.gz)?\Z')
 GZIP_CHUNK = re.compile(r'chunk-[0-9a-f]{64}\.bin\.gz\Z')
+METADATA_CHUNK = re.compile(r'metadata-[0-9a-f]{64}\.bin\.xz\Z')
+METADATA_SPANS = 'metadata-byte-spans-v1'
 
 
 def sha(body):
@@ -240,16 +242,7 @@ def validate_catalog(catalog):
         raise ValueError('Invalid retained metadata table')
     names = set()
     for item in metadata:
-        descriptor(item, MAX_INDEX, METADATA)
-        if 'transport' in item:
-            transport = item['transport']
-            descriptor(transport, MAX_INDEX)
-            prefix = item['file'].split('-', 1)[0]+'-'
-            if (transport.get('encoding') != 'gzip-bytes'
-                    or not transport['file'].startswith(prefix)
-                    or not transport['file'].endswith('.json.gz')
-                    or 'transport' in transport):
-                raise ValueError('Invalid retained metadata transport')
+        metadata_descriptor(item)
         if item['file'] in names:
             raise ValueError('Repeated retained historical metadata')
         names.add(item['file'])
@@ -263,10 +256,83 @@ def checked(store, item, limit):
     return body
 
 
-def metadata_bytes(store, item):
+def metadata_descriptor(item):
+    descriptor(item, MAX_INDEX, METADATA)
+    if 'transport' not in item:
+        return
+    transport = item['transport']
+    if type(transport) is not dict:
+        raise ValueError('Invalid retained metadata transport')
+    if transport.get('encoding') != METADATA_SPANS:
+        descriptor(transport, MAX_INDEX)
+        if (transport.get('encoding') != 'gzip-bytes'
+                or not transport['file'].startswith(item['file'].split('-', 1)[0]+'-')
+                or not transport['file'].endswith('.json.gz') or 'transport' in transport):
+            raise ValueError('Invalid retained metadata transport')
+        return
+    if (set(transport) != {'encoding', 'representation', 'stored_bytes', 'stored_sha256', 'chunks', 'spans'}
+            or type(transport['representation']) is not str or transport['representation'] not in {'bytes', 'gunzip'}
+            or not size(transport['stored_bytes'], MAX_INDEX) or not digest(transport['stored_sha256'])
+            or type(transport['chunks']) is not list or not 1 <= len(transport['chunks']) <= MAX_PIECES
+            or type(transport['spans']) is not list or not 1 <= len(transport['spans']) <= MAX_PIECES):
+        raise ValueError('Invalid bounded metadata span table')
+    if transport['representation'] == 'bytes':
+        if item['bytes'] != transport['stored_bytes'] or item['sha256'] != transport['stored_sha256']:
+            raise ValueError('Raw metadata span identity differs')
+    elif not item['file'].endswith('.json'):
+        raise ValueError('Gzip decoding requires a raw JSON metadata identity')
+    names = set()
+    for chunk in transport['chunks']:
+        descriptor(chunk, MAX_CHUNK+65536, METADATA_CHUNK)
+        if (chunk.get('encoding') != 'xz' or not size(chunk.get('raw_bytes'), MAX_CHUNK)
+                or not digest(chunk.get('raw_sha256')) or chunk['file'] in names):
+            raise ValueError('Invalid metadata slab identity')
+        names.add(chunk['file'])
+    total, used = 0, set()
+    for span in transport['spans']:
+        if (type(span) is not list or len(span) != 3 or any(type(value) is not int for value in span)
+                or not 0 <= span[0] < len(transport['chunks']) or span[1] < 0 or span[2] < 1
+                or span[1]+span[2] > transport['chunks'][span[0]]['raw_bytes']):
+            raise ValueError('Invalid metadata byte span')
+        total += span[2]
+        used.add(span[0])
+    if total != transport['stored_bytes'] or len(used) != len(transport['chunks']):
+        raise ValueError('Incomplete or surplus metadata span coverage')
+
+
+def metadata_assets(item):
+    metadata_descriptor(item)
+    transport = item.get('transport', item)
+    return transport['chunks'] if 'transport' in item and transport.get('encoding') == METADATA_SPANS else [transport]
+
+
+def metadata_bytes(store, item, cache=None):
+    metadata_descriptor(item)
     if 'transport' not in item:
         return checked(store, item, MAX_INDEX)
-    raw = inflate(checked(store, item['transport'], MAX_INDEX), item['bytes'])
+    transport = item['transport']
+    if transport.get('encoding') == METADATA_SPANS:
+        cache = {} if cache is None else cache
+        pieces = []
+        for number, start, length in transport['spans']:
+            chunk = transport['chunks'][number]
+            key = (chunk['sha256'], chunk['raw_bytes'], chunk['raw_sha256'])
+            if key not in cache:
+                raw = decode_chunk(checked(store, chunk, MAX_CHUNK+65536), chunk)
+                if len(raw) != chunk['raw_bytes'] or sha(raw) != chunk['raw_sha256']:
+                    raise ValueError('Original metadata slab identity differs')
+                if len(cache) >= 2:
+                    cache.pop(next(iter(cache)))
+                cache[key] = raw
+            raw = cache.pop(key)
+            cache[key] = raw
+            pieces.append(raw[start:start+length])
+        stored = b''.join(pieces)
+        if len(stored) != transport['stored_bytes'] or sha(stored) != transport['stored_sha256']:
+            raise ValueError('Stored metadata span bytes differ')
+        raw = inflate(stored, item['bytes']) if transport['representation'] == 'gunzip' else stored
+    else:
+        raw = inflate(checked(store, transport, MAX_INDEX), item['bytes'])
     if len(raw) != item['bytes'] or sha(raw) != item['sha256']:
         raise ValueError('Original retained metadata identity differs')
     return raw
@@ -386,12 +452,9 @@ def repack(catalog_source, destination, *, progress=None):
     entries, known_files, known_raw, aliases, metadata = [], {}, {}, {}, {}
 
     def retain(item):
-        if 'transport' in item:
-            metadata_bytes(source, item)
-            transport = item['transport']
+        metadata_bytes(source, item)
+        for transport in metadata_assets(item):
             immutable(destination/transport['file'], checked(source, transport, MAX_INDEX))
-        else:
-            immutable(destination/item['file'], checked(source, item, MAX_INDEX))
         metadata[item['file']] = {key: item[key] for key in ('file', 'bytes', 'sha256', 'transport') if key in item}
 
     for item in old.get('retained_metadata', []):
@@ -480,6 +543,184 @@ def repack(catalog_source, destination, *, progress=None):
     name = 'catalog-'+sha(body)+'.json'
     immutable(destination/name, body)
     return name, catalog
+
+
+def archive_binding(entries):
+    return sha('\n'.join(':'.join(str(value) for value in (entry['file'], entry['bytes'], entry['sha256'],
+        entry['raw_bytes'], entry['raw_sha256'], entry['recipe']['sha256'],
+        entry['snapshot_identity']['generated_at'], entry['snapshot_identity']['source_fingerprint']))
+        for entry in entries).encode())
+
+
+def transport_binding(catalog):
+    rows = [archive_binding(catalog['entries'])]
+    for item in catalog.get('legacy_chunk_transports', []):
+        target = item['replacement']
+        rows.append(':'.join(str(value) for value in ('legacy', item['file'], item['bytes'], item['sha256'],
+            item['raw_bytes'], item['raw_sha256'], item['gzip_header_hex'], target['file'],
+            target['bytes'], target['sha256'], target['encoding'])))
+    for item in catalog.get('retained_metadata', []):
+        rows.append(':'.join(str(value) for value in ('metadata', item['file'], item['bytes'], item['sha256'])))
+        if 'transport' not in item:
+            continue
+        target = item['transport']
+        if target.get('encoding') != METADATA_SPANS:
+            rows.append(':'.join(str(value) for value in ('metadata-transport', item['file'],
+                target['file'], target['bytes'], target['sha256'], target['encoding'])))
+            continue
+        rows.append(':'.join(str(value) for value in ('metadata-spans', item['file'], target['encoding'],
+            target['representation'], target['stored_bytes'], target['stored_sha256'])))
+        for chunk in target['chunks']:
+            rows.append(':'.join(str(value) for value in ('metadata-span-chunk', item['file'], chunk['file'],
+                chunk['bytes'], chunk['sha256'], chunk['raw_bytes'], chunk['raw_sha256'], chunk['encoding'])))
+        for span in target['spans']:
+            rows.append(':'.join(str(value) for value in ('metadata-span', item['file'], *span)))
+    return sha('\n'.join(rows).encode())
+
+
+def compact_metadata(catalog_source, destination, *, catalog_gzip=None, progress=None):
+    """Keep original gzip bytes; only decode when restoring a raw JSON identity."""
+    import lzma
+    source = Store(catalog_source)
+    old = source.load()
+    destination = Path(destination)
+    if destination.exists() or any(part.is_symlink() for part in destination.parents):
+        raise ValueError('Metadata compaction requires a new nonsymlink destination')
+    destination.mkdir(parents=True)
+    copied, active = {}, set()
+
+    def copy_asset(item, limit):
+        previous = copied.get(item['file'])
+        if previous is not None:
+            if any(previous[key] != item[key] for key in ('bytes', 'sha256')):
+                raise ValueError('Conflicting copied archive identity')
+            return
+        immutable(destination/item['file'], checked(source, item, limit))
+        copied[item['file']] = item
+
+    for entry in old['entries']:
+        copy_asset(entry['recipe'], MAX_INDEX)
+        active.add(entry['recipe']['file'])
+        for chunk in recipe_for(source, entry)['chunks']:
+            copy_asset(chunk, MAX_CHUNK+65536)
+    retained, normalized, pending_entries = {}, {}, {}
+    normalized_bytes = 0
+
+    def retain_bytes(item, body, preferred=None):
+        nonlocal normalized_bytes
+        descriptor(item, MAX_INDEX, METADATA)
+        if len(body) != item['bytes'] or sha(body) != item['sha256']:
+            raise ValueError('Original metadata source differs')
+        if item['file'] in retained:
+            previous = retained[item['file']]
+            if any(previous[key] != item[key] for key in ('bytes', 'sha256')):
+                raise ValueError('Conflicting original metadata identity')
+            return
+        plain = {key: item[key] for key in ('file', 'bytes', 'sha256')}
+        if item['file'] in active:
+            if item['file'] not in copied:
+                raise ValueError('Active metadata was not copied')
+            retained[item['file']] = plain
+            return
+        stored, representation = body, 'bytes'
+        if item['file'].endswith('.json'):
+            stored = preferred if preferred is not None else gzip.compress(body, mtime=0)
+            if inflate(stored, MAX_INDEX) != body or len(stored) > MAX_INDEX:
+                raise ValueError('Raw metadata gzip source differs')
+            representation = 'gunzip'
+        digest = sha(stored)
+        if digest not in normalized:
+            normalized_bytes += len(stored)
+            # A pool is an incremental storage batch, not an unbounded history.
+            if normalized_bytes > 128 * 1024**2:
+                raise ValueError('Metadata pool exceeds its batch bound; keep original archive')
+            normalized[digest] = stored
+        pending_entries[item['file']] = (digest, representation)
+        retained[item['file']] = plain
+
+    for item in old.get('retained_metadata', []):
+        target = item.get('transport', {})
+        if target.get('encoding') == METADATA_SPANS:
+            for asset in metadata_assets(item):
+                copy_asset(asset, MAX_INDEX)
+            retained[item['file']] = item
+            continue
+        body = metadata_bytes(source, item)
+        preferred = checked(source, target, MAX_INDEX) if target.get('encoding') == 'gzip-bytes' else None
+        retain_bytes(item, body, preferred)
+        if preferred is not None:
+            retain_bytes({key: target[key] for key in ('file', 'bytes', 'sha256')}, preferred)
+    catalog_bytes = source.fetch(source.catalog if source.remote else Path(source.catalog), MAX_INDEX)
+    raw_item = dict(file='catalog-'+sha(catalog_bytes)+'.json', bytes=len(catalog_bytes), sha256=sha(catalog_bytes))
+    packed_catalog = None
+    if catalog_gzip is not None:
+        packed_catalog = local_file(catalog_gzip, MAX_INDEX)
+        gzip_item = dict(file=Path(catalog_gzip).name, bytes=len(packed_catalog), sha256=sha(packed_catalog))
+        descriptor(gzip_item, MAX_INDEX, METADATA)
+        if (not gzip_item['file'].startswith('catalog-') or not gzip_item['file'].endswith('.json.gz')
+                or inflate(packed_catalog, MAX_INDEX) != catalog_bytes):
+            raise ValueError('Previous compressed catalog identity differs')
+        retain_bytes(gzip_item, packed_catalog)
+    retain_bytes(raw_item, catalog_bytes, packed_catalog)
+    if len(retained) > MAX_ENTRIES:
+        raise ValueError('Retained metadata table exceeds its unchanged bound')
+    chunks, locations, buffer = [], {}, bytearray()
+
+    def flush():
+        if not buffer:
+            return
+        raw = bytes(buffer)
+        packed = lzma.compress(raw, format=lzma.FORMAT_XZ, preset=6)
+        item = dict(file='metadata-'+sha(packed)+'.bin.xz', bytes=len(packed), sha256=sha(packed),
+            raw_bytes=len(raw), raw_sha256=sha(raw), encoding='xz')
+        if decode_chunk(packed, item) != raw:
+            raise ValueError('Metadata slab codec changed bytes')
+        immutable(destination/item['file'], packed)
+        chunks.append(item)
+        buffer.clear()
+
+    for digest, stored in sorted(normalized.items(), key=lambda row: (len(row[1]), row[0])):
+        offset, spans = 0, []
+        while offset < len(stored):
+            length = min(MAX_CHUNK-len(buffer), len(stored)-offset)
+            spans.append([len(chunks), len(buffer), length])
+            buffer.extend(stored[offset:offset+length])
+            offset += length
+            if len(buffer) == MAX_CHUNK:
+                flush()
+        locations[digest] = spans
+    flush()
+    for file, (digest, representation) in pending_entries.items():
+        local, positions, spans = [], {}, []
+        for number, start, length in locations[digest]:
+            chunk = chunks[number]
+            if chunk['file'] not in positions:
+                positions[chunk['file']] = len(local)
+                local.append(chunk)
+            spans.append([positions[chunk['file']], start, length])
+        retained[file]['transport'] = dict(encoding=METADATA_SPANS, representation=representation,
+            stored_bytes=len(normalized[digest]), stored_sha256=digest, chunks=local, spans=spans)
+    metadata_stored = {}
+    for item in retained.values():
+        for asset in metadata_assets(item):
+            metadata_stored[asset['file']] = asset
+    catalog = dict(old, packed_at=datetime.now(timezone.utc).isoformat(),
+        previous_catalog_sha256=sha(catalog_bytes), retained_metadata=sorted(retained.values(), key=lambda row: row['file']),
+        prior_reconstruction_attestations=old.get('reconstruction_attestations', []), reconstruction_attestations=[],
+        metadata_original_gzip_bytes_preserved_without_reencoding=True,
+        summary=dict(old.get('summary', {}), retained_metadata_files=len(retained),
+            metadata_bytes=sum(item['bytes'] for item in metadata_stored.values()),
+            original_metadata_bytes=sum(item['bytes'] for item in retained.values()),
+            metadata_slab_files=len({item['file'] for item in chunks})))
+    validate_catalog(catalog)
+    body = encoded(catalog)
+    if len(body) > MAX_INDEX:
+        raise ValueError('Compacted catalog exceeds its unchanged bound')
+    filename = 'catalog-'+sha(body)+'.json'
+    immutable(destination/filename, body)
+    if progress:
+        progress(catalog['summary'])
+    return filename, catalog
 
 
 def text_parser():
@@ -625,9 +866,20 @@ def main():
     parser.add_argument('--restore', help='Exact original filename from the catalog')
     parser.add_argument('--restore-asset', help='Exact superseded gzip chunk or metadata filename from this catalog')
     parser.add_argument('--repack', help='Local or HTTPS catalog: retain originals using bounded gzip/XZ chunks')
+    parser.add_argument('--compact-metadata', help='Catalog whose inactive metadata should use exact byte spans')
+    parser.add_argument('--catalog-gzip', type=Path, help='Exact previous catalog gzip to retain during metadata compaction')
     parser.add_argument('--output', type=Path, help='Destination directory; existing originals are never overwritten')
     parser.add_argument('--pack', nargs='+', type=Path, help='Repository-only: immutable full snapshot files')
     args = parser.parse_args()
+    if args.compact_metadata:
+        if args.pack or args.repack or args.catalog or args.restore or args.restore_asset or not args.output:
+            parser.error('--compact-metadata requires --output and no other action')
+        filename, catalog = compact_metadata(args.compact_metadata, args.output, catalog_gzip=args.catalog_gzip)
+        print(json.dumps(dict(catalog=filename, summary=catalog['summary'],
+            exact_reconstruction_still_requires_independent_receipts=True)))
+        return
+    if args.catalog_gzip:
+        parser.error('--catalog-gzip requires --compact-metadata')
     if args.repack:
         if args.pack or args.catalog or args.restore or args.restore_asset or not args.output:
             parser.error('--repack requires --output and no other action')
