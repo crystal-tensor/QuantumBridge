@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "milestone": "owner_top10_half_acceptance_20261201",
+  "recorded_at": "2026-12-01T10:11:07.384489+00:00",
+  "deadline_beijing": "2026-12-04T17:50:00+08:00",
+  "state": "ACTIVE_HIGH_RISK_UNVERIFIED",
+  "current_source_fingerprint": "221c15c7a2606674737a8214f10dc60df63780df7dbf7a7350c734c3b221d22b",
+  "required_module_entries": 6809,
+  "accepted_module_entries": 38,
+  "additional_required_module_entries": 6771,
+  "all_ten_met": false,
+  "full_public_denominator_closed": false,
+  "candidate_entry_counts_are_not_unique_function_counts": true,
+  "aliases_inheritance_and_cross_family_overlap_require_individual_coverage": true,
+  "aliases_do_not_increase_unique_function_acceptance": true,
+  "partial_unverified_tests_or_passthrough_not_counted_as_complete": true,
+  "frozen_target_is_a_floor_not_permission_to_remove_later_discovered_scope": true,
+  "entire_project_deadline": "2027-05-11T23:59:59+08:00",
+  "no_completion_guarantee_from_target_or_plan": true,
+  "target_compressed_sha256": "feb981d4487104bc5cec3ffb8d54eed7f5ab6a168b20f11d85c820b2ee70ea97",
+  "target_original_rows": 13612,
+  "planner_sha256": "304b73549d71606697e9f6b85f5700a8f02f217a693c47c93f67b952c423cfe3",
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_complete_contracts": 40,
+      "current_complete_contracts": 0,
+      "additional_required": 40,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 61,
+        "function": 19
+      }
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_complete_contracts": 2918,
+      "current_complete_contracts": 0,
+      "additional_required": 2918,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 805,
+        "function": 1109,
+        "method": 3921
+      }
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_complete_contracts": 10,
+      "current_complete_contracts": 0,
+      "additional_required": 10,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 17,
+        "function": 2
+      }
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_complete_contracts": 1958,
+      "current_complete_contracts": 38,
+      "additional_required": 1920,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 944,
+        "function": 579,
+        "method": 2392
+      }
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_complete_contracts": 232,
+      "current_complete_contracts": 0,
+      "additional_required": 232,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 93,
+        "function": 75,
+        "method": 296
+      }
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_complete_contracts": 358,
+      "current_complete_contracts": 0,
+      "additional_required": 358,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 285,
+        "function": 29,
+        "method": 401
+      }
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_complete_contracts": 347,
+      "current_complete_contracts": 0,
+      "additional_required": 347,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 215,
+        "function": 89,
+        "method": 389
+      }
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_complete_contracts": 457,
+      "current_complete_contracts": 0,
+      "additional_required": 457,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 243,
+        "function": 69,
+        "method": 601
+      }
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_complete_contracts": 429,
+      "current_complete_contracts": 0,
+      "additional_required": 429,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "callable": 85,
+        "class": 305,
+        "function": 468
+      }
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_complete_contracts": 60,
+      "current_complete_contracts": 0,
+      "additional_required": 60,
+      "state": "NOT_MET",
+      "kind_counts": {
+        "class": 120
+      }
+    }
+  ],
+  "owner_request": "Within three days, reach at least50% complete acceptance in each of the first ten displayed module families; stop nonessential work.",
+  "frozen_scope_sha256": "08980dd85cf9676b82475dbf83f4842ef2f38900cb058ff98143a57b8c488ad5",
+  "goal_document_sha256": "b124dde5cf2851821c4943432937a41915a67866404d1f34745bb9a583a2d1c6",
+  "page_snapshot_scientific_timestamp_not_refreshed": true,
+  "unique_new_function_acceptances": 0,
+  "all_ten_module_targets_met": false,
+  "deadline_feasibility": "HIGH_RISK_NOT_CURRENTLY_SUPPORTED_BY_VALIDATION_EVIDENCE",
+  "paused_work": [
+    "Further single-issue TF mixed-AD prototypes",
+    "TF lifetime-candidate promotion pending broader integration",
+    "New Studio or decorative page features",
+    "Noncritical census/metadata refinements"
+  ],
+  "preserved_gates": [
+    "No source/test/tolerance weakening",
+    "No removal of target rows",
+    "Dual original SDK reference profiles",
+    "Native SDK-free calls",
+    "Actual exit receipts and source hashes",
+    "No mock presented as real supplier service",
+    "No new paid or hardware jobs in this local batch"
+  ],
+  "workstreams": [
+    {
+      "id": "A",
+      "families": [
+        "pennylane",
+        "qml",
+        "qml top-level"
+      ],
+      "focus": "Shared operations, measurements, templates, transforms and Device/QNode protocols; individual exposure contracts."
+    },
+    {
+      "id": "B",
+      "families": [
+        "qiskit",
+        "qiskit_aer"
+      ],
+      "focus": "Existing operators/channels, circuits, compiler and backend/result contracts, then missing shared simulation paths."
+    },
+    {
+      "id": "C",
+      "families": [
+        "openfermion",
+        "qiskit_nature",
+        "qiskit_algorithms"
+      ],
+      "focus": "Independent fermion/operator algebra, chemistry models and actual solver calls."
+    },
+    {
+      "id": "D",
+      "families": [
+        "qiskit_ibm_runtime",
+        "plugins / plugin-adjacent discovery"
+      ],
+      "focus": "Provider/client/plugin lifecycle; real-service authority remains separately unverified."
+    }
+  ],
+  "execution_order": [
+    "Freeze existing ten families and IDs",
+    "Batch original Native and real reference tests of existing implementations",
+    "Close per-entry contract gaps and implement missing behavior",
+    "Repeat the same frozen references and SDK-free integration",
+    "Publish only evidence-backed acceptance changes"
+  ],
+  "daily18_observation": "Actual publication time recorded separately; do not pre-credit18:00 or refresh old scientific evidence."
+}
