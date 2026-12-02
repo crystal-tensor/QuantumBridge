@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-12-02T14:25:58.445254+00:00",
-  "state": "PREPARED_NOT_YET_PUBLISHED_OR_VERIFIED",
+  "recorded_at": "2026-12-02T15:02:33.147311+00:00",
+  "state": "PUBLISHED_ACTUAL_BYTES_AND_DESKTOP_MOBILE_VERIFIED",
   "source_fingerprint": "faa1016ac5f961728916eaa4e5818d892ce6c59acd6f88471a1d26e86149da79",
   "snapshot_generated_at": "2026-12-02T13:56:54.753124+00:00",
   "current_distinct_full_native_contracts": 254,
@@ -36,7 +36,7 @@
   "complete_download_sha256": "8a7fb5b7995f0b2eeabc3b821cad4dad0533a1a88fe7a8c05743728f3331dcd7",
   "core_source_included": false,
   "main_branch_not_modified": true,
-  "desktop_mobile_navigation_not_yet_certified": true,
+  "desktop_mobile_navigation_not_yet_certified": false,
   "deadline": "2027-05-11T23:59:59+08:00",
   "sprint_deadline_beijing": "2026-12-04T17:50:00+08:00",
   "delivery_risk": "HIGH_RISK_UNVERIFIED",
@@ -1500,5 +1500,44 @@
         "reason": "private_local_path"
       }
     ]
-  }
+  },
+  "source_data_pages_commit": "73aca1a6f48b167ab9d45e47853cb801602e344e",
+  "main_head": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "online_byte_verification_sha256": "82ebe33d8a383c1719ae3e96b2fcab4516fed3319e06bea989410a58e8e255b8",
+  "browser_online_report_sha256": "8f63b980ade5b985205fd2b14a7ba20785e1b1de88f29c9787b236c782d0e378",
+  "fresh_critical_dependency_HTTP_report_sha256": "214dbeeb1053ce44a49bce789b1d86513feef5261793ab5786de66a78900333c",
+  "fresh_critical_dependency_HTTP_files": 25,
+  "browser_online_recorded_at": "2026-12-02T15:00:50.427Z",
+  "all_changed_online_bytes_verified": true,
+  "complete_online_gzip_and_byte_view_replay": true,
+  "desktop_mobile_navigation_verified": true,
+  "local_shared_8765_navigation_verified": true,
+  "original_qualifying_contract_evidence_dates_not_refreshed": true,
+  "observer_generated_at_not_restamped": "2026-12-02T13:56:54.753124+00:00",
+  "prior_provisional_receipt": {
+    "commit": "73aca1a6f48b167ab9d45e47853cb801602e344e",
+    "path": "src/progress/data/delivery-20261202-contracts254.json",
+    "sha256": "5d09aa1d737eb5464c94b217c43c67a559d1cc74e166c1fa6777016c42d76a56"
+  },
+  "obsolete_transport_objects_retired": 31,
+  "original_objects_in_exact_verified_immutable_Git_history": true,
+  "selected_cached_TF_failures_retained_each_profile": 4,
+  "original_three_named_crashes_and_all13_observations_retained": true,
+  "original_diagnostics_retained": 75,
+  "selected_full_core_suite_accepted": false,
+  "late_halfday_publication_not_backdated": true,
+  "actual_observer_qualified_at": "2026-12-02T15:02:33.147213+00:00",
+  "actual_daily18_evidence_ready_at": "2026-12-02T15:02:33.147213+00:00",
+  "daily18_lateness_seconds": 18153.147213,
+  "Node_final_16_observer_groups_normal": true,
+  "Root_Node_binding_before": {
+    "passed": 29,
+    "failed": 3
+  },
+  "Root_Node_binding_after": {
+    "passed": 32,
+    "failed": 0
+  },
+  "original_failed_tooling_and_browser_receipts_retained": true,
+  "new_scientific_verifications_by_observer": 0
 }
