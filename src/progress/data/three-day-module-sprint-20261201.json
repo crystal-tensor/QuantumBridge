@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "milestone": "owner_top10_half_acceptance_20261201",
-  "recorded_at": "2026-12-02T07:53:03.375526+00:00",
+  "recorded_at": "2026-12-02T09:37:54.999283+00:00",
   "deadline_beijing": "2026-12-04T17:50:00+08:00",
   "state": "ACTIVE_HIGH_RISK_UNVERIFIED",
-  "current_source_fingerprint": "4d22eabbaa380170f993b6369862c56d1bd55ec867e7955f19eb862ab470108d",
+  "current_source_fingerprint": "d520645ceece0ac31f4f0cad2713d4140c33348020e85b90a6282c07d3f99dbf",
   "modules": [
     {
       "family": "openfermion",
@@ -104,8 +104,8 @@
       "family": "pennylane",
       "frozen_denominator": 5835,
       "required_complete_contracts": 2918,
-      "current_complete_contracts": 89,
-      "additional_required": 2829,
+      "current_complete_contracts": 93,
+      "additional_required": 2825,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 805,
@@ -13766,8 +13766,8 @@
     }
   ],
   "required_module_entries": 6809,
-  "accepted_module_entries": 198,
-  "additional_required_module_entries": 6611,
+  "accepted_module_entries": 202,
+  "additional_required_module_entries": 6607,
   "all_ten_met": false,
   "full_public_denominator_closed": false,
   "candidate_entry_counts_are_not_unique_function_counts": true,
