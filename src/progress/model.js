@@ -29,9 +29,8 @@ export function functionEvidenceFilename(review) {
   const legacy = `function-contracts-${fingerprint}.json.gz`;
   if (review.evidence_bundle_file === undefined) return legacy;
   const file = review.evidence_bundle_file;
-  const prefix = `function-contracts-${fingerprint}`;
-  return typeof file === "string" && file.startsWith(prefix) &&
-    /^function-contracts-[0-9a-f]{64}(?:-[a-z0-9]+)*\.json\.gz$/.test(file) ? file : null;
+  const pattern = new RegExp(`^[a-z][a-z0-9]*(?:-[a-z0-9]+)*-${fingerprint}(?:-[a-z0-9]+)*\\.json\\.gz$`);
+  return typeof file === "string" && pattern.test(file) ? file : null;
 }
 export const deferredManifestFields = ["verification", "test_contexts", "runtime_census", "goal_execution", "strict_backlog", "diagnostic_observations", "tests"];
 export function validDeferredManifestFields(fields) {
@@ -133,11 +132,13 @@ export function currentVerification(manifest) {
   const failureIds = profile => Object.hasOwn(profile || {}, "current_selected_unique_failure_ids") ?
     profile.current_selected_unique_failure_ids : profile?.current_selected_unique_native_failure_ids;
   const workerProfiles = [];
-  if (!Array.isArray(reviewBatch?.profiles) && Array.isArray(reviewBatch?.workers)) {
+  const declaredWorkers = reviewBatch?.workers || reviewBatch?.current_results;
+  const separateStrictScope = !Array.isArray(reviewBatch?.workers) && Array.isArray(reviewBatch?.current_results);
+  if (!Array.isArray(reviewBatch?.profiles) && Array.isArray(declaredWorkers)) {
     const declared = reviewBatch.current_selected_strict_failure_ids;
     if (declared && Object.keys(declared).length === 2) for (const profile of ["main", "alternate"]) {
       const ids = declared[profile];
-      const workers = reviewBatch.workers.filter(worker => worker && worker.profile === profile && worker.lane === "strict" &&
+      const workers = declaredWorkers.filter(worker => worker && worker.profile === profile && worker.lane === "strict" &&
         worker.source_fingerprint === manifest.source.fingerprint);
       if (!Array.isArray(ids) || ids.some(id => typeof id !== "string" || !id) || new Set(ids).size !== ids.length || workers.length !== 1) continue;
       const worker = workers[0], proof = rows.find(row => row.name === worker.name && row.profile === profile &&
@@ -166,14 +167,15 @@ export function currentVerification(manifest) {
     batch?.retained_original_cached_mixed_AD_failures_each_profile;
   const declaredCounts = coreKey ? Object.fromEntries(Object.entries(reviewedProfiles).map(([profile, profiles]) =>
     [profile, profiles.length === 1 ? (Object.hasOwn(profiles[0], "native_strict_failures") ?
-      profiles[0].native_strict_failures : Number.isSafeInteger(nativeCounts) ? nativeCounts : nativeCounts?.[profile]) : undefined])) :
+      profiles[0].native_strict_failures : Number.isSafeInteger(nativeCounts) ? nativeCounts :
+        nativeCounts?.[profile] ?? (separateStrictScope ? failureIds(profiles[0]).length : undefined)) : undefined])) :
     review?.current_selected_unique_failures_each_profile;
   const countMap = declaredCounts && typeof declaredCounts === "object" && !Array.isArray(declaredCounts) &&
     Object.keys(declaredCounts).length === 2 && ["main", "alternate"].every(profile => Object.hasOwn(declaredCounts, profile));
   const reviewCounts = Object.fromEntries(["main", "alternate"].map(profile => [profile,
     Number.isSafeInteger(declaredCounts) ? declaredCounts : countMap ? declaredCounts[profile] : undefined]));
   const reviewMatches = reviewShape && review?.source_fingerprint === manifest.source.fingerprint &&
-    Object.entries(failures).every(([profile, ids]) => Number.isSafeInteger(reviewCounts[profile]) && reviewCounts[profile] >= 0 &&
+    Object.entries(separateStrictScope ? reviewedFailures : failures).every(([profile, ids]) => Number.isSafeInteger(reviewCounts[profile]) && reviewCounts[profile] >= 0 &&
       ids.length === reviewCounts[profile] &&
       ids.length === reviewedFailures[profile].length && ids.every((id, index) => id === reviewedFailures[profile][index]));
   const batchMatches = (batch?.source_fingerprint || batch?.native_fingerprint) === manifest.source.fingerprint;
@@ -247,7 +249,7 @@ export function currentVerification(manifest) {
       failureIds.every((id,index)=>id===expected[index]);
     return {profile:identifier,baseProfile:profile.profile,counts,failureIds,matches,proofCount:proofs.length};
   });
-  return { rows, failures, review, reviewCounts, reviewMatches, reviewedFailures, reviewBatch, reports, batch, batchMatches, references };
+  return { rows, failures, review, reviewCounts, reviewMatches, reviewedFailures, reviewBatch, reports, batch, batchMatches, references, separateStrictScope };
 }
 export function abnormalObservations(goal = {}) {
   const observations = new Map();

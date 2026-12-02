@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "milestone": "owner_top10_half_acceptance_20261201",
-  "recorded_at": "2026-12-01T20:11:40.007603+00:00",
+  "recorded_at": "2026-12-02T07:53:03.375526+00:00",
   "deadline_beijing": "2026-12-04T17:50:00+08:00",
   "state": "ACTIVE_HIGH_RISK_UNVERIFIED",
-  "current_source_fingerprint": "45aac0df4fafc8b4777fe277436c41455b7c0d09f89ed0e4aa795c5963c977a9",
+  "current_source_fingerprint": "4d22eabbaa380170f993b6369862c56d1bd55ec867e7955f19eb862ab470108d",
   "modules": [
     {
       "family": "openfermion",
@@ -104,8 +104,8 @@
       "family": "pennylane",
       "frozen_denominator": 5835,
       "required_complete_contracts": 2918,
-      "current_complete_contracts": 50,
-      "additional_required": 2868,
+      "current_complete_contracts": 89,
+      "additional_required": 2829,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 805,
@@ -5987,8 +5987,8 @@
       "family": "qiskit",
       "frozen_denominator": 3915,
       "required_complete_contracts": 1958,
-      "current_complete_contracts": 68,
-      "additional_required": 1890,
+      "current_complete_contracts": 109,
+      "additional_required": 1849,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 944,
@@ -13766,8 +13766,8 @@
     }
   ],
   "required_module_entries": 6809,
-  "accepted_module_entries": 118,
-  "additional_required_module_entries": 6691,
+  "accepted_module_entries": 198,
+  "additional_required_module_entries": 6611,
   "all_ten_met": false,
   "full_public_denominator_closed": false,
   "candidate_entry_counts_are_not_unique_function_counts": true,

@@ -9,21 +9,21 @@
   <link rel="stylesheet" href="./src/progress/progress.css?observer=source-20261130">
 </head>
 <body>
-  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="118" data-current-native-contracts="130" data-previous-contracts="38" data-new-contracts="80" data-contract-source="45aac0df4fafc8b4777fe277436c41455b7c0d09f89ed0e4aa795c5963c977a9" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-02 工程进展更新：118 条目标入口、130 项 Native 函数完整合同</strong>
-    <p data-owner-sprint="20261201"><strong>三天优先冲刺：</strong>前十模块各至少 50%，截止 2026-12-04 17:50（北京时间）。冻结分母要求至少 6,809 条模块入口，当前完整验收 118 条，尚差 6,691 条。模块入口包含类、继承与重导出，不等于独立函数数。Qiskit 68/3,915，PennyLane 50/5,835；其余八个冻结模块尚无完整入口验收。三天达标仍为高风险、未验证。Studio、非必要清点和展示扩展保持暂停，不降低测试或缩小分母。<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>前十项冻结目标与实际差距</a>。</p>
-    <p>验收指标与模块图按目标入口计：相对上次线上快照 38 条，当前 118 条，净增 80 条；Native 清单另有 130 项函数完整合同（本地冻结合同），两个群体不相加。这是此前核心批次已完成并在当前源码下重跑的合同，不是本次网页更新增加的函数。15 个参数化门入口虽已推进数值存储、复制、修复和物理执行拒绝协议，仍有缺口，继续标为部分实现。</p>
-    <p>实际采集时间见下方快照信息。发布身份、线上字节及桌面/手机核验时间另见交付收据，不预记 18:00 日报。<a href="./src/progress/data/delivery-20261202-contracts130.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史同名数据恢复收据</a>。</p>
+  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="198" data-current-native-contracts="247" data-previous-contracts="118" data-new-contracts="80" data-contract-source="4d22eabbaa380170f993b6369862c56d1bd55ec867e7955f19eb862ab470108d" data-checkpoint-phase="current-contracts">
+    <strong>2026-12-02 工程进展更新：198 条目标入口、247 项 Native 函数完整合同</strong>
+    <p data-owner-sprint="20261201"><strong>三天优先冲刺：</strong>前十模块各至少 50%，截止 2026-12-04 17:50（北京时间）。冻结分母要求至少 6,809 条模块入口，当前完整验收 198 条，尚差 6,611 条。模块入口包含类、继承与重导出，不等于独立函数数。Qiskit 109/3,915，PennyLane 89/5,835；其余八个冻结模块尚无完整入口验收。三天达标仍为高风险、未验证。Studio、非必要清点和展示扩展保持暂停，不降低测试或缩小分母。<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>前十项冻结目标与实际差距</a>。</p>
+    <p>验收指标与模块图按目标入口计：相对上次线上快照 118 条，当前 198 条，净增 80 条；Native 清单有 247 项函数完整合同，比上次 130 项增加 117 项，两个群体不相加。这是已在当前冻结源码下实际复验的合同，不是本次网页更新增加的函数。稀疏复制与化简仍有深层对象、交换乘积等缺口；另有六个查询接口正在独立验证，尚未计入上述数字。</p>
+    <p>实际采集时间见下方快照信息。发布身份、线上字节及桌面/手机核验时间另见交付收据，不预记 18:00 日报。<a href="./src/progress/data/delivery-20261202-contracts247.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史同名数据恢复收据</a>。</p>
     <p data-halfday-publication="2026-12-02" data-browser-status="pending"><strong>本次发布核验另行登记。</strong>此前超时、失败和退出异常继续保留；旧快照的浏览器通过结论不能移用于本次数据，推送成功也不等于线上部署核验完成。</p>
     <details><summary>查看合同范围、严格失败与证据边界</summary>
-      <p>冻结源码指纹：<code>45aac0df4fafc8b4777fe277436c41455b7c0d09f89ed0e4aa795c5963c977a9</code>。双环境数值数据专项各 2,532/2,532，真实 SDK 对照各 1,635/1,635，选定广泛参考范围各 11,077/11,077；SDK-free 实际安装 8,742/8,742。原严格边界组各 144 项，140 通过、4 失败，保留原始失败身份。范围交叠，不能相加为全库通过；各项保留实际执行时间。</p>
-      <p>完整合同只适用于逐函数清单中的明确入口，不认证整个类、模块或供应商服务。15 个参数化入口的非有限数据传输与扩展标量合同仍未封闭。原 TensorFlow 缓存混合导数四项失败继续保留；此前私有原型和诊断不计 Native 函数验收，选定通过不覆盖历史更广范围的失败。</p>
-      <p>原保护基线 1,373 个文件：1,317 个从未迁移，56 个文件的 126 个案例已有精确迁移记录。后增测试的迁移另列，不与原保护基线混算；本次核心批次只迁移后增的 45 个数据合同案例，没有修改原保护基线。17,490 个验证记录保留原始 ID、来源、日期、哈希、退出收据及失败；局部通过、重复环境和存档重放均不等于新增函数。</p>
+      <p>冻结源码指纹：<code>4d22eabbaa380170f993b6369862c56d1bd55ec867e7955f19eb862ab470108d</code>。247 项已有完整函数合同已在此源码下实际复验。SDK-free 实际安装专项共 12,280 项，12,279 通过、1 失败、0 跳过；混合宽度 from_list 的差异继续保留。双环境选定严格边界组各有 4 项失败，完整严格套件未通过。各范围交叠，不能相加为全库通过；执行时间和退出回执逐项保留。</p>
+      <p>完整合同只适用于逐函数清单中的明确入口，不认证整个类、模块或供应商服务。稀疏复制、符号化简、kernel 标签边界和部分框架微分仍有未封闭合同。原 TensorFlow 缓存混合导数四项失败继续保留；本批的系统文件打开错误及一次 SIGSEGV 已拒收，后续正常重跑不抹去异常，也不证明系统稳定性已修复。</p>
+      <p>原保护基线 1,373 个文件：1,316 个从未迁移，57 个文件的 128 个案例已有精确迁移记录。后增测试的迁移另列，共 12 条记录、126 个案例，不与原保护基线混算；本次核心批次没有修改原测试或迁移旧断言。20,240 个验证记录保留原始 ID、来源、日期、哈希、退出收据及失败；局部通过、重复环境和存档重放均不等于新增函数。</p>
       <p>本次观察页不额外增加函数。完整下载与历史恢复保留；标准 gzip 压缩只改变传输字节，原始 JSON、证据身份和日期完全保留。既有读取格式、单项资源边界、450 MiB 数据门禁及 1 GB 站点门禁不放宽。</p>
       <p>运行时元数据保留 11 月 21 日原采集时间；27 条真机收据保留 11 月 19 日原时间，不代表十九方向业务均已验收。本批没有硬件或收费任务。逐函数分母仍未封闭，首次审查已逾期；2027 年 5 月 11 日硬截止不变，交付预测仍为高风险、未验证。</p>
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts130-20261202"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts247-20261202"></script>
 </body>
 </html>
