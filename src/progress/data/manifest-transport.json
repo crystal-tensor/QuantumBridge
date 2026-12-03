@@ -2,48 +2,48 @@
   "format": "quantumbridge.snapshot-transport.v2",
   "purpose": "TRANSPORT_REPLAY_NOT_NEW_VERIFICATION",
   "snapshot_identity": {
-    "generated_at": "2026-12-03T06:04:33.211371+00:00",
-    "source_fingerprint": "d1c6d15661d46149f9e44a12695611cff185f016c36c907fbecdfc013bd24053"
+    "generated_at": "2026-12-03T10:35:57.950234+00:00",
+    "source_fingerprint": "9eea7aff056ca5c7b6ef3503c6210cad5093c288fcf11f04b56fbb6de1c0c1a0"
   },
   "compact_json": {
-    "bytes": 1550474365,
-    "sha256": "ce9995138c9004db0fd7f378eed0ac9386b3efe0e1cf158e5b260c233ef86f18"
+    "bytes": 1610058594,
+    "sha256": "d9b683cad5bfa7f40b0cb355700bb0dc12d4275ef89272bdc5014de9ceab6561"
   },
   "original_json": {
-    "bytes": 1550474365,
-    "sha256": "ce9995138c9004db0fd7f378eed0ac9386b3efe0e1cf158e5b260c233ef86f18"
+    "bytes": 1610058594,
+    "sha256": "d9b683cad5bfa7f40b0cb355700bb0dc12d4275ef89272bdc5014de9ceab6561"
   },
   "original_index": {
-    "file": "manifest-full-index-a35a21d09aecf1b88a5ea9186221d10198a7c6d0e0496b7760a2f31143b4c3c4.json.gz",
+    "file": "manifest-full-index-f290398fdb848bbca067b84caae52070b5feb722261c48b814db10f9f751858f.json.gz",
     "bytes": 594,
-    "sha256": "a35a21d09aecf1b88a5ea9186221d10198a7c6d0e0496b7760a2f31143b4c3c4",
+    "sha256": "f290398fdb848bbca067b84caae52070b5feb722261c48b814db10f9f751858f",
     "encoding": "gzip-bytes"
   },
   "current_index": {
     "file": "manifest.json",
     "bytes": 810,
-    "sha256": "33350f6769e287ed7c7f0c4b54671440762e57c23630976f56f998ae10a39b8a"
+    "sha256": "9ceb71ea7f3db154f42dab4208a7e62d73333ffc48ffea0f97e9e770477224d5"
   },
   "complete_download": {
     "file": "manifest.json.gz",
-    "bytes": 81798661,
-    "sha256": "018d4c2b78719592feacd4bd312b2fa8088f320b175d2a6c6548f8a0dfc3e1f8"
+    "bytes": 84287053,
+    "sha256": "01407926145faee55b7804fb792e5170acde1e6dc8c225b93849179f598f5956"
   },
   "previous_base": {
-    "file": "manifest-index-c5f2679308ace618100893c77dab5b887c628b92bed2d2c9e611045b9fea19e9.json.gz",
-    "bytes": 517240,
-    "sha256": "c5f2679308ace618100893c77dab5b887c628b92bed2d2c9e611045b9fea19e9",
+    "file": "manifest-index-115b14ce2f8802989536dffa442b5e99a244959e544f6a0f469bc73e20e3c208.json.gz",
+    "bytes": 529219,
+    "sha256": "115b14ce2f8802989536dffa442b5e99a244959e544f6a0f469bc73e20e3c208",
     "snapshot_identity": {
-      "generated_at": "2026-12-02T13:56:54.753124+00:00",
-      "source_fingerprint": "faa1016ac5f961728916eaa4e5818d892ce6c59acd6f88471a1d26e86149da79"
+      "generated_at": "2026-12-03T06:04:33.211371+00:00",
+      "source_fingerprint": "d1c6d15661d46149f9e44a12695611cff185f016c36c907fbecdfc013bd24053"
     },
-    "restored_original_bytes": 1463950939,
-    "restored_original_sha256": "a3ded11cdd52a39a3d1e2224514957dc9712e59824b909e2e9160c1ea15d3d8f"
+    "restored_original_bytes": 1550474365,
+    "restored_original_sha256": "ce9995138c9004db0fd7f378eed0ac9386b3efe0e1cf158e5b260c233ef86f18"
   },
   "prior_encoding_receipt": {
-    "file": "manifest-transport-9253a1756808775977dbb9263efc529f96c28ed478574fe8e5bc80169676a4fb.json",
-    "bytes": 2290,
-    "sha256": "9253a1756808775977dbb9263efc529f96c28ed478574fe8e5bc80169676a4fb"
+    "file": "manifest-transport-1409ad9bc6a302e3e5f493cf2d8ede171a576ec36caa892a743eb35e06605831.json",
+    "bytes": 2289,
+    "sha256": "1409ad9bc6a302e3e5f493cf2d8ede171a576ec36caa892a743eb35e06605831"
   },
   "structured_json_transport": {
     "complete_snapshot_bytes_unchanged": true,

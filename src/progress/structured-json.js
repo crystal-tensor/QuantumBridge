@@ -3,8 +3,18 @@ const MAX_BYTES = 4 * 1024 ** 3;
 export const structuredJSONLeafLimit = 8 * 1024 ** 2;
 const decode = bytes => new TextDecoder('utf-8', { fatal: true }).decode(bytes);
 const whitespace = bytes => bytes.length <= structuredJSONLeafLimit && /^[\x20\t\r\n]*$/.test(decode(bytes));
-const hash = bytes => crypto.subtle.digest('SHA-256', bytes).then(value =>
-  [...new Uint8Array(value)].map(x => x.toString(16).padStart(2, '0')).join(''));
+const hash = async bytes => {
+  if (bytes.length > 64 * 1024 ** 2 && globalThis.process?.versions?.node) {
+    const { createHash } = await import('node:crypto');
+    const digest = createHash('sha256');
+    for (let start = 0; start < bytes.length; start += 64 * 1024 ** 2) {
+      digest.update(bytes.subarray(start, start + 64 * 1024 ** 2));
+    }
+    return digest.digest('hex');
+  }
+  const value = await crypto.subtle.digest('SHA-256', bytes);
+  return [...new Uint8Array(value)].map(x => x.toString(16).padStart(2, '0')).join('');
+};
 
 export async function parseStructuredJSON(raw, structure) {
   if (!(raw instanceof Uint8Array) || raw.length < 1 || raw.length > MAX_BYTES)
