@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-12-04T09:26:12.454314+00:00",
-  "state": "PREPARED_NOT_YET_PUBLISHED_OR_VERIFIED",
+  "recorded_at": "2026-12-04T09:54:39.389408+00:00",
+  "state": "PUBLISHED_ACTUAL_BYTES_AND_DESKTOP_MOBILE_VERIFIED",
   "source_fingerprint": "d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b",
   "snapshot_generated_at": "2026-12-04T09:10:43.278637+00:00",
   "current_distinct_full_native_contracts": 313,
@@ -36,7 +36,7 @@
   "complete_download_sha256": "46d1e6981286b1986527bb2bf6ca4c57a23b097eca34fe7bf99a484d5370aca9",
   "core_source_included": false,
   "main_branch_not_modified": true,
-  "desktop_mobile_navigation_not_yet_certified": true,
+  "desktop_mobile_navigation_not_yet_certified": false,
   "deadline": "2027-05-11T23:59:59+08:00",
   "sprint_deadline_beijing": "2026-12-04T17:50:00+08:00",
   "delivery_risk": "HIGH_RISK_UNVERIFIED",
@@ -1857,5 +1857,132 @@
     ],
     "limits_raised": false,
     "history_or_failures_deleted": false
-  }
+  },
+  "actual_pages_build": {
+    "observation_source": "authenticated_existing_GitHub_connector_GET",
+    "repository": "crystal-tensor/QuantumBridge",
+    "run_id": 47307893094,
+    "run_number": 109,
+    "workflow": "pages build and deployment",
+    "head_branch": "gh-pages",
+    "head_sha": "d3ceae40615e59f5153cf5991f917210b9891662",
+    "event": "dynamic",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-04T09:35:10Z",
+    "updated_at": "2026-12-04T09:40:08Z",
+    "url": "https://github.com/crystal-tensor/QuantumBridge/actions/runs/47307893094",
+    "build_success_does_not_replace_actual_HTTP_hash_and_browser_verification": true,
+    "earlier_stale_HTML_transfer_attempts_retained": true
+  },
+  "source_data_pages_commit": "d3ceae40615e59f5153cf5991f917210b9891662",
+  "main_head": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "online_byte_verification_sha256": "c0f14a47120122e8df4381413b63bebeea50bd8e83d357a007306a1251637426",
+  "browser_online_report_sha256": "9a462435f0a1d15a1bb5f1f839fffac1cdb278854cfbb879e7655d5bbbe11529",
+  "fresh_critical_dependency_HTTP_report_sha256": "ff4c8f5561c532b2b9cc56e3be531aba6d7c1469ce52a0a2806a4f98e5b9f108",
+  "fresh_critical_dependency_HTTP_files": 31,
+  "first_ten_module_chart_browser_report_sha256": "576789053b6ac8322eb108c2456806d5c18bd04e368bb6aad87eb01ff43992c9",
+  "actual_desktop_mobile_first_ten_bars_and_frozen_counts_verified": true,
+  "first_ten_modules": [
+    {
+      "family": "openfermion",
+      "total": 80,
+      "implemented": 2,
+      "percent": 2.5,
+      "aria": "已实现 2, 部分实现 0, 未实现 0, 未验证 78"
+    },
+    {
+      "family": "pennylane",
+      "total": 5835,
+      "implemented": 100,
+      "percent": 1.7138,
+      "aria": "已实现 100, 部分实现 34, 未实现 0, 未验证 5701"
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "total": 19,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 19"
+    },
+    {
+      "family": "qiskit",
+      "total": 3915,
+      "implemented": 141,
+      "percent": 3.60153,
+      "aria": "已实现 141, 部分实现 6, 未实现 0, 未验证 3768"
+    },
+    {
+      "family": "qiskit_aer",
+      "total": 464,
+      "implemented": 11,
+      "percent": 2.37069,
+      "aria": "已实现 11, 部分实现 0, 未实现 0, 未验证 453"
+    },
+    {
+      "family": "qiskit_algorithms",
+      "total": 715,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 8, 未实现 0, 未验证 707"
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "total": 693,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 693"
+    },
+    {
+      "family": "qiskit_nature",
+      "total": 913,
+      "implemented": 10,
+      "percent": 1.09529,
+      "aria": "已实现 10, 部分实现 50, 未实现 0, 未验证 853"
+    },
+    {
+      "family": "qml",
+      "total": 858,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 858"
+    },
+    {
+      "family": "qml top-level",
+      "total": 120,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 120"
+    }
+  ],
+  "browser_online_recorded_at": "2026-12-04T09:51:08.866Z",
+  "all_changed_online_bytes_verified": true,
+  "complete_online_gzip_and_byte_view_replay": true,
+  "desktop_mobile_navigation_verified": true,
+  "local_shared_8765_navigation_verified": true,
+  "original_qualifying_contract_evidence_dates_not_refreshed": true,
+  "observer_generated_at_not_restamped": "2026-12-04T09:10:43.278637+00:00",
+  "prior_provisional_receipt": {
+    "commit": "d3ceae40615e59f5153cf5991f917210b9891662",
+    "path": "src/progress/data/delivery-20261204-contracts313.json",
+    "sha256": "b8e79d28387b422d8fb3fc27ca66aa3766ce61887cf6b70416941c12c67af521"
+  },
+  "obsolete_transport_objects_retired": 14,
+  "original_objects_in_exact_verified_immutable_Git_history": true,
+  "selected_cached_TF_failures_retained_each_profile": 4,
+  "original_three_named_crashes_and_all13_observations_retained": true,
+  "original_diagnostics_retained": 75,
+  "selected_full_core_suite_accepted": false,
+  "late_halfday_publication_not_backdated": true,
+  "actual_observer_qualified_at": "2026-12-04T09:54:39.388796+00:00",
+  "actual_daily18_evidence_ready_at": null,
+  "daily18_lateness_seconds": 0,
+  "Node_final_21_observer_groups_normal": true,
+  "Root_Node_binding_before": null,
+  "Root_Node_binding_after": {
+    "passed": 66,
+    "failed": 0
+  },
+  "original_failed_tooling_and_browser_receipts_retained": true,
+  "new_scientific_verifications_by_observer": 0
 }
