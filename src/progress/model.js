@@ -73,6 +73,13 @@ export function verificationWindow(rows, page = 0, size = 20) {
   const index = Math.max(0, Math.min(page, pages - 1));
   return { rows: rows.slice().reverse().slice(index * size, (index + 1) * size), index, pages, total: rows.length };
 }
+export function frozenStrictCount(batch, profile) {
+  const ids = batch?.current_selected_strict_failure_ids?.[profile];
+  if (!Array.isArray(ids) || ids.some(id => typeof id !== "string" || !id) || new Set(ids).size !== ids.length) return "?";
+  const declared = batch.current_selected_unique_native_failures_each_profile ?? batch.retained_original_cached_mixed_AD_failures_each_profile;
+  const count = declared === undefined ? ids.length : typeof declared === "number" ? declared : declared?.[profile];
+  return Number.isSafeInteger(count) && count >= 0 && count === ids.length ? count : "?";
+}
 export function pendingIntegration(manifest) {
   const key = manifest.goal_execution?.latest_pending_core_integration_key;
   const batch = key && manifest.goal_execution[key];

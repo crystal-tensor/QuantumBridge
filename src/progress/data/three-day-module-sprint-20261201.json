@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "milestone": "owner_top10_half_acceptance_20261201",
-  "recorded_at": "2026-12-03T08:56:43.006865+00:00",
+  "recorded_at": "2026-12-04T05:33:54.997992+00:00",
   "deadline_beijing": "2026-12-04T17:50:00+08:00",
   "state": "ACTIVE_HIGH_RISK_UNVERIFIED",
-  "current_source_fingerprint": "9eea7aff056ca5c7b6ef3503c6210cad5093c288fcf11f04b56fbb6de1c0c1a0",
+  "current_source_fingerprint": "2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020",
   "modules": [
     {
       "family": "openfermion",
       "frozen_denominator": 80,
       "required_complete_contracts": 40,
-      "current_complete_contracts": 0,
-      "additional_required": 40,
+      "current_complete_contracts": 2,
+      "additional_required": 38,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 61,
@@ -5987,8 +5987,8 @@
       "family": "qiskit",
       "frozen_denominator": 3915,
       "required_complete_contracts": 1958,
-      "current_complete_contracts": 129,
-      "additional_required": 1829,
+      "current_complete_contracts": 141,
+      "additional_required": 1817,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 944,
@@ -9917,8 +9917,8 @@
       "family": "qiskit_aer",
       "frozen_denominator": 464,
       "required_complete_contracts": 232,
-      "current_complete_contracts": 0,
-      "additional_required": 232,
+      "current_complete_contracts": 11,
+      "additional_required": 221,
       "state": "NOT_MET",
       "kind_counts": {
         "class": 93,
@@ -13766,8 +13766,8 @@
     }
   ],
   "required_module_entries": 6809,
-  "accepted_module_entries": 229,
-  "additional_required_module_entries": 6580,
+  "accepted_module_entries": 254,
+  "additional_required_module_entries": 6555,
   "all_ten_met": false,
   "full_public_denominator_closed": false,
   "candidate_entry_counts_are_not_unique_function_counts": true,
@@ -13776,5 +13776,8 @@
   "partial_unverified_tests_or_passthrough_not_counted_as_complete": true,
   "frozen_target_is_a_floor_not_permission_to_remove_later_discovered_scope": true,
   "entire_project_deadline": "2027-05-11T23:59:59+08:00",
-  "no_completion_guarantee_from_target_or_plan": true
+  "no_completion_guarantee_from_target_or_plan": true,
+  "previous_frozen_sprint_file_sha256": "8a7b935b99a92b69917b0fb0f207cacb1fa208804c240438608d03e054e09fc5",
+  "original_frozen_entry_IDs_denominators_and_floors_unchanged": true,
+  "observer_does_not_accept_functions_or_refresh_scientific_execution_dates": true
 }

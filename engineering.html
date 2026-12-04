@@ -9,22 +9,22 @@
   <link rel="stylesheet" href="./src/progress/progress.css?observer=source-20261130">
 </head>
 <body>
-  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="229" data-current-native-contracts="278" data-previous-contracts="227" data-new-contracts="2" data-contract-source="9eea7aff056ca5c7b6ef3503c6210cad5093c288fcf11f04b56fbb6de1c0c1a0" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-03 工程进展更新：229 条目标入口、278 项 Native 函数完整合同</strong>
-    <p data-owner-sprint="20261201"><strong>三天优先冲刺：</strong>前十模块各至少 50%，截止 2026-12-04 17:50（北京时间）。冻结门槛 6,809 条模块入口，当前完整验收 229 条，尚差 6,580 条。八个模块仍为零完整验收，十项均未达标。分母与范围不变，现有证据不支持剩余两天全部达标保证。</p>
-    <p>相对上一线上快照，目标入口从 227 增至 229，Native 完整合同从 276 增至 278，净增 2 条。新增 Statevector.from_label 与 DensityMatrix.from_label；全部 278 项合同已在当前源码和最终测试布局实际复验；本次重跑不新增函数。两项构造分别保留完整复数相位、公开错误行为、实际演化、序列化和受管缓冲区最终释放证据。</p>
-    <p><a href="./src/progress/data/three-day-module-sprint-20261201.json" download>前十项冻结目标与实际差距</a>；<a href="./src/progress/data/delivery-20261203-contracts278.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。后增迁移的 14 条记录、154 个案例保留精确清单。</p>
-    <p data-halfday-publication="2026-12-03" data-browser-status="receipt"><strong>实际核验以收据为准。</strong>采集、构建、发布、线上字节和桌面/手机核验分别记时；不把提前生成的快照预记为 18:00 准点日报，也不以推送成功代替部署完成。</p>
+  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="254" data-current-native-contracts="303" data-previous-contracts="229" data-new-contracts="25" data-contract-source="2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020" data-checkpoint-phase="current-contracts">
+    <strong>2026-12-04 工程进展更新：254 条目标入口、303 项 Native 函数完整合同</strong>
+    <p data-owner-sprint="20261201"><strong>三天优先冲刺：</strong>前十模块各至少 50%，冻结门槛 6,809 条模块入口，当前完整验收 254 条，尚差 6,555 条，十项均未达标。冻结分母、入口身份、2026-12-04 17:50 冲刺截止及 2027-05-11 完整目标硬截止不变；现有证据不支持全部达标保证。</p>
+    <p>相对上一线上快照，目标入口从 229 增至 254，Native 完整合同从 278 增至 303，分别净增 25 条。新增身份逐项列入收据；303 项既有完整合同均已在本次源码下实际复验。最新核心批次接通系数张量、费米子转换、六类优化器及同一模型的 Estimator / QNode 求解；43 个新增入口仍为部分实现，不计入完整合同。网页更新本身不新增验收。</p>
+    <p><a href="./src/progress/data/three-day-module-sprint-20261201.json" download>前十项冻结目标与实际差距</a>；<a href="./src/progress/data/delivery-20261204-contracts303.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
+    <p data-halfday-publication="2026-12-04" data-browser-status="receipt"><strong>实际核验以收据为准。</strong>快照采集于 2026-12-04 13:27:23（北京时间）；构建、发布、线上字节和桌面/手机核验分别记时，不提前记作 18:00 日报，不以推送成功代替部署核验。</p>
     <details><summary>查看合同范围、严格失败与证据边界</summary>
-      <p>冻结源码指纹：<code>9eea7aff056ca5c7b6ef3503c6210cad5093c288fcf11f04b56fbb6de1c0c1a0</code>。本日此前已在本地合入五个生产文件的限定改动，修复参数查询训练标记、标签构造和公共稀疏工厂固定宽度字符串语义。Legacy 稀疏工厂仍严格检查宽度。</p>
-      <p>原选定 SDK-free 组 16,069 项全部通过，原 14 个失败已修复，0 跳过；原有 358 个未选案例不变。新标签测试包另有 730 项通过，两个实际 Qiskit 版本各有 720 项对照通过；交叠测试不能相加为函数数或全库通过。</p>
-      <p>两套环境的选定 TensorFlow 严格组仍各有 4 个混合二阶导数失败；这不是全库失败总数，其他 Native 内核与实际 SDK 对照的旧失败仍单独保留。13 个门分解及 21 个 raw 查询仍有未封闭合同；上游对照失败、历史退出崩溃、超时和被拒收的验证回执不因新批次通过而消失。</p>
-      <p>原保护基线 1,373 个文件：1,314 个从未迁移，59 个文件的 130 个案例有精确授权。此前核心批次不新增原基线迁移，仅迁移后增测试中 13 个相互矛盾的训练标记断言；本次重跑不新增任何迁移；两套实际 SDK 观察、原输入、独立复数 oracle、容差、工作量、资源与 Hessian 限制均保留。累计 22,244 条 canonical 验证记录与 16,790 条 review 记录保留原 ID、来源、日期、哈希及退出收据，不把记录数算成函数数。</p>
-      <p>完整合同只适用于明确列出的函数入口，不认证整个类、模块、SDK、供应商服务或真机。夸父收据保留 2026-11-19 的原始证据日期，运行时清点保留原采集日期；本次不调用硬件或收费任务，不升级依赖，不创建 tag 或 release。</p>
-      <p>完整函数分母尚未封闭，2027-05-11 硬截止不变。公开页只观察真实已验收结果；无损归档不删除旧失败，不刷新历史证据日期。450 MiB 进展数据与 1 GB 全站门禁不放宽；Studio 及非必要页面开发继续暂停。</p>
+      <p>冻结源码指纹：<code>2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020</code>。同一复数系数哈密顿量经独立 Native 费米子映射与物理位序转换，分别通过 Estimator 和 QNode 执行。六类优化器使用显式经典 SciPy 数值依赖，不转发 Qiskit / PennyLane 实现，不声称经典优化步骤在芯片上完成。</p>
+      <p>原选定 SDK-free 安装组 16,069 项全部通过，0 跳过，原有 358 个未选案例保持不变。362 个选定主/备环境验证范围均保留真实退出回执，与上一冻结版本逐项比较没有新增原案例失败或跳过；其中仍有失败范围，不是 362 组全部通过，更不是全库验收。新增能力的独立安装与实际调用另有范围清单；交叠组、环境及案例数不相加为函数数。</p>
+      <p>选定 TensorFlow 严格组仍各有 4 个混合二阶导数失败；这不是全库失败总数。实际 Nature 0.8.0 的六条 Tensor 序列化失败在两个基础环境原样保留，不冒称两个 Nature 版本已通过，也不因 Native 局部成功而豁免。其他 Native 内核、SDK 对照、历史异常退出、超时和拒收回执继续保留。</p>
+      <p>原保护基线 1,373 个文件：1,313 个从未迁移；60 个文件的 131 个案例有精确迁移记录。最新核心批次不修改原断言、不新增迁移；全部原数学、复数相位、容差、工作量、Hessian 和真实持有者释放限制保持不变。25,075 条 canonical 记录的原 ID、来源、日期、哈希及退出收据保留，不把台账条数当函数数。</p>
+      <p>完整合同仅适用于列出的函数入口，不认证整个类、模块、SDK 或供应商服务。夸父证据保留 2026-11-19 原日期，运行时清点保留原采集日期；过期证据不刷新成新实验。本次不调用硬件或收费任务，不升级 SDK，不创建 tag 或 release。</p>
+      <p>公开页只观察验收证据；未经完整验收的工作区改动不作为发布版交付。完整函数分母尚未封闭；450 MiB 进展数据与 1 GB 全站门禁不放宽。冗余传输对象只在原始字节可恢复且哈希核验后整理，旧失败不删除，Studio 及非必要页面开发继续暂停。</p>
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts278-9eea7aff-20261203"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts303-2750019a-20261204"></script>
 </body>
 </html>

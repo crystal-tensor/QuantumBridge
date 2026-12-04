@@ -1,5 +1,6 @@
 import { validDeferredManifestFields } from "./model.js?manifest=delivery-20261123";
 import { parseStructuredJSON } from "./structured-json.js?observer=relative-20261127";
+import { restoreEvidencePool } from "./evidence-pool.js?observer=pool-20261204";
 
 const CHUNK_BYTES = 1024 * 1024;
 const CONCURRENCY = 8;
@@ -45,6 +46,7 @@ function evidenceReference(value) {
 export async function verifiedEvidence(url, descriptor, options) {
   const payload = await verifiedJSON(url, descriptor, options);
   if (payload?.schema === 1 && payload.encoding === "deferred-manifest-v1") return payload;
+  if (payload?.schema === 3 && payload.encoding === "deferred-manifest-pooled-v3") return restoreEvidencePool(payload);
   const snapshot = evidenceReference(payload);
   const compressed = await verifiedBytes(new URL(snapshot.file, url), snapshot, options);
   const raw = await inflateBounded(compressed, snapshot.original_bytes);
@@ -132,6 +134,14 @@ export async function verifiedBytes(url, descriptor, { fetcher = globalThis.fetc
 
 export async function verifiedJSON(url, descriptor, options) {
   const bytes = await verifiedBytes(url, descriptor, options);
+  if (Object.hasOwn(descriptor, "original_bytes")) {
+    if (!positiveSize(descriptor.original_bytes, 256 * 1024 ** 2) || !/^[0-9a-f]{64}$/.test(descriptor.original_sha256 || "")) {
+      throw new Error("Invalid bounded JSON identity");
+    }
+    const raw = await inflateBounded(bytes, descriptor.original_bytes);
+    if (raw.length !== descriptor.original_bytes || await digest(raw) !== descriptor.original_sha256) throw new Error("JSON original bytes/hash differ");
+    return JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(raw));
+  }
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
   return new Response(stream).json();
 }

@@ -1,0 +1,1872 @@
+{
+  "recorded_at": "2026-12-04T05:52:42.458283+00:00",
+  "state": "PREPARED_NOT_YET_PUBLISHED_OR_VERIFIED",
+  "source_fingerprint": "2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020",
+  "snapshot_generated_at": "2026-12-04T05:27:23.946521+00:00",
+  "current_distinct_full_native_contracts": 303,
+  "previous_online_complete_contracts": 278,
+  "net_qualified_contracts_since_previous_online_snapshot": 25,
+  "new_function_acceptances_by_observer": 0,
+  "previous_complete_contracts": 229,
+  "current_complete_contracts": 254,
+  "new_complete_contracts": 25,
+  "frozen_first_ten_module_complete_entries": 254,
+  "required_module_entries": 6809,
+  "additional_required": 6555,
+  "all_ten_targets_met": false,
+  "canonical_rows": 25075,
+  "diagnostic_groups": 75,
+  "original_migration_files": 60,
+  "original_migration_cases": 131,
+  "original_never_migrated_files": 1313,
+  "later_test_migration_cases": 173,
+  "new_original_migrations_in_latest_core_batch": 0,
+  "selected_strict_failures_each_profile": 4,
+  "full_strict_suite_accepted": false,
+  "denominator_closed": false,
+  "hardware_receipts": 27,
+  "hardware_evidence_date": "2026-11-19",
+  "runtime_evidence_date": "2026-11-21",
+  "new_hardware_or_paid_tasks": 0,
+  "formal_daily18_submission": false,
+  "daily18_not_precredited": true,
+  "scientific_evidence_dates_hashes_IDs_and_failures_preserved": true,
+  "snapshot_full_json_sha256": "bb611b3855f9482c364eb546862683a1779550a7d870b75e5211c58cd889bbbc",
+  "snapshot_full_json_bytes": 1868657441,
+  "complete_download_sha256": "309f606fdfcb6978613fbdeb265f0bfe46b1a610956f76e15e707d6cd19bda58",
+  "core_source_included": false,
+  "main_branch_not_modified": true,
+  "desktop_mobile_navigation_not_yet_certified": true,
+  "deadline": "2027-05-11T23:59:59+08:00",
+  "sprint_deadline_beijing": "2026-12-04T17:50:00+08:00",
+  "delivery_risk": "HIGH_RISK_UNVERIFIED",
+  "goal_complete": false,
+  "actual_hardware_observed_dates": [
+    "2026-11-19"
+  ],
+  "actual_runtime_original_collection_identities": [
+    {
+      "profile": "alternate",
+      "collected_at": "2026-11-21T12:03:43.678756+00:00"
+    },
+    {
+      "profile": "main",
+      "collected_at": "2026-11-21T12:02:12.035532+00:00"
+    }
+  ],
+  "current_core_key": "coefficient_tensor_named_solver_integration_20261204",
+  "current_core_new_full_function_acceptances": 0,
+  "latest_core_later_migration_files": 0,
+  "latest_core_later_migration_cases": 0,
+  "inherited251_same_source_reuse": false,
+  "all303_fresh_actual_native_reexecutions": true,
+  "online278_to_current303_net_increase_is25_actually_accepted_functions": true,
+  "raw21_partial_not_in_complete_counts": true,
+  "observer_recorded_at_is_not_1800_on_time_submission": true,
+  "later_test_migration_records": 16,
+  "later_test_migration_registry_original_sha256": "e8f82d062435c53a119ab1e14293f4d097f001d66183179f3cdba8a3150009eb",
+  "later_test_migrations": {
+    "schema": 1,
+    "scope": "Later-authored contracts,not the original1373protected baseline",
+    "checkpoint": "goal-qpy-symbolic-nonfinite-HYcXGdf8/full",
+    "source_fingerprint": "c18e97902e37cce24db1cf5cd291edb2dd1b45f3fc430791eeeb6c9869e15efd",
+    "original_migration_registry_changed": false,
+    "original_protected_baseline_changed": false,
+    "migrations": [
+      {
+        "file": "tests/interfaces/test_native_live_qubit_unitary.py",
+        "before_sha256": "af889b98cf992463c5a83cd24ca276fb6b4656a698e6a3ed1eee60252876ac71",
+        "after_sha256": "ae037c80afbe1dd5d1d4e75dc4e18470a6688fbdc5b020b383cd57ca37ef57c6",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-17T03:44:48.174277+00:00",
+        "case_ids": [
+          "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[autograd]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[jax]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[tf]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[torch]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[autograd]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[jax]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[tf]",
+          "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[torch]"
+        ],
+        "function_callee_replacements": {
+          "test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor": 2,
+          "test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized": 1
+        },
+        "approval_summary": "Public default now follows independently measured matrix identity/raw-action semantics. Retain every old IR,owned-copy and nonunitarity assertion through the exact Legacy entry; only these callee references change. New public default55cases and actual SDK50cases pass in BOTH frozen profiles before migration.",
+        "mathematical_inputs_oracles_tolerances_and_assertions_preserved": true,
+        "ast_only_exact_target_callees_changed": true,
+        "unmigrated_probe": [
+          {
+            "profile": "main",
+            "case_ids": [
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[autograd]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[jax]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[tf]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[torch]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[autograd]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[jax]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[tf]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[torch]"
+            ],
+            "evidence_hash": "51d461b688c0cacaee6e18aa825e95bc20bae585ce7a46b8b480d735238f94b8"
+          },
+          {
+            "profile": "alternate",
+            "case_ids": [
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[autograd]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[jax]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[tf]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_live_unitary_source_and_same_wire_query_keep_authoritative_tensor[torch]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[autograd]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[jax]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[tf]",
+              "tests.interfaces.test_native_live_qubit_unitary::test_nonunitary_live_matrix_is_rejected_not_projected_or_normalized[torch]"
+            ],
+            "evidence_hash": "ff3db502c076dd49bf733fd30663f9e406c514261eb4c139faf0fd9c78aad37d"
+          }
+        ]
+      },
+      {
+        "file": "tests/interfaces/test_native_live_unitary_boundaries.py",
+        "before_sha256": "f69b748488d5d28c48fbca4c0e5805031087bd6be52f2079123d8b97b67836e2",
+        "after_sha256": "ec31bf52df67f3fa05359196fbbffe5b672ce2769d4349d7570303ad02b42fa6",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-17T03:44:48.180490+00:00",
+        "case_ids": [
+          "tests.interfaces.test_native_live_unitary_boundaries::test_fixed_numeric_unitary_keeps_its_original_owned_copy"
+        ],
+        "function_callee_replacements": {
+          "test_fixed_numeric_unitary_keeps_its_original_owned_copy": 1
+        },
+        "approval_summary": "Public default now follows independently measured matrix identity/raw-action semantics. Retain every old IR,owned-copy and nonunitarity assertion through the exact Legacy entry; only these callee references change. New public default55cases and actual SDK50cases pass in BOTH frozen profiles before migration.",
+        "mathematical_inputs_oracles_tolerances_and_assertions_preserved": true,
+        "ast_only_exact_target_callees_changed": true,
+        "unmigrated_probe": [
+          {
+            "profile": "main",
+            "case_ids": [
+              "tests.interfaces.test_native_live_unitary_boundaries::test_fixed_numeric_unitary_keeps_its_original_owned_copy"
+            ],
+            "evidence_hash": "64527a0563868d7e1c8cebd18ab8a3f3c4bfd5cc96965431580695b6480f0150"
+          },
+          {
+            "profile": "alternate",
+            "case_ids": [
+              "tests.interfaces.test_native_live_unitary_boundaries::test_fixed_numeric_unitary_keeps_its_original_owned_copy"
+            ],
+            "evidence_hash": "f7ef23ff5c84d9eb951cf137aaf7993ea627a59e450174f8cd3cdb28f4486af3"
+          }
+        ]
+      },
+      {
+        "file": "tests/interfaces/test_native_public_matrix_action.py",
+        "before_sha256": "21978a37a41da11faeb3019f5963f02a8f89231e30db02776df7f610051f9c41",
+        "after_sha256": "9bf39eff502f9d45a735437e7477724e0bd98dea7fec2a072ff28170efa7e9e2",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-17T03:44:48.186210+00:00",
+        "case_ids": [
+          "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex128]",
+          "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex64]"
+        ],
+        "function_callee_replacements": {
+          "test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy": 1
+        },
+        "approval_summary": "Public default now follows independently measured matrix identity/raw-action semantics. Retain every old IR,owned-copy and nonunitarity assertion through the exact Legacy entry; only these callee references change. New public default55cases and actual SDK50cases pass in BOTH frozen profiles before migration.",
+        "mathematical_inputs_oracles_tolerances_and_assertions_preserved": true,
+        "ast_only_exact_target_callees_changed": true,
+        "unmigrated_probe": [
+          {
+            "profile": "main",
+            "case_ids": [
+              "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex128]",
+              "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex64]"
+            ],
+            "evidence_hash": "16dc62a27a3ca908b48ab13a3a31b7019acfce34e2f7c6628af60026d6aaede5"
+          },
+          {
+            "profile": "alternate",
+            "case_ids": [
+              "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex128]",
+              "tests.interfaces.test_native_public_matrix_action::test_public_borrows_authoritative_input_while_strict_default_still_owns_its_copy[complex64]"
+            ],
+            "evidence_hash": "be04bd6a834a4f6ec3ccfaa493b17224e840e1c705b2e45732fa8ec78ef78908"
+          }
+        ]
+      },
+      {
+        "file": "tests/templates/test_native_amplitude_batch_contract_review.py",
+        "before_sha256": "d862bb6ec3b690b9e17a80d0370658a185daae1290072aa2a5eb70a0a7b76b48",
+        "after_sha256": "4ab43fc42a1ecdec4313d39b1d50dbf7b440f70ad47a44a71247474e7ff6dc6b",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-21T13:22:28.513321+00:00",
+        "case_ids": [
+          "tests.templates.test_native_amplitude_batch_contract_review::test_original_flat_invalid_inputs_keep_the_original_rejection[public-2]",
+          "tests.templates.test_native_amplitude_batch_contract_review::test_original_nan_padding_is_still_rejected[public]"
+        ],
+        "approval_summary": "Only two assumptions in a newly authored review test are corrected: actual pinned PennyLane constructors accept zero-vector normalization and NaN padding, producing entirely nonfinite stored vectors. Require their exact2/4element shapes and all-nonfinite observation, not upstream equivalence or Native support. Keep the same malformed inputs, every Native ValueError refusal, full-complex positive states, tolerances and resource caps. Original protected test remains byte-identical and failed. First66case/3failure actual receipts and source stay frozen.",
+        "native_assertions_math_tolerances_and_resources_unchanged": true,
+        "malformed_upstream_observations_not_native_or_full_function_acceptance": true,
+        "evidence_checkpoint": "goal-amplitude-contract-pTAsWlNZ/audit",
+        "unmigrated_probe": [
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "evidence_hash": "d8032988153f4a501b5e2d70f8808bf2b574c12b6d31e02e61009cd27a92f3fc",
+            "actual_failed_case_ids": [
+              "tests.templates.test_native_amplitude_batch_contract_review::test_original_flat_invalid_inputs_keep_the_original_rejection[public-2]",
+              "tests.templates.test_native_amplitude_batch_contract_review::test_original_nan_padding_is_still_rejected[public]",
+              "tests.templates.test_native_templates::test_amplitude_invalid_norm_dimension_nan_and_zero_reject"
+            ],
+            "source_fingerprint": "9357f2e8c3f7073a1c9f58e59942692eb862b4d4fe7d5aea083e827703e71637"
+          },
+          {
+            "profile": "main-arrow25-reference-v1",
+            "evidence_hash": "e1f6ac1376a38e760ed1c3fae2667174c8fa772a4a53858e23a929b9b83ab17d",
+            "actual_failed_case_ids": [
+              "tests.templates.test_native_amplitude_batch_contract_review::test_original_flat_invalid_inputs_keep_the_original_rejection[public-2]",
+              "tests.templates.test_native_amplitude_batch_contract_review::test_original_nan_padding_is_still_rejected[public]",
+              "tests.templates.test_native_templates::test_amplitude_invalid_norm_dimension_nan_and_zero_reject"
+            ],
+            "source_fingerprint": "9357f2e8c3f7073a1c9f58e59942692eb862b4d4fe7d5aea083e827703e71637"
+          }
+        ],
+        "full_function_or_goal_acceptance": false
+      },
+      {
+        "file": "tests/templates/test_native_normalized_amplitude_batch.py",
+        "before_sha256": "b532cb445d939e5f85dacb9298ea2ab703536441f09f1a39b417b036477379a9",
+        "after_sha256": "9c297e4cfce178faf54378666b8c8ef67a4986eebd988c78697dddeee68343a7",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-21T14:53:04.515397+00:00",
+        "case_ids": [
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-StatevectorDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-DensityMatrixDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-MatrixProductStateDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-StatevectorDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-DensityMatrixDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-MatrixProductStateDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-torch]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-autograd]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-jax]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-tf]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-torch]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-autograd]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-jax]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-tf]"
+        ],
+        "vector_jacobian_api_corrections": [
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-StatevectorDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-DensityMatrixDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[False-MatrixProductStateDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-StatevectorDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-DensityMatrixDevice]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_native_batch_full_jacobian_hessian_and_directional_products[True-MatrixProductStateDevice]"
+        ],
+        "equivalent_native_branch_callback_hoist": [
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-torch]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-autograd]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-jax]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-False-tf]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-torch]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-autograd]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-jax]",
+          "tests.templates.test_native_normalized_amplitude_batch::test_normalized_source_batch_host_full_loss_curvature[True-True-tf]"
+        ],
+        "approval_summary": "Only this newly authored harness: request the documented vector Jacobian instead of scalar-only gradient; hoist the same Native branch construction into a module-level callback without a captured API module. Preserve all real/complex inputs, full Jacobian/Hessian/JVP/VJP/HVP formulas, original tolerances, nonlinear loss, branch weights and resource caps. All original protected tests stay unchanged. The16controlled-wire and8tensor-preparation failures remain actual Native failures in frozen earlier candidates; this review does not erase or waive them.",
+        "original_math_inputs_oracles_tolerances_and_resources_unchanged": true,
+        "original_test_registry_changed": false,
+        "native_failures_not_reclassified_as_harness_errors": true,
+        "evidence_checkpoint": "goal-normalized-amplitude-cMoFXJzg",
+        "full_function_or_goal_acceptance": false
+      },
+      {
+        "file": "tests/circuit/test_native_public_binding_numeric_contract.py",
+        "before_sha256": "36a2fa69f099b2690d6c998d39712ff5e9f76a2fd8daeb21536b78757cac4058",
+        "after_sha256": "01cb53a19a74be3e9e9aada3a47120e4e05f667b9930578b1645f10f0d7e0d69",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-24T21:54:54.830123+00:00",
+        "case_ids": [
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-inf]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-inf]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-inf]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-inf]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-inf]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(nan+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(inf+0j)]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-nan]",
+          "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-inf]"
+        ],
+        "evidence_checkpoint": "goal-bindings-finite-protocol-nzt2zk4S/candidate_v2",
+        "unmigrated_probe": [
+          {
+            "profile": "main",
+            "evidence_hash": "203563ff39b761f46f7e6bdc58a197a8df4efc1c22778f72291e524e023fc268",
+            "source_fingerprint": "c18e97902e37cce24db1cf5cd291edb2dd1b45f3fc430791eeeb6c9869e15efd",
+            "failed_case_ids": [
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-inf]"
+            ]
+          },
+          {
+            "profile": "alternate",
+            "evidence_hash": "0ffab34bc9bf52d9b2285ccc66af60ddd1883344a3708f5b57477b98236c0864",
+            "source_fingerprint": "c18e97902e37cce24db1cf5cd291edb2dd1b45f3fc430791eeeb6c9869e15efd",
+            "failed_case_ids": [
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-parameter-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-vector-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[False-sequence-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-parameter-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-vector-inf]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(nan+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-(inf+0j)]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-nan]",
+              "tests.circuit.test_native_public_binding_numeric_contract::test_nonzero_imaginary_and_nonfinite_bindings_still_refuse_atomically[True-sequence-inf]"
+            ]
+          }
+        ],
+        "approval_summary": "Only the exact error-type expectation for nonfinite real public bindings changes to independently observed RuntimeError(NaN) / ZeroDivisionError(infinity). The same complex/real inputs, parameter/vector/sequence routes, managed modes, source-byte equality, metadata identity, no mutation and final-zero resource assertions remain. Nonzero imaginary inputs remain TypeError. The reference gap assertion records the actually matched public types, not full function acceptance. Both SDK-only 84case public nonfinite/cancellation oracles passed; original protected tests and previous failure receipts remain unchanged.",
+        "native_math_inputs_tolerances_atomicity_resources_preserved": true,
+        "full_function_or_goal_acceptance": false
+      },
+      {
+        "file": "tests/compat/test_public_bindings_circuit_reference.py",
+        "before_sha256": "a6bc668de343db042d28282600ee4f4893937f3140fb25080c2520423ec94be6",
+        "after_sha256": "0a7a94fc05a5d6209f34d0f58e4d256dc67044f8ff3c915b8fc806ffc135fec3",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-24T21:54:54.830123+00:00",
+        "case_ids": [
+          "tests.compat.test_public_bindings_circuit_reference::test_fixed_sdk_nonfinite_symbolic_binding_remains_a_recorded_native_error_gap"
+        ],
+        "evidence_checkpoint": "goal-bindings-finite-protocol-nzt2zk4S/candidate_v2",
+        "unmigrated_probe": [
+          {
+            "profile": "main-arrow25-reference-v1",
+            "evidence_hash": "57f26044d749e439996ed68defd1f71f23396fa692645cc750fbe150a97ac94f",
+            "source_fingerprint": "c18e97902e37cce24db1cf5cd291edb2dd1b45f3fc430791eeeb6c9869e15efd",
+            "failed_case_ids": [
+              "tests.compat.test_public_bindings_circuit_reference::test_fixed_sdk_nonfinite_symbolic_binding_remains_a_recorded_native_error_gap"
+            ]
+          },
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "evidence_hash": "a1ebfe90f41c3ff30792b3a4d4fbb57fa4624b748b9b6e16202446e4eac91518",
+            "source_fingerprint": "c18e97902e37cce24db1cf5cd291edb2dd1b45f3fc430791eeeb6c9869e15efd",
+            "failed_case_ids": [
+              "tests.compat.test_public_bindings_circuit_reference::test_fixed_sdk_nonfinite_symbolic_binding_remains_a_recorded_native_error_gap"
+            ]
+          }
+        ],
+        "approval_summary": "Only the exact error-type expectation for nonfinite real public bindings changes to independently observed RuntimeError(NaN) / ZeroDivisionError(infinity). The same complex/real inputs, parameter/vector/sequence routes, managed modes, source-byte equality, metadata identity, no mutation and final-zero resource assertions remain. Nonzero imaginary inputs remain TypeError. The reference gap assertion records the actually matched public types, not full function acceptance. Both SDK-only 84case public nonfinite/cancellation oracles passed; original protected tests and previous failure receipts remain unchanged.",
+        "native_math_inputs_tolerances_atomicity_resources_preserved": true,
+        "full_function_or_goal_acceptance": false
+      },
+      {
+        "file": "tests/primitives/test_native_public_binding_nonfinite.py",
+        "before_sha256": "8ca849697c2ffcf47f2ee75da701ea7527864735e4034573642fb94ee341d708",
+        "after_sha256": "8951e69aaaf70d22bee73c9a6d8cdd1742740c853de9d6ef5f1680ec72c05f80",
+        "original_protected_baseline": false,
+        "original_test_file_changed": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-24T23:16:22.564080+00:00",
+        "case_ids": [
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-nan-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-nan-partial-sine]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-inf-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-inf-partial-sine]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind--inf-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind--inf-partial-sine]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-nan-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-nan-partial-sine]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-inf-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-inf-partial-sine]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all--inf-partial]",
+          "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all--inf-partial-sine]"
+        ],
+        "approval_summary": "Only the twelve private QPY-refusal branches become standard QPY save/load with the same UUID set and original nonfinite completion errors. Original inputs, routes, source-IR refusal, numerical expectations, physical and resource guards remain. The separate eighteen newly authored Generic-Gate fixture expectations were corrected against matching actual SDK early refusals, not Native implementation repairs; their failed records and earlier description remain preserved.",
+        "full_function_or_goal_acceptance": false,
+        "root_registries_changed": false,
+        "prior_authorization_observations": [
+          {
+            "file": "tests/primitives/test_native_public_binding_nonfinite.py",
+            "before_sha256": "8ca849697c2ffcf47f2ee75da701ea7527864735e4034573642fb94ee341d708",
+            "after_sha256": "8951e69aaaf70d22bee73c9a6d8cdd1742740c853de9d6ef5f1680ec72c05f80",
+            "original_protected_baseline": false,
+            "original_test_file_changed": false,
+            "owner_approved": true,
+            "decision_source": "standing_owner_decision_policy",
+            "no_separate_per_case_owner_reply_claimed": true,
+            "recorded_at": "2026-11-24T23:16:22.564080+00:00",
+            "case_ids": [
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-nan-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-nan-partial-sine]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-inf-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind-inf-partial-sine]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind--inf-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind--inf-partial-sine]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-nan-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-nan-partial-sine]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-inf-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all-inf-partial-sine]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all--inf-partial]",
+              "tests.primitives.test_native_public_binding_nonfinite::test_nonfinite_partial_expressions_remain_symbolic_and_reject_numeric_completion[bind_all--inf-partial-sine]"
+            ],
+            "approval_summary": "Only the twelve private cases QPY-refusal branch becomes standard QPY save/load, exact same UUID set and the original nonfinite completion errors. All original inputs, routes, source-IR refusal, numerical expectations, physical and resource guards remain. The eighteen genuine Generic-Gate-before-binding failures are retained, not migrated or removed.",
+            "full_function_or_goal_acceptance": false,
+            "root_registries_changed": false
+          }
+        ],
+        "description_corrected_at": "2026-11-25T00:18:44.709723+00:00",
+        "description_correction_evidence_sha256": "8c07e5ef962a28dca64f38a3f228637fe653ce9aaad0d15a53ddf3626fdb313a"
+      },
+      {
+        "file": "tests/primitives/test_native_binding_array_export_admission.py",
+        "before_sha256": "2e293b8673494e847f1ef8ca613d6a46129a6dd8da4aff8f2081623f29a9baf5",
+        "after_sha256": "d31054ef59e84591e4a14a7ac310f2cf60df6fac391c7bd35bcb0f057639394f",
+        "case_ids": [
+          "tests.primitives.test_native_binding_array_export_admission::test_unmanaged_export_preserves_normal_receiver_and_iterator_dispatch"
+        ],
+        "original_protected_baseline": false,
+        "original_test_file_changed": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-11-25T20:14:22.852272+00:00",
+        "state": "STANDING_POLICY_MIGRATED_AND_DUAL_PROFILE_VERIFIED",
+        "approval_summary": "Only the locally-authored validate-callback contract changes receiver base to explicit LegacyBindingsArray. All original values, column order, callback order and numerical assertions remain byte-identical. Public export has separate unchanged SDK reference tests. No original protected file, tolerance or resource cap is changed.",
+        "independent_references": [
+          {
+            "profile": "main",
+            "actual_qiskit": "2.4.1",
+            "reference_evidence_hash": "bf755d0d483c56c6fea093d8caf5af7e760677771caf1c3984c6c6fb42fe4eb9",
+            "terminal_sha256": "9a71589384fca2a13ee0b1ac3f116fe65bd19da51c3f2f2e0ff2ae7818732171",
+            "probe_sha256": "662c6cf725154f44a5350781b664fef2679bd54cf97fcbaa6a958ddbafc3e9b6"
+          },
+          {
+            "profile": "alternate",
+            "actual_qiskit": "2.6.0",
+            "reference_evidence_hash": "5b4f451ae5289202e28b9ea9202559a6a094f5b95e61d9d9b751e3f42c2dbfcd",
+            "terminal_sha256": "0aa16557cd830f67ba49d8bc55da33458b944fa259cd8352e38cbfc451fbc212",
+            "probe_sha256": "76773aa8dc2313e1380555567d658acb3ecfb4ef6586c68661d0bf69420502b6"
+          }
+        ],
+        "source_fingerprint": "d2ffbac85f98577090999fceeccd5195bafae8b98bf5920d54148a922cf9b329",
+        "full_function_or_goal_acceptance": false,
+        "final_validation": {
+          "recorded_at": "2026-11-25T20:51:10.060695+00:00",
+          "source_fingerprint": "b573d549656082fd8b226112fd6939a9e30369eadb1130ed4f68a38ed80b94b6",
+          "source_manifest_sha256": "8c2dcd6342423131aff8d5faac1e506203a015ac2f7c35c2efc1d015acfafdf1",
+          "exact_legacy_case_preserved": true,
+          "public_protocol_cases_each_profile": 17,
+          "broader_native_cases_each_profile": 2826,
+          "all_original_math_assertions_tolerances_and_resource_caps_preserved": true
+        }
+      },
+      {
+        "file": "tests/operators/test_native_pauli_phase_resources.py",
+        "before_sha256": "635e86fc4b2cfbd9a5d4ccaea7847764435a7336fcf4e52c99cd44f10e94de85",
+        "after_sha256": "cbf5da6f6db2eadb8ba671d6965d3b644455bcfceb0cd97cceb10da77290078c",
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "case_ids": [
+          "tests.operators.test_native_pauli_phase_resources::test_export_charge_follows_its_views_not_the_source_or_scope",
+          "tests.operators.test_native_pauli_phase_resources::test_empty_exports_and_updates_preserve_shape_dtype_and_zero_storage[0]",
+          "tests.operators.test_native_pauli_phase_resources::test_empty_exports_and_updates_preserve_shape_dtype_and_zero_storage[100]"
+        ],
+        "recorded_at": "2026-12-01T17:03:11.723996+00:00",
+        "original_protected_baseline": false,
+        "original_test_file_changed": false,
+        "post_baseline_test_file_is_migrated_not_unchanged": true,
+        "full_function_or_goal_acceptance": false,
+        "original_math_inputs_tolerances_and_resource_limits_preserved": true,
+        "original_entire_module_AST_recovered_by_restoring_only_two_phase_reads": true,
+        "approval_summary": "Use explicit legacy_phase only for the two original uint64 read expressions (three parameterized cases). Every old dtype/value/ownership/view/lifetime/zero-byte and 16-byte assertion remains identical. Public phase now follows both actual SDKs int64. No setter or other old test body changes.",
+        "evidence_checkpoint": "goal-word-protocols-20261202-9IJcbv5v",
+        "existing_dual_version_evidence": {
+          "main": {
+            "native_original_dtype": "uint64",
+            "actual_sdk_dtype": "int64",
+            "recorded_row_sha256": "7949da85a7939de8c283fd90f9d073b8d4ef4e83de4ffaba45336a9c7f59c92e",
+            "terminal_sha256": "192ff433b917ade85a8b0768e79ff62d372695c6eb7c9b730b646654d5d79df2",
+            "actual_reference_identity": {
+              "verified": true,
+              "configuration_id": "main-arrow25-reference-v1",
+              "decision_sha256": "8a681d990d029ab2912717f71abc8312861bfb75d334024300c00af4fc4818ff",
+              "receipt_sha256": "f7b9a8717424ff55ed8e933f9d6984198fd833ef4f92bb15e8854ee4953ab42b",
+              "terminal_sha256": "192ff433b917ade85a8b0768e79ff62d372695c6eb7c9b730b646654d5d79df2",
+              "environment_sha256": "b00dd35915e7c56f65c5fd83aebb7381a553895cedafb6708fa6fcef3d75ee3a",
+              "required_sdks": [
+                "qiskit"
+              ],
+              "observed_sdks": [
+                "qiskit"
+              ],
+              "roots": {
+                "qiskit": {
+                  "installed_version": "2.4.1",
+                  "loaded": true,
+                  "actual_version": "2.4.1",
+                  "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe",
+                  "distribution_metadata_sha256": "a74c06d5a841fb1fffd625a79616f364a67f92b8c0577333350bad0336832493"
+                },
+                "pennylane": {
+                  "installed_version": "0.44.1",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "2565bcee01f73bdae7d078e9c55a05dc605ad404f9df777eb689637ec3c90645",
+                  "distribution_metadata_sha256": "f7746ab5824ffa864b6364bc2e33447fb6a73ee21b74ffb313712205272b2e41"
+                },
+                "pyarrow": {
+                  "installed_version": "25.0.1",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "04ef85e330eb3cda057b5f4f8e9c06891536bf06d7b26341d392153ecaa861e2",
+                  "distribution_metadata_sha256": "12ed8d0988a6f7153fec923ee47b7fc1d6134463a86b1b89fa36f24c250163ff"
+                },
+                "tensorflow": {
+                  "installed_version": "2.21.0",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "db1e3500e6470e14dd70b8d1e0c376c1112b0d030de51f6cfe77155d8c5ecadd",
+                  "distribution_metadata_sha256": "33f160692d5fd9690b644f5fa6a6cd05b3d5732f26c30ff1b8b6841b4cf2c04f"
+                },
+                "numpy": {
+                  "installed_version": "2.4.6",
+                  "loaded": true,
+                  "actual_version": "2.4.6",
+                  "entry_sha256": "92a46f791e453926d3292af2582b89995a289475f0eaaea71a949823200b838a",
+                  "distribution_metadata_sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+                }
+              },
+              "sdk_reference_required": true,
+              "inter_op_threads": 1,
+              "runtime_controls_scope": "requested process controls, not observed framework pool sizes",
+              "scope": "core SDK and declared dependency root entries, not complete packages, optional plugins or function definitions",
+              "native_origin_verified_here": false,
+              "whole_sdk_equivalence_verified": false,
+              "full_function_accepted": false
+            },
+            "original_date": "2026-12-01T16:50:06.028081+00:00"
+          },
+          "alternate": {
+            "native_original_dtype": "uint64",
+            "actual_sdk_dtype": "int64",
+            "recorded_row_sha256": "4f4ac689651cea0d209856c9380e06a8734b74f4193201622c6822f39eba122f",
+            "terminal_sha256": "4e6f09d7ea4fe4826544637494a8d78df3ff8d5403914d7b57da671ac5fe9ef8",
+            "actual_reference_identity": {
+              "verified": true,
+              "configuration_id": "alternate-arrow25-reference-v1",
+              "decision_sha256": "8a681d990d029ab2912717f71abc8312861bfb75d334024300c00af4fc4818ff",
+              "receipt_sha256": "4ccfe94147f0f112214e0b242e25ba8eafe00a21ccfb91f37c864744e8ca036c",
+              "terminal_sha256": "4e6f09d7ea4fe4826544637494a8d78df3ff8d5403914d7b57da671ac5fe9ef8",
+              "environment_sha256": "72434a3d21c12c04bcd9c7c5c92aeaa08209808f76106f5983cee17e5d805ff2",
+              "required_sdks": [
+                "qiskit"
+              ],
+              "observed_sdks": [
+                "qiskit"
+              ],
+              "roots": {
+                "qiskit": {
+                  "installed_version": "2.6.0",
+                  "loaded": true,
+                  "actual_version": "2.6.0",
+                  "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833",
+                  "distribution_metadata_sha256": "c0f921fde61a59d43553f2d40859d680e543b1bf29731ba8d2866954fb6ee7b9"
+                },
+                "pennylane": {
+                  "installed_version": "0.42.3",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "7d244f799cc43110ce874fb19bac62131fb14a864aef433897f29680f29256f7",
+                  "distribution_metadata_sha256": "7a58223be2bd95f4bcc1fa7c16546d4147e1b8ab4b7fa0a00a47f542d75ae4e2"
+                },
+                "pyarrow": {
+                  "installed_version": "25.0.1",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "04ef85e330eb3cda057b5f4f8e9c06891536bf06d7b26341d392153ecaa861e2",
+                  "distribution_metadata_sha256": "12ed8d0988a6f7153fec923ee47b7fc1d6134463a86b1b89fa36f24c250163ff"
+                },
+                "tensorflow": {
+                  "installed_version": "2.21.0",
+                  "loaded": false,
+                  "actual_version": null,
+                  "entry_sha256": "db1e3500e6470e14dd70b8d1e0c376c1112b0d030de51f6cfe77155d8c5ecadd",
+                  "distribution_metadata_sha256": "33f160692d5fd9690b644f5fa6a6cd05b3d5732f26c30ff1b8b6841b4cf2c04f"
+                },
+                "numpy": {
+                  "installed_version": "2.4.6",
+                  "loaded": true,
+                  "actual_version": "2.4.6",
+                  "entry_sha256": "92a46f791e453926d3292af2582b89995a289475f0eaaea71a949823200b838a",
+                  "distribution_metadata_sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+                }
+              },
+              "sdk_reference_required": true,
+              "inter_op_threads": 1,
+              "runtime_controls_scope": "requested process controls, not observed framework pool sizes",
+              "scope": "core SDK and declared dependency root entries, not complete packages, optional plugins or function definitions",
+              "native_origin_verified_here": false,
+              "whole_sdk_equivalence_verified": false,
+              "full_function_accepted": false
+            },
+            "original_date": "2026-12-01T16:50:06.151447+00:00"
+          }
+        },
+        "compatibility_strategy": "Public phase: int64; explicit legacy_phase: original uint64. Both own their real eight-byte-per-row export root. Private raw storage stays uint64."
+      },
+      {
+        "file": "tests/compat/test_public_gate_builder_contracts.py",
+        "before_sha256": "fb356ebe3043eae43ea83a820a2ad83d3049b7f513809d2c1b6387d9053fb5aa",
+        "after_sha256": "19d1f3661d1e23fb83468a40d1ebb5cf125df39b2805281ec6df7e22603987ab",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-12-01T18:13:43.557782+00:00",
+        "checkpoint": "goal-public-control-protocols-20261202-AuSKhMnD",
+        "case_ids": [
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cy]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ch]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[csx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cswap]"
+        ],
+        "migrated_case_ids": [
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cy]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[ch]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[csx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[ccx]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[ccz]",
+          "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_has_real_execution_and_a_strict_legacy_boundary[cswap]"
+        ],
+        "approval_summary": "Only thirteen later-authored refusal cases. Both actual SDKs and independent full matrices verify Native control representations before migration. Preserve the original controls, padded-zero strings, public ctrl_state==0 observation and exact AST of every other function. Replace the obsolete public Native refusal with actual owned execution/full complex matrices and retain strict Legacy ControlModifier refusal for the same string.",
+        "other_function_AST_exactly_unchanged": true,
+        "original_public_input_and_value_assertion_preserved": true,
+        "mathematical_tolerances_not_relaxed": true,
+        "original_math_work_Hessian_resource_limits_not_changed": true,
+        "original_refusal_and_failed_receipts_retained": true,
+        "original_protected_registry_changed": false,
+        "unmigrated_probe": [
+          {
+            "profile": "main-arrow25-reference-v1",
+            "evidence_hash": "57a5ab37570810cd4c52f1fae2cfa9f71b7227aed44c3bc4bb300109fab5c37d",
+            "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a",
+            "original_case_ids": [
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cy]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ch]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[csx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cswap]"
+            ],
+            "actual_exit": 1,
+            "terminal_sha256": "d2fad2cb544bb91cd78d939866d8b305b99b21c347ee521f07418e92e2dbae56",
+            "independent_positive_proofs": [
+              {
+                "profile": "main",
+                "name": "candidate-main-control-native",
+                "evidence_hash": "4d0c1843f884b19293b65a6cbc54ed9a2fbbb7b53794c93588a8c00a955fd73d",
+                "source_fingerprint": "3b2e9305e9d685b5cb782f677b3dc43631c032975a4449d05c59d1a161694a7d",
+                "actual_exit": 0,
+                "terminal_sha256": "866c1b5d4dd98b595cc95c77732a8dde6b911357d160523e43c31c43353a3393"
+              },
+              {
+                "profile": "main-arrow25-reference-v1",
+                "name": "candidate-main-control-reference",
+                "evidence_hash": "3cce14fbd7963ae77c4a3892f710e2d6b94e438b891a6c553400458ef7af6d35",
+                "source_fingerprint": "3b2e9305e9d685b5cb782f677b3dc43631c032975a4449d05c59d1a161694a7d",
+                "actual_exit": 0,
+                "terminal_sha256": "b36d804986ec0880926d3d7a59975de01310b1f104a4dc68daec064c9f4e1840"
+              }
+            ]
+          },
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "evidence_hash": "807e524422271081c47040a8d7f24460a1424741425b11760f12a6e4e69d0a7e",
+            "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a",
+            "original_case_ids": [
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cy]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ch]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[csx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccx]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[ccz]",
+              "tests.compat.test_public_gate_builder_contracts::test_noncanonical_control_bitstring_remains_an_explicit_domain_gap[cswap]"
+            ],
+            "actual_exit": 1,
+            "terminal_sha256": "eac2e51978fe0f5f3818f3ba7eac7d53ad4ff5c45d7546577ea9dac87264c67d",
+            "independent_positive_proofs": [
+              {
+                "profile": "alternate",
+                "name": "candidate-alternate-control-native",
+                "evidence_hash": "c28458ac7bfd5e525d22da4b5a1f7e375ac6b3d330224496e8b9e40225e6e6da",
+                "source_fingerprint": "3b2e9305e9d685b5cb782f677b3dc43631c032975a4449d05c59d1a161694a7d",
+                "actual_exit": 0,
+                "terminal_sha256": "5b1d4c4f267a2c4af21f8cc6f94d6b89c8ca416b61e55fdeaddc6f5b78b23aae"
+              },
+              {
+                "profile": "alternate-arrow25-reference-v1",
+                "name": "candidate-alternate-control-reference",
+                "evidence_hash": "9b3cd234c32ff4c58dcf62a49dc59afc1c0942a3fe18cd6e1d78fc76ff8a2327",
+                "source_fingerprint": "3b2e9305e9d685b5cb782f677b3dc43631c032975a4449d05c59d1a161694a7d",
+                "actual_exit": 0,
+                "terminal_sha256": "71e384bac65f989890fc62c7c3a95756380e37929f1f91585e729d5b6c03a345"
+              }
+            ]
+          }
+        ],
+        "whole_function_or_goal_acceptance_from_migration": false,
+        "intermediate_revisions": [
+          {
+            "after_sha256": "cb116f8f7039599cd1f298758b0ee29bbd141b1815dfc7a66c455fa02524e639",
+            "actual_failed_case_count": 13,
+            "actual_failed_evidence": [
+              {
+                "profile": "main",
+                "sdk_alone_audit_sha256": "4d01e2a40836a46c4d4da290fa7119ab686ee112d1217fbeaa06777c37582717",
+                "sdk_audit_actual_exit": 0,
+                "sdk_audit_terminal_sha256": "b137a7aa581267d64d57e763da200c4cb8a0cf99266872e94f1117668603e3ab",
+                "rejected_new_assertion_evidence_hash": "2a13329626cf8c35025d23756b2265938c0442101415357fa1cff6ed21b17179",
+                "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a"
+              },
+              {
+                "profile": "alternate",
+                "sdk_alone_audit_sha256": "6a96f195557567f955368c9700b9181a2381fdcf7a54794b51417e360a620f54",
+                "sdk_audit_actual_exit": 0,
+                "sdk_audit_terminal_sha256": "fe1ee90e79a677bbada3d348077bad5d72a247642340284675316beacc5f0317",
+                "rejected_new_assertion_evidence_hash": "8ce5ded908b3562fffe214d1883212b7edea3e7f36a4bb172740c9104a5c89a1",
+                "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a"
+              }
+            ],
+            "reason": "Newly added assertions used helper default phase0.13 although both original circuits have phase0. SDK-alone audit confirms the same discrepancy. Not a Native computation defect."
+          }
+        ],
+        "added_oracle_refinement": {
+          "recorded_at": "2026-12-01T18:23:41.979646+00:00",
+          "only_two_new_expected_phase_keywords_added": true,
+          "original_circuit_inputs_and_all_other_AST_unchanged": true,
+          "original_math_tolerance_resource_Hessian_assertions_not_changed": true,
+          "actual_dual_SDK_audits": [
+            {
+              "profile": "main",
+              "sdk_alone_audit_sha256": "4d01e2a40836a46c4d4da290fa7119ab686ee112d1217fbeaa06777c37582717",
+              "sdk_audit_actual_exit": 0,
+              "sdk_audit_terminal_sha256": "b137a7aa581267d64d57e763da200c4cb8a0cf99266872e94f1117668603e3ab",
+              "rejected_new_assertion_evidence_hash": "2a13329626cf8c35025d23756b2265938c0442101415357fa1cff6ed21b17179",
+              "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a"
+            },
+            {
+              "profile": "alternate",
+              "sdk_alone_audit_sha256": "6a96f195557567f955368c9700b9181a2381fdcf7a54794b51417e360a620f54",
+              "sdk_audit_actual_exit": 0,
+              "sdk_audit_terminal_sha256": "fe1ee90e79a677bbada3d348077bad5d72a247642340284675316beacc5f0317",
+              "rejected_new_assertion_evidence_hash": "8ce5ded908b3562fffe214d1883212b7edea3e7f36a4bb172740c9104a5c89a1",
+              "source_fingerprint": "3af7fedef374b82b55c40065719194301deda478dcb49d50e2201b5897a0468a"
+            }
+          ]
+        }
+      },
+      {
+        "file": "tests/compat/test_public_gate_builder_contracts.py",
+        "before_sha256": "19d1f3661d1e23fb83468a40d1ebb5cf125df39b2805281ec6df7e22603987ab",
+        "after_sha256": "93e96cace2d3645d5a1334ad8631791caa48d1d00f2cd6c6330fcfa29fe4fcab",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-12-01T19:24:15.541429+00:00",
+        "checkpoint": "goal-public-numeric-angles-20261202-i96FPYA8",
+        "case_ids": [
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cu]"
+        ],
+        "migrated_case_ids": [
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[nan-cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[inf-cu]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-rx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-ry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-rz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-p]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-u]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-r]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-crx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-cry]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-crz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-cp]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-rxx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-ryy]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-rzz]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-rzx]",
+          "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_is_data_and_keeps_physical_and_legacy_refusal[-inf-cu]"
+        ],
+        "approval_summary": "Only45 later-authored nonfinite builder refusals. Actual pinned SDK data observations and Native two-profile positives precede migration. Preserve every original input, the original public nonfinite observation, all decorators and the exact AST of every other function. Check typed Native stored data and strict physical execution refusal; repeat the original CircuitError refusal through the unchanged standalone Legacy standard constructors. No complete builder, serialization, gradient, service or hardware acceptance from this migration.",
+        "other_function_AST_exactly_unchanged": true,
+        "original_public_input_and_value_assertion_preserved": true,
+        "mathematical_tolerances_not_relaxed": true,
+        "original_math_work_Hessian_resource_limits_not_changed": true,
+        "original_refusal_and_failed_receipts_retained": true,
+        "original_protected_registry_changed": false,
+        "unmigrated_probe": [
+          {
+            "profile": "main-arrow25-reference-v1",
+            "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+            "evidence_hash": "40736485e5d82d315a958a4a75a538e127a4c33d8563adad66fbac25f335f756",
+            "original_case_ids": [
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cu]"
+            ],
+            "actual_exit": 1,
+            "terminal_sha256": "4d7274b63f4f05e63b6468187200ba1bd95a7b58bb74782e0edbf737cc00bb77",
+            "independent_positive_proofs": [
+              {
+                "name": "qualified-main-numeric-native",
+                "profile": "main",
+                "evidence_hash": "d0f063cb6ebb404c4e35f79d7da61bd9fb5a0e81e69318619530c9e2c62cb669",
+                "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+                "actual_exit": 0,
+                "terminal_sha256": "8dfba87112c66c7900560dc92e64122b47df5f5e4a4d66d262423d35cda922f5"
+              },
+              {
+                "name": "qualified-main-numeric-reference",
+                "profile": "main-arrow25-reference-v1",
+                "evidence_hash": "df9eec990f24baef53e13b642139d463f83eeb07898ff6ce9c6d107b5afabe94",
+                "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+                "actual_exit": 0,
+                "terminal_sha256": "53de1f093313169761b6b490bda2fa003cef04607e51be6aff5ad1a287f97d19"
+              }
+            ]
+          },
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+            "evidence_hash": "9fe7d61fdf2d25c4c5927ea94c74e302d5b2da5480cdb05a556043e0499e5d79",
+            "original_case_ids": [
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[nan-cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[inf-cu]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-p]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-u]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-r]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cry]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-crz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cp]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rxx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-ryy]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzz]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-rzx]",
+              "tests.compat.test_public_gate_builder_contracts::test_nonfinite_construction_remains_an_explicit_public_native_domain_gap[-inf-cu]"
+            ],
+            "actual_exit": 1,
+            "terminal_sha256": "4e57ce54d5ea03e171dd4310bd473484655ea638ea9a922dc02a6f9317005cbb",
+            "independent_positive_proofs": [
+              {
+                "name": "qualified-alternate-numeric-native",
+                "profile": "alternate",
+                "evidence_hash": "5cefab1bb4816eb92e15c712772050f9026e76fd7d358c1d296a471e123495ee",
+                "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+                "actual_exit": 0,
+                "terminal_sha256": "c5c5bd1ba9970912401d2ddd4f728065017a091bdb9c7019c68a084d1b05fa56"
+              },
+              {
+                "name": "qualified-alternate-numeric-reference",
+                "profile": "alternate-arrow25-reference-v1",
+                "evidence_hash": "0fcc8697797d46d828c3930bb2887e2749b75e3e273316af4a6bd0cefb48508e",
+                "source_fingerprint": "93d5a5880c75022b4c5650a92554b2d9843a6f0c4f98a58783f0d326936a07d3",
+                "actual_exit": 0,
+                "terminal_sha256": "5faf76379ef8266a57648f039e447e1a97f13ee6f6f3486eca34e12f667c830f"
+              }
+            ]
+          }
+        ],
+        "whole_function_or_goal_acceptance_from_migration": false,
+        "previous_revision_in_same_file_preserved": true
+      },
+      {
+        "file": "tests/qml/test_native_gate_matrix_queries.py",
+        "before_sha256": "45824aaa0a34b3a3cbe3f598d2b17b46a2243656f856709007405d0584885069",
+        "after_sha256": "308f95e657235fb941904ccfc623912a34d9b98b9f0a1051d9e61873c8b4c3ec",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-12-02T12:18:10.527514+00:00",
+        "case_ids": [
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RX]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RY]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[Rot]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRX]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRY]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRZ]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[ControlledPhaseShift]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingXX]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingYY]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingZZ]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U1]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U2]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U3]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[PSWAP]",
+          "tests.qml.test_native_gate_matrix_queries::test_parameter_query_binding_errors_and_ragged_input_are_explicit[FermionicSWAP]"
+        ],
+        "exact_AST_delta": "One explicit Legacy import and one callee replacement in the negative-input loop; prepend the existing gate name.",
+        "function_callee_replacements": {
+          "test_parameter_query_binding_errors_and_ragged_input_are_explicit": 1
+        },
+        "mathematical_inputs_oracles_tolerances_and_assertions_preserved": true,
+        "original_positive_raw_query_assertions_unchanged": true,
+        "physical_gate_admission_and_resource_limits_unchanged": true,
+        "explicit_legacy_callable": "quantumbridge.qml.gate_matrix_queries.legacy_parameter_matrix",
+        "legacy_body_AST_identical_to_original": true,
+        "approval_summary": "Keep original finite-only negative inputs and raise assertions through explicit Legacy. Public raw queries follow separately measured IEEE outputs; physical gate constructors retain their strict policy. No function is admitted by this migration.",
+        "actual_pre_migration_receipts": [
+          {
+            "name": "final-r3-alternate-candidate-core",
+            "terminal_sha256": "2dcb6802890de1932991d340641f123a9f467844fca738241cc314703eb5bc3c",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-alternate-candidate-core.terminal.json",
+            "actual_child_exit": 0,
+            "actual_child_pid": 37623,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 480,
+              "failed": 0,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-alternate-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {}
+          },
+          {
+            "name": "final-r3-alternate-candidate-explicit-legacy",
+            "terminal_sha256": "87115e9e71eda3d095f514196a739159cfb817038054555100312db540481ae2",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-alternate-candidate-explicit-legacy.terminal.json",
+            "actual_child_exit": 0,
+            "actual_child_pid": 37648,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 195,
+              "failed": 0,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-alternate-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {}
+          },
+          {
+            "name": "final-r3-alternate-candidate-legacy",
+            "terminal_sha256": "880f8fc5605dc318f41a6337121214d1f05cd28575dbe5603a7670295a21f573",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-alternate-candidate-legacy.terminal.json",
+            "actual_child_exit": 1,
+            "actual_child_pid": 37640,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 165,
+              "failed": 15,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-alternate-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[Rot]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRZ]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[ControlledPhaseShift]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingXX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingYY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingZZ]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U1]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U2]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U3]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[PSWAP]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[FermionicSWAP]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)"
+            }
+          },
+          {
+            "name": "final-r3-main-candidate-core",
+            "terminal_sha256": "5fd27598e78d4913fbac848a194b88742fe30caeca2fdb20b5243ee25e1df555",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-main-candidate-core.terminal.json",
+            "actual_child_exit": 0,
+            "actual_child_pid": 37569,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 480,
+              "failed": 0,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-main-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {}
+          },
+          {
+            "name": "final-r3-main-candidate-explicit-legacy",
+            "terminal_sha256": "6b1a1e10c12710d42a452be6d1d4d76d8fe2d2260073f2d2cf7b07852716c461",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-main-candidate-explicit-legacy.terminal.json",
+            "actual_child_exit": 0,
+            "actual_child_pid": 37590,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 195,
+              "failed": 0,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-main-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {}
+          },
+          {
+            "name": "final-r3-main-candidate-legacy",
+            "terminal_sha256": "0bb3f8838ae5065d5cb7854abad4ea18deefba8b8a7f63ef60c372557cafa476",
+            "terminal_path": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/evidence/final-r3-main-candidate-legacy.terminal.json",
+            "actual_child_exit": 1,
+            "actual_child_pid": 37580,
+            "disposition": "actual_test_result",
+            "summary": {
+              "passed": 165,
+              "failed": 15,
+              "skipped": 0
+            },
+            "origins": {
+              "quantumbridge": "<private-home>/.cache/quantumbridge/checkpoints/goal-kernel-label-precision-20261202-Q9iDxPTQ/agent-parameter-query-21-candidate-v2/candidate-source/quantumbridge/__init__.py",
+              "numpy": "<private-home>/Library/Python/3.12/lib/python/<installed-packages>/numpy/__init__.py",
+              "scipy": "<private-home>/.cache/quantumbridge/test-envs/qpy1h-main-20261026/lib/python3.12/<installed-packages>/scipy/__init__.py"
+            },
+            "versions": {
+              "quantumbridge": null,
+              "numpy": "2.4.6",
+              "scipy": "1.18.1"
+            },
+            "failures": {
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[RY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[Rot]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[CRZ]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[ControlledPhaseShift]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingXX]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingYY]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[IsingZZ]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U1]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U2]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[U3]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[PSWAP]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)",
+              "test_existing_gate_queries.py::test_parameter_query_binding_errors_and_ragged_input_are_explicit[FermionicSWAP]": "E   Failed: DID NOT RAISE any of (<class 'TypeError'>, <class 'ValueError'>)"
+            }
+          }
+        ],
+        "new_function_acceptances": 0,
+        "scope": "Private integration candidate only; live worktree and canonical registry unchanged."
+      },
+      {
+        "recorded_at": "2026-12-03T07:08:33.183863+00:00",
+        "file": "tests/qml/raw_parameter_queries/test_autograd_output.py",
+        "before_sha256": "39791cf411d23e8da10389525933b4c5e8ea6d41c875af61bca56240943254ea",
+        "after_sha256": "aec629e17f98d0337a4af27f6d53e0136319f7f6fae6cd8cb4d0b5af0c408d8b",
+        "case_ids": [
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-CRZ-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-ControlledPhaseShift-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-IsingXX-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-IsingYY-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-IsingZZ-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-MultiRZ-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-PauliRot-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-PhaseShift-compute_eigvals]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-PhaseShift-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-RZ-compute_eigvals]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-RZ-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[scalar-False-U1-compute_matrix]",
+          "tests.qml.raw_parameter_queries.test_autograd_output::test_actual_registered_array_class_trainability_and_input_ownership[vector-False-IsingXX-compute_matrix]"
+        ],
+        "owner_approved": true,
+        "authorization": "OWNER_STANDING_DEFAULT_RECOMMENDED_SCOPED_MIGRATION_POLICY",
+        "direct_per_case_reply_was_not_requested": true,
+        "original_protected_1373_file_baseline_changed": false,
+        "reason": "Both pinned SDKs return trainable constant-basis outputs for these exact false-input cases; the original test simultaneously demanded the observed flag and the input flag.",
+        "actual_dual_reference_receipts": {
+          "reference-main": {
+            "sha256": "841a19d9ad622f69b0ca24ae733b83cf0f9b503b55e8fdfe1e6ad6b7b13ca744",
+            "version": "0.44.1"
+          },
+          "reference-alternate": {
+            "sha256": "bdca5b082493a00aa873209d525195ed2ec995e886cfac0ed0be52cf3b971955",
+            "version": "0.42.3"
+          }
+        },
+        "retained_assertions": [
+          "exact registered tensor class",
+          "dtype",
+          "shape",
+          "output/input nonaliasing",
+          "all 71 other ownership cases keep the original input-flag assertion",
+          "original first/second derivatives and independent complete-complex oracles",
+          "all original numerical inputs, tolerances and resource/refusal tests"
+        ],
+        "Root_original_test_unchanged": true,
+        "candidate_only": true,
+        "current_full_function_acceptances": 0,
+        "original_protected_baseline": false,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "mathematical_inputs_oracles_tolerances_and_resource_assertions_preserved": true,
+        "full_function_or_goal_acceptance": false
+      },
+      {
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-12-03T15:46:53.673307+00:00",
+        "original_math_inputs_tolerances_and_resource_limits_preserved": true,
+        "actual_native_positive_receipts": [
+          {
+            "profile": "main",
+            "source_fingerprint": "854ed3f0bb31c13c7a473d9a7817e8c55b14bbb996a91822e6cdf067bd07902f",
+            "summary_sha256": "33fc5b936990550fa5d574d4e0b6986b2b2ca8129054766edf37b647965d10b5",
+            "terminal_sha256": "b5b330a4a8fb4b826cae3f783f0b9939811b41961a7ce01f48651edcd4dab488",
+            "actual_exit": 0,
+            "selected_case_ids": [
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.qubit]",
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.mixed]",
+              "tests.qml.test_public_logical_wire_decompositions::test_independent_sequence_script_copy_keeps_opaque_control_identity",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-identity]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-identity]"
+            ],
+            "retained_scope_failures": 0,
+            "complete_scope_not_claimed": false
+          },
+          {
+            "profile": "alternate",
+            "source_fingerprint": "854ed3f0bb31c13c7a473d9a7817e8c55b14bbb996a91822e6cdf067bd07902f",
+            "summary_sha256": "70c53d5a764a668ace793f9895f100bb1308d9cd39c69066e7fd4579e088c759",
+            "terminal_sha256": "e8f2e34144decb9db54c0719cae5186f438912ba2900e3eea1ffa4f067227ed0",
+            "actual_exit": 0,
+            "selected_case_ids": [
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.qubit]",
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.mixed]",
+              "tests.qml.test_public_logical_wire_decompositions::test_independent_sequence_script_copy_keeps_opaque_control_identity",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-identity]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-identity]"
+            ],
+            "retained_scope_failures": 0,
+            "complete_scope_not_claimed": false
+          }
+        ],
+        "actual_sdk_positive_receipts": [
+          {
+            "profile": "main-arrow25-reference-v1",
+            "source_fingerprint": "854ed3f0bb31c13c7a473d9a7817e8c55b14bbb996a91822e6cdf067bd07902f",
+            "summary_sha256": "a68d15f9e470ff7ca6c5deb8f70604c4f81cc6c468e40e3653f0cb26a9213b26",
+            "terminal_sha256": "64bb18b9860de50b06ea3218dde8f5822132e29a8840158516f03e4265950ad0",
+            "actual_exit": 1,
+            "selected_case_ids": [
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.qubit]",
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.mixed]",
+              "tests.qml.test_public_logical_wire_decompositions::test_independent_sequence_script_copy_keeps_opaque_control_identity",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-identity]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-identity]"
+            ],
+            "retained_scope_failures": 75,
+            "complete_scope_not_claimed": true
+          },
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "source_fingerprint": "854ed3f0bb31c13c7a473d9a7817e8c55b14bbb996a91822e6cdf067bd07902f",
+            "summary_sha256": "ebafdeef86338768bfc5434e27d7214fa9619327f20cbc32596e82702d23908a",
+            "terminal_sha256": "6a5a453424cc806d0e924c0d60406c71c1847f8fbe692846f6e13dcd82649dba",
+            "actual_exit": 1,
+            "selected_case_ids": [
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.qubit]",
+              "tests.qml.test_public_logical_wire_decompositions::test_hashable_opaque_control_really_executes_the_original_rx_sequence[default.mixed]",
+              "tests.qml.test_public_logical_wire_decompositions::test_independent_sequence_script_copy_keeps_opaque_control_identity",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.qubit-identity]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-float]",
+              "tests.qml.test_public_logical_wire_decompositions::test_generic_control_preserves_both_logical_target_and_control_labels[default.mixed-identity]"
+            ],
+            "retained_scope_failures": 75,
+            "complete_scope_not_claimed": true
+          }
+        ],
+        "reference_failures_not_waived": true,
+        "new_function_acceptances": 0,
+        "validation_state": "EXACT_PRIVATE_MIGRATION_DECLARED;POST_MIGRATION_REVALIDATION_REQUIRED",
+        "file": "tests/qml/fixed_gate_public_queries/test_native.py",
+        "before_sha256": "a82cf19ee0652bb585375145ccda72e02b283c56cc98e7e0fe929f4051176f32",
+        "after_sha256": "280d56253728774dc92b40742cb9903ac8dd1c06948272c7452e5b026a68791e",
+        "original_protected_baseline": false,
+        "case_ids": [
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[S]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[T]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[SX]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[CY]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[CZ]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[SWAP]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[ISWAP]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[Toffoli]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[CSWAP]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[ECR]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[SISWAP]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[QubitCarry]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_non_builtin_wire_gap_remains_explicit_and_not_falsely_full[QubitSum]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_failure_and_nested_stop_recording_preserve_context_and_eventual_source_release[S]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_failure_and_nested_stop_recording_preserve_context_and_eventual_source_release[T]",
+          "tests.qml.fixed_gate_public_queries.test_native::test_failure_and_nested_stop_recording_preserve_context_and_eventual_source_release[SX]"
+        ],
+        "approval_summary": "Keep all thirteen original float(i)+0.5 label inputs and replace only their obsolete rejection with exact queued/returned ownership and independent complete-complex matrix action at2e-15. In only S/T/SX, retain original [False] input and verify its valid decomposition under stop_recording; all other invalid inputs and original queue/weakref final-release assertions remain. Add final-release checks for the newly accepted children. All other test functions, decorators, numerical values, tolerances and resource caps remain AST-identical.",
+        "original_test_inputs_and_remaining_assertions_preserved": true
+      },
+      {
+        "file": "tests/qchem/test_native_public_fermion_transforms.py",
+        "before_sha256": "00c8c47f5a4a541e5ddf94968f0a77cdd2b5b94d9639423574f8ca3bec096df7",
+        "after_sha256": "ed27a9b8ef7dc9fc12ad4de5c8b3105ba5880ff37bf214abdc0ecdff73f8dc7c",
+        "original_protected_baseline": false,
+        "owner_approved": true,
+        "decision_source": "standing_owner_decision_policy",
+        "no_separate_per_case_owner_reply_claimed": true,
+        "recorded_at": "2026-12-03T16:28:54.436892+00:00",
+        "case_ids": [
+          "tests.qchem.test_native_public_fermion_transforms::test_invalid_transform_requests_refuse_without_partial_queue_commit[jordan_wigner]",
+          "tests.qchem.test_native_public_fermion_transforms::test_invalid_transform_requests_refuse_without_partial_queue_commit[parity_transform]",
+          "tests.qchem.test_native_public_fermion_transforms::test_invalid_transform_requests_refuse_without_partial_queue_commit[bravyi_kitaev]"
+        ],
+        "approval_summary": "Only the original wire_map={0:True} branch: retain the original creation word, transform width1 and mapping; independently verify its complete complex creation matrix at2e-15 and returned logical coordinate under stop_recording. Both other original invalid kwargs, original queue preservation and all other test bodies/decorators remain unchanged. Three real mapped number-plus-identity readouts also pass on statevector and density devices in both Native and both pinned SDKs.",
+        "original_inputs_mathematics_tolerances_and_resource_limits_preserved": true,
+        "paired_actual_receipts": [
+          {
+            "profile": "main",
+            "source_fingerprint": "9d66a906fffd4d7b79cb28efbebdd50cfcc5f85c16365fda1e75e674c663035d",
+            "actual_exit": 0,
+            "retained_unrelated_scope_failures": 0,
+            "summary_sha256": "082daea69b5b2af3718891309efaf4438d048bdb3db4a9c79adab6ae59b41b74",
+            "terminal_sha256": "72d7b639b98fa712656036f0f84799571c643d50c93bc224c7ed1fb55f6bf2c9",
+            "selected_passed_case_ids": [
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-bravyi_kitaev]"
+            ]
+          },
+          {
+            "profile": "main-arrow25-reference-v1",
+            "source_fingerprint": "9d66a906fffd4d7b79cb28efbebdd50cfcc5f85c16365fda1e75e674c663035d",
+            "actual_exit": 1,
+            "retained_unrelated_scope_failures": 75,
+            "summary_sha256": "de0d7da4da1ec37cf1c8f2895ab77b96a039ed8bcbe9b10d4bab74ba31f23f16",
+            "terminal_sha256": "296275cc80437dcc5da0a30e7bed7f7ddbec99c47b5d6df2b6556ee134131572",
+            "selected_passed_case_ids": [
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-bravyi_kitaev]"
+            ]
+          },
+          {
+            "profile": "alternate",
+            "source_fingerprint": "9d66a906fffd4d7b79cb28efbebdd50cfcc5f85c16365fda1e75e674c663035d",
+            "actual_exit": 0,
+            "retained_unrelated_scope_failures": 0,
+            "summary_sha256": "db694f06808d866b20da442c0b3a3276c495daf8ed9ade3e6d913e0a5c63df23",
+            "terminal_sha256": "1a862d4540b07c79d03298c92023d1536bc5a0e3021f381be731b45b8fd30f61",
+            "selected_passed_case_ids": [
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-bravyi_kitaev]"
+            ]
+          },
+          {
+            "profile": "alternate-arrow25-reference-v1",
+            "source_fingerprint": "9d66a906fffd4d7b79cb28efbebdd50cfcc5f85c16365fda1e75e674c663035d",
+            "actual_exit": 1,
+            "retained_unrelated_scope_failures": 75,
+            "summary_sha256": "e21b5ea931f542d214ed962d258eebca750a8056eb525d8706fefaeb171fcc88",
+            "terminal_sha256": "1dc144ec30a1185b993a8d0588e470f742ad00bf2efd7d09d5f3ff48f05ab118",
+            "selected_passed_case_ids": [
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[False-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_original_single_creation_keeps_boolean_coordinate_and_full_complex_action[True-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.qubit-bravyi_kitaev]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-jordan_wigner]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-parity_transform]",
+              "tests.qchem.test_public_boolean_fermion_wire_review::test_mapped_number_and_identity_have_actual_boolean_wire_measurement[default.mixed-bravyi_kitaev]"
+            ]
+          }
+        ],
+        "initial_constructor_only_gap_not_claimed_as_execution": true,
+        "full_function_or_goal_acceptance": false,
+        "new_full_function_acceptances": 0,
+        "validation_state": "EXACT_PRIVATE_DECLARATION;POST_MIGRATION_REVALIDATION_REQUIRED"
+      }
+    ],
+    "full_function_or_goal_acceptance": false
+  },
+  "later_registry_public_path_projection": {
+    "private_source_modified": false,
+    "status_dates_source_and_evidence_identities_not_refreshed": true,
+    "path_redactions": [
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/0/terminal_path",
+        "original_value_sha256": "8ab8f755e8d6ace93898a40d1810e10aef4ad6a0922a672a729e9a717a692a1b",
+        "public_value_sha256": "6c0f027bd62ff3b6fbbb1b9a5d1b586ce196718cf3189d7f3044291d10f61a1f",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/0/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/0/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/0/origins/scipy",
+        "original_value_sha256": "4d1b4c2cb2c1becea416b27ae9c19b000ac063ea4c2b8b1a3fa04c1107ee3b8c",
+        "public_value_sha256": "7a6ff069f6d92efa04fa43b6295364ac4a29d90245b1a579d39903fb3915c76b",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/1/terminal_path",
+        "original_value_sha256": "22cc1696ab4bf405c2d4e24da3ca76b0ef44923061ffc8da696451f553d02a8b",
+        "public_value_sha256": "55235ab812970904b6e7d2fd860b67cdf9a456a216f4a280906b9bd2f3b04d33",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/1/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/1/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/1/origins/scipy",
+        "original_value_sha256": "4d1b4c2cb2c1becea416b27ae9c19b000ac063ea4c2b8b1a3fa04c1107ee3b8c",
+        "public_value_sha256": "7a6ff069f6d92efa04fa43b6295364ac4a29d90245b1a579d39903fb3915c76b",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/2/terminal_path",
+        "original_value_sha256": "e59c977874cbcd9e57fb6281ddf4495d95294dbaa529d4eea71a7316a7630e2a",
+        "public_value_sha256": "6b443f94ec2e623d6eafa10f20633b18438988b5f102722be91c9cb29641ba24",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/2/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/2/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/2/origins/scipy",
+        "original_value_sha256": "4d1b4c2cb2c1becea416b27ae9c19b000ac063ea4c2b8b1a3fa04c1107ee3b8c",
+        "public_value_sha256": "7a6ff069f6d92efa04fa43b6295364ac4a29d90245b1a579d39903fb3915c76b",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/3/terminal_path",
+        "original_value_sha256": "3d65e6968596b2a541e631b73dea46bb47add7a9dfde55b8bfa38ac18021b821",
+        "public_value_sha256": "415b284e385458e84114213362a60b4d3e454c0b7af4b2c31cf77b08bd2af597",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/3/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/3/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/3/origins/scipy",
+        "original_value_sha256": "eb29f129ae10ad0a9060c9e96ca044337389cda6a32c619a06f7ff9f00a2f7d8",
+        "public_value_sha256": "a36eb4500772eb1dc5c6d4178569fbe550760b3ed043938ca033c896e92c121c",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/4/terminal_path",
+        "original_value_sha256": "f87de201b96965cc091fd9fc855d84dcedf153efdd3a00863d623c6f11581d30",
+        "public_value_sha256": "da50cdac6204320d76836a1d097062b0d340fc73090b37ae165bba97da67e768",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/4/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/4/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/4/origins/scipy",
+        "original_value_sha256": "eb29f129ae10ad0a9060c9e96ca044337389cda6a32c619a06f7ff9f00a2f7d8",
+        "public_value_sha256": "a36eb4500772eb1dc5c6d4178569fbe550760b3ed043938ca033c896e92c121c",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/5/terminal_path",
+        "original_value_sha256": "5b1dec482e0c25bf01c1fb8ddbfaa71ff1c8ba1e5e2af438611a3203468187bf",
+        "public_value_sha256": "dfdf1479280a469223e64e58ab08ff6dc5cdba19ce0065edf6c630cd72400a9d",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/5/origins/quantumbridge",
+        "original_value_sha256": "e6c9506e52ec85bb5f62ab8b094b9b9dd8599f9c12c2120bfb9275da52a363ba",
+        "public_value_sha256": "5ba916912eb0456ba25600023efcad356af33f20dc22200e09fe98e70825df06",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/5/origins/numpy",
+        "original_value_sha256": "d2345ddb6b50b8e514584bed516ce3fccd8001cae64ddffc4ba7f5c585e6a06b",
+        "public_value_sha256": "d24d1cdcb66b11a72ea32dae729f95f1297166479e8b3259b028b72ab9fc11b6",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/migrations/12/actual_pre_migration_receipts/5/origins/scipy",
+        "original_value_sha256": "eb29f129ae10ad0a9060c9e96ca044337389cda6a32c619a06f7ff9f00a2f7d8",
+        "public_value_sha256": "a36eb4500772eb1dc5c6d4178569fbe550760b3ed043938ca033c896e92c121c",
+        "reason": "private_local_path"
+      }
+    ]
+  },
+  "exact_online_contract_delta": {
+    "source_fingerprint": "2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020",
+    "previous_online_native": 278,
+    "current_native": 303,
+    "previous_online_target": 229,
+    "current_target": 254,
+    "added_native_IDs": [
+      "quantumbridge.noise.readout_error.PublicReadoutError.atol",
+      "quantumbridge.noise.readout_error.PublicReadoutError.compose",
+      "quantumbridge.noise.readout_error.PublicReadoutError.copy",
+      "quantumbridge.noise.readout_error.PublicReadoutError.dot",
+      "quantumbridge.noise.readout_error.PublicReadoutError.expand",
+      "quantumbridge.noise.readout_error.PublicReadoutError.ideal",
+      "quantumbridge.noise.readout_error.PublicReadoutError.num_qubits",
+      "quantumbridge.noise.readout_error.PublicReadoutError.power",
+      "quantumbridge.noise.readout_error.PublicReadoutError.probabilities",
+      "quantumbridge.noise.readout_error.PublicReadoutError.rtol",
+      "quantumbridge.noise.readout_error.PublicReadoutError.tensor",
+      "quantumbridge.openfermion.units.angstroms_to_bohr",
+      "quantumbridge.openfermion.units.bohr_to_angstroms",
+      "quantumbridge.primitives.bindings_array.BindingsArray.data",
+      "quantumbridge.primitives.bindings_array.BindingsArray.num_parameters",
+      "quantumbridge.primitives.packed_bits.BitArray.array",
+      "quantumbridge.primitives.packed_bits.BitArray.num_bits",
+      "quantumbridge.primitives.packed_bits.BitArray.num_shots",
+      "quantumbridge.primitives.pubs.EstimatorPub.circuit",
+      "quantumbridge.primitives.pubs.EstimatorPub.observables",
+      "quantumbridge.primitives.pubs.EstimatorPub.parameter_values",
+      "quantumbridge.primitives.pubs.EstimatorPub.precision",
+      "quantumbridge.primitives.pubs.SamplerPub.circuit",
+      "quantumbridge.primitives.pubs.SamplerPub.parameter_values",
+      "quantumbridge.primitives.pubs.SamplerPub.shots"
+    ],
+    "added_target_IDs": [
+      "openfermion.angstroms_to_bohr",
+      "openfermion.bohr_to_angstroms",
+      "qiskit.primitives.containers.bindings_array.BindingsArray.data",
+      "qiskit.primitives.containers.bindings_array.BindingsArray.num_parameters",
+      "qiskit.primitives.containers.bit_array.BitArray.array",
+      "qiskit.primitives.containers.bit_array.BitArray.num_bits",
+      "qiskit.primitives.containers.bit_array.BitArray.num_shots",
+      "qiskit.primitives.containers.estimator_pub.EstimatorPub.circuit",
+      "qiskit.primitives.containers.estimator_pub.EstimatorPub.observables",
+      "qiskit.primitives.containers.estimator_pub.EstimatorPub.parameter_values",
+      "qiskit.primitives.containers.estimator_pub.EstimatorPub.precision",
+      "qiskit.primitives.containers.sampler_pub.SamplerPub.circuit",
+      "qiskit.primitives.containers.sampler_pub.SamplerPub.parameter_values",
+      "qiskit.primitives.containers.sampler_pub.SamplerPub.shots",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.atol",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.compose",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.copy",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.dot",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.expand",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.ideal",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.num_qubits",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.power",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.probabilities",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.rtol",
+      "qiskit_aer.noise.errors.readout_error.ReadoutError.tensor"
+    ],
+    "lost_previously_accepted_IDs": [],
+    "new_acceptances_by_observer": 0
+  },
+  "browser_evidence_pool": {
+    "format": "quantumbridge.browser-evidence-pool-proof.v1",
+    "source_fingerprint": "2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020",
+    "generated_at": "2026-12-04T05:27:23.946521+00:00",
+    "original_snapshot": {
+      "file": "manifest.json.gz",
+      "bytes": 96838812,
+      "sha256": "309f606fdfcb6978613fbdeb265f0bfe46b1a610956f76e15e707d6cd19bda58",
+      "original_sha256": "bb611b3855f9482c364eb546862683a1779550a7d870b75e5211c58cd889bbbc",
+      "original_bytes": 1868657441
+    },
+    "pooled_bytes": 247108123,
+    "pooled_gzip_bytes": 35824594,
+    "pooled_sha256": "9867bfabe97e5da0a112da5256cd11bb6afc024e0b797ed10c1fd2fa1f884ad0",
+    "pooled_gzip_sha256": "d388aa280e560099e5c26aca0ffecf4a9cbe06e0e0e0fcd3512fd8bb0946e40a",
+    "cases": {
+      "unique": 91486,
+      "references": 7647888,
+      "every_original_record_replayed": true
+    },
+    "observations": {
+      "unique": 16251,
+      "references": 2044094,
+      "every_original_record_replayed": true
+    },
+    "original_snapshot_unchanged": true,
+    "evidence_only_not_new_scientific_execution": true,
+    "new_function_acceptances": 0
+  },
+  "packet_normalization_preserves_original_bundle_bytes_and_case_IDs": true,
+  "latest_core_partial_capability_entries": 43
+}
