@@ -31,7 +31,7 @@
   "new_hardware_or_paid_jobs": 0,
   "hardware_receipt_original_date": "2026-11-19",
   "source_code_delivery_not_accepted": true,
-  "publication_and_online_verification_pending": true,
+  "publication_and_online_verification_pending": false,
   "full_json_bytes": 2013621464,
   "current_shards": 156,
   "full_json_sha256": "42822a569149f41229cc3d170dd204a728bb00de12068900490c8c218a9d3bfe",
@@ -89,5 +89,14 @@
   },
   "prior_local_delivery_metadata_sha256": "3decff4652064a5e1bd220698bd19ef97d36f25b08b4dda9828b459dc06ad6a2",
   "public_metadata_normalization_not_new_scientific_execution": true,
-  "original_scientific_dates_and_failure_statuses_retained": true
+  "original_scientific_dates_and_failure_statuses_retained": true,
+  "qualified_pages_commit": "c1faa7978fdac2861e045d0e60115cd19c954bc9",
+  "actual_online_verification": {
+    "file": "online-verification-c1faa797-20261205.json",
+    "bytes": 227720,
+    "sha256": "e40fb60e42c3891b2c9ced4f124866dbee6a58cbbf47c8767eda7460c539db1a",
+    "recorded_at": "2026-12-04T19:35:57.044261+00:00"
+  },
+  "post_verification_receipt_commit_still_pending": true,
+  "new_function_acceptances_by_this_publication": 0
 }
