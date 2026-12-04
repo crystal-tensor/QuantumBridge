@@ -11,9 +11,9 @@
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="264" data-current-native-contracts="313" data-previous-contracts="254" data-new-contracts="10" data-contract-source="d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b" data-checkpoint-phase="current-contracts">
     <strong>2026-12-04 工程进展更新：264 条目标入口、313 项 Native 函数完整合同</strong>
-    <p data-owner-sprint="20261201"><strong>三天优先冲刺：</strong>前十模块各至少 50%，冻结门槛 6,809 条模块入口，当前完整验收 264 条，尚差 6,545 条，十项均未达标。冻结分母、入口身份、2026-12-04 17:50 冲刺截止及 2027-05-11 完整目标硬截止不变；当前速度不支持全部达标保证。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261204"><strong>一周优先冲刺：</strong>owner 于 12 月 4 日明确追加四天，前十模块各至少 50%，新截止为 2026-12-08 17:50（北京时间）。冻结门槛仍为 6,809 条模块入口，当前完整验收 264 条，尚差 6,545 条，十项均未达标。原入口身份、各项分母与验收标准不变；2027-05-11 完整目标硬截止不变。排程调整不增加验收，达标预测仍为高风险、未验证。</p>
     <p>相对上一线上快照，目标入口从 254 增至 264，Native 完整合同从 303 增至 313，分别净增 10 条。新增的是 Tensor / PolynomialTensor 的十个元数据入口，不是两个完整类。原 303 项完整合同已在本批源码下实际复验；同时修复了 Python 标量导致 float32 张量意外提升精度类型的问题。网页更新本身不新增验收。</p>
-    <p><a href="./src/progress/data/three-day-module-sprint-20261201.json" download>前十项冻结目标与实际差距</a>；<a href="./src/progress/data/delivery-20261204-contracts313.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
+    <p><a href="./src/progress/data/week-sprint-amendment-20261204.json" download>前十项一周目标与延期记录</a>；<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>原三天冻结记录</a>；<a href="./src/progress/data/delivery-20261204-contracts313.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
     <p data-halfday-publication="2026-12-04" data-browser-status="receipt"><strong>实际核验以收据为准。</strong>快照采集于 2026-12-04 17:10:43（北京时间）；构建、发布、线上字节和桌面/手机核验分别记时，不提前记作 18:00 日报，不以推送成功代替部署核验。</p>
     <details><summary>查看合同范围、严格失败与证据边界</summary>
       <p>冻结源码指纹：<code>d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b</code>。新增入口为 Tensor.array、shape、ndim、label_template、is_dense、is_sparse，以及 PolynomialTensor.register_length、is_empty、is_dense、is_sparse。数据身份、形状、dtype、标签、空项、稀疏状态、重载行为、错误和真实持有者释放分别验证，不将别名或重复环境计作新函数。</p>
