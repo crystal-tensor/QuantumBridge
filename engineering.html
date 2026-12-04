@@ -9,23 +9,22 @@
   <link rel="stylesheet" href="./src/progress/progress.css?observer=source-20261130">
 </head>
 <body>
-  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="264" data-current-native-contracts="313" data-previous-contracts="254" data-new-contracts="10" data-contract-source="d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-04 工程进展更新：264 条目标入口、313 项 Native 函数完整合同</strong>
-    <p data-owner-sprint="20261201" data-owner-extension="20261204"><strong>一周优先冲刺：</strong>owner 于 12 月 4 日明确追加四天，前十模块各至少 50%，新截止为 2026-12-08 17:50（北京时间）。冻结门槛仍为 6,809 条模块入口，当前完整验收 264 条，尚差 6,545 条，十项均未达标。原入口身份、各项分母与验收标准不变；2027-05-11 完整目标硬截止不变。排程调整不增加验收，达标预测仍为高风险、未验证。</p>
-    <p>相对上一线上快照，目标入口从 254 增至 264，Native 完整合同从 303 增至 313，分别净增 10 条。新增的是 Tensor / PolynomialTensor 的十个元数据入口，不是两个完整类。原 303 项完整合同已在本批源码下实际复验；同时修复了 Python 标量导致 float32 张量意外提升精度类型的问题。网页更新本身不新增验收。</p>
-    <p><a href="./src/progress/data/week-sprint-amendment-20261204.json" download>前十项一周目标与延期记录</a>；<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>原三天冻结记录</a>；<a href="./src/progress/data/delivery-20261204-contracts313.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
-    <p data-halfday-publication="2026-12-04" data-browser-status="receipt"><strong>实际核验以收据为准。</strong>快照采集于 2026-12-04 17:10:43（北京时间）；构建、发布、线上字节和桌面/手机核验分别记时，不提前记作 18:00 日报，不以推送成功代替部署核验。</p>
+  <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
+    <strong>2026-12-05 工程进展更新：270 条目标入口、319 项 Native 函数完整合同</strong>
+    <p data-owner-sprint="20261201" data-owner-extension="20261204"><strong>一周优先冲刺：</strong>前十模块各至少 50%，截止为 2026-12-08 17:50（北京时间）。冻结门槛 6,809 条模块入口，当前完整验收 270 条，尚差 6,539 条，十项均未达标。分母、入口身份和验收标准不变；2027-05-11 完整目标硬截止不变。预测仍为高风险、未验证，现有速度不支持必达承诺。</p>
+    <p>相对上一线上快照，目标入口从 264 增至 270，Native 完整合同从 313 增至 319，分别净增 6 条。新增的是 OptimizerResult 的 x、fun、jac、nfev、njev、nit 六个属性入口，不是整个结果类完成。最新批次另修复结果对象的来源驱动合并、可调用数据和 ABC / 注解协议；这些类和方法仍按部分实现登记，不重复增加完整合同数量。</p>
+    <p><a href="./src/progress/data/week-sprint-amendment-20261204.json" download>前十项一周目标与延期记录</a>；<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>原三天冻结记录</a>；<a href="./src/progress/data/delivery-20261205-contracts319.json" download>本次更新与核验收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
+    <p data-halfday-publication="2026-12-05" data-browser-status="receipt"><strong>实际核验以收据为准。</strong>快照采集于 2026-12-05 01:29:59（北京时间）；构建、发布、线上字节和桌面/手机核验分别记时，不提前记作 18:00 日报，不以推送成功代替部署核验。</p>
     <details><summary>查看合同范围、严格失败与证据边界</summary>
-      <p>冻结源码指纹：<code>d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b</code>。新增入口为 Tensor.array、shape、ndim、label_template、is_dense、is_sparse，以及 PolynomialTensor.register_length、is_empty、is_dense、is_sparse。数据身份、形状、dtype、标签、空项、稀疏状态、重载行为、错误和真实持有者释放分别验证，不将别名或重复环境计作新函数。</p>
-      <p>372 个选定主/备环境验证范围均保留真实退出回执，与上次冻结版本逐项比较没有新增原案例失败或跳过；另外 10 个纯 SDK 参考范围不导入 Native。仍有失败范围，这不是 382 组全部通过，更不是全库验收。SDK-free 原选定组 16,069 项通过，0 跳过，原有 358 个未选案例保持不变；新增合同与稀疏经典依赖配置单列，不替代原基线。</p>
-      <p>元数据引用原缓冲区，Autograd / Torch / JAX / TensorFlow 的一阶导数及完整 Hessian 按解析式验证；JAX jit 和 TF.function 单列。元数据不认证整个张量代数、量子高阶微分或序列化类合同。两套原核心环境使用同一个既有 Nature 0.8.0 版本，不冒称两个 Nature 版本或全部生态共存已验收。</p>
-      <p>选定 TensorFlow 严格组仍各有 4 个混合二阶导数失败，这不是全库失败总数。实际 Nature 的六条 Tensor pickle 失败及新增 DOK 参考边界失败保留。被后续配置替代而取消的候选批次不计整批通过；历史异常退出、超时和拒收回执也不被重跑抹去。</p>
-      <p>原保护基线 1,373 个文件：1,313 个从未迁移；60 个文件的 131 个案例有精确迁移记录。本批不修改原断言、不新增迁移；原数学、复数相位、容差、工作量、Hessian 和持有者释放限制保持不变。25,482 条 canonical 记录保留原 ID、来源、日期、哈希及退出收据，台账条数不是函数数。</p>
-      <p>完整合同仅适用于列出的入口，不认证整个模块、SDK 或供应商服务。夸父证据保留 2026-11-19 原日期，运行时清点保留原采集日期；过期证据不刷新成新实验。本批不调用硬件或收费任务、不升级 SDK、不创建 tag 或 release。</p>
-      <p>公开页只观察验收证据；工作区改动不作为已经完整验收的发布版交付。完整函数分母尚未封闭；450 MiB 进展数据与 1 GB 全站门禁不放宽。冗余传输对象仅在原始字节可恢复且哈希核验后整理，旧失败不删除，Studio 及非必要页面开发继续暂停。</p>
+      <p>当前源码指纹：<code>833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce</code>。原 319 项完整合同已在这份源码下重新执行。最新结果协议修复没有修改原测试断言、数学输入、复数相位、容差、工作量、Hessian 或真实持有者释放限制。</p>
+      <p>最新批次保留 491 条选定 canonical 验证回执，实际退出码为 0 或 1 并与 JUnit 对齐；另有 20 个纯 SDK 参考范围。退出正常不等于测试全部通过，交叠组不相加成为全库通过。SDK-free 安装、可选经典稀疏配置和 SDK 参考分别列出，不互相替代。</p>
+      <p>选定 TensorFlow 严格组仍各有 4 个混合二阶导数失败，这不是全库失败总数。其余未通过的接口、序列化、核心或 SDK 参考范围继续保留。13 条异常进程和 75 组诊断均不计入验收通过。26,895 条 canonical 记录保留原 ID、来源、日期、哈希和终止回执，台账条数不是函数数。</p>
+      <p>原保护基线的精确迁移记录继续展示，获准迁移不冒称原测试未改。本批没有新增旧测试迁移。结果属性是入口级验收，不认证整个 OptimizerResult / AlgorithmResult、Algorithms 生态或任何供应商服务；两套核心对照使用同一个既有 Algorithms 0.4.0 版本，不冒称两个 Algorithms 版本。</p>
+      <p>完整清单采用有界分片和不可变共享数组，保留每个原记录与顺序。打包和恢复不增加函数验收，也不刷新科学实验日期。运行时清点和夸父证据保留原采集时间；夸父历史收据仍为 2026-11-19。本批不调用硬件或收费任务、不升级 SDK、不创建 tag 或 release。</p>
+      <p>工作区证据不等于完整验收的发布版交付。完整函数分母尚未封闭；450 MiB 进展数据与 1 GB 全站门禁不放宽。仅更新工程页白名单，保留远端其他内容。旧失败不删除，Studio 和非必要页面开发继续暂停。</p>
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts313-d18bbbb7-20261204"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts319-833da1d2-20261205"></script>
 </body>
 </html>

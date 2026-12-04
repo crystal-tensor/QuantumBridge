@@ -1,6 +1,7 @@
 import { validDeferredManifestFields } from "./model.js?manifest=delivery-20261123";
 import { parseStructuredJSON } from "./structured-json.js?observer=relative-20261127";
-import { restoreEvidencePool } from "./evidence-pool.js?observer=pool-20261204";
+import { restoreEvidencePool, restoreShardedEvidencePool } from "./evidence-pool.js?observer=bundle-20261205";
+import { snapshotDownload, snapshotRecipe } from "./snapshot-download.js?observer=bundle-20261205";
 
 const CHUNK_BYTES = 1024 * 1024;
 const CONCURRENCY = 8;
@@ -47,6 +48,15 @@ export async function verifiedEvidence(url, descriptor, options) {
   const payload = await verifiedJSON(url, descriptor, options);
   if (payload?.schema === 1 && payload.encoding === "deferred-manifest-v1") return payload;
   if (payload?.schema === 3 && payload.encoding === "deferred-manifest-pooled-v3") return restoreEvidencePool(payload);
+  if (payload?.schema === 4 && payload.encoding === "deferred-manifest-pooled-bundle-v4") {
+    const download = snapshotDownload(payload.snapshot);
+    const recipe = await verifiedJSON(new URL(download.file, url), download, options);
+    snapshotRecipe(recipe, download, payload);
+    const expected = descriptor.snapshot_download;
+    if (!expected || Object.keys(expected).length !== Object.keys(download).length ||
+        Object.keys(download).some(key=>expected[key] !== download[key])) throw Error("Bootstrap snapshot download differs");
+    return restoreShardedEvidencePool(payload);
+  }
   const snapshot = evidenceReference(payload);
   const compressed = await verifiedBytes(new URL(snapshot.file, url), snapshot, options);
   const raw = await inflateBounded(compressed, snapshot.original_bytes);

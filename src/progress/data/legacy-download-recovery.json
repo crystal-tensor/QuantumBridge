@@ -1,0 +1,37 @@
+{
+  "format": "quantumbridge.original-download-recovery-proof.v1",
+  "original": {
+    "file": "manifest.json.gz",
+    "bytes": 99633653,
+    "sha256": "46d1e6981286b1986527bb2bf6ca4c57a23b097eca34fe7bf99a484d5370aca9",
+    "gzip_header_hex": "1f8b0800000000000213",
+    "level": 9,
+    "mtime": 0
+  },
+  "original_snapshot_identity": {
+    "generated_at": "2026-12-04T09:10:43.278637+00:00",
+    "source_fingerprint": "d18bbbb74c56b0305f4b87e08aed5a446f6741b6a5a1e852424831767b8d2a5b"
+  },
+  "recovery_file": "snapshot-recovery-f941b946d57eed1e3a6f2432076fdd0886b33ba61a37a388e7be611f4074f19b.json",
+  "recovery_sha256": "f941b946d57eed1e3a6f2432076fdd0886b33ba61a37a388e7be611f4074f19b",
+  "actual_dual_runtime_replays": [
+    {
+      "profile": "main",
+      "exit": 0,
+      "terminal_sha256": "71583ead9ab15b224d7c0ef9758d6ea62a4b8c489dc140aaef0c0f8d2c27749b",
+      "restored_bytes": 99633653,
+      "restored_sha256": "46d1e6981286b1986527bb2bf6ca4c57a23b097eca34fe7bf99a484d5370aca9"
+    },
+    {
+      "profile": "alternate",
+      "exit": 0,
+      "terminal_sha256": "a5ecfc383c03aa07be70e53a786ec37a16aaa05ba80659343dadf9683e0ac24c",
+      "restored_bytes": 99633653,
+      "restored_sha256": "46d1e6981286b1986527bb2bf6ca4c57a23b097eca34fe7bf99a484d5370aca9"
+    }
+  ],
+  "exact_original_gzip_bytes": true,
+  "original_dates_and_failures_unchanged": true,
+  "new_function_acceptances": 0,
+  "online_replay_not_yet_verified": true
+}

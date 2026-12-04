@@ -1,7 +1,8 @@
 import { domains, directions } from "../framework/data.js";
 import { resources, engineeringReviewDownload, resourceHref } from "../framework/resources.js?observer=20261119-review";
 import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename } from "./model.js?manifest=contracts254-native303-2750019a-20261204";
-import { verifiedJSON, verifiedEvidence } from "./transport.js?http=evidence-pool-20261204";
+import { verifiedJSON, verifiedEvidence } from "./transport.js?http=bundle-20261205";
+import { snapshotDownload } from "./snapshot-download.js?observer=bundle-20261205";
 import { scheduleIconLibrary } from "../icon-library.js";
 import { restoreMigrationPool } from "./migration-pool.js?observer=delivery-20261123";
 import { archiveDescriptor } from "./history.js?observer=delivery-20261123";
@@ -13,6 +14,8 @@ const params = new URLSearchParams(location.search);
 const state = { en: params.get("lang") === "en", tab: params.has("domain") ? "domains" : "overview", dataset: "target", query: "", family: "", module: "", status: "", kind: "", hardware: "", page: 0, evidencePage: 0, backlogPage: 0, domain: params.get("domain") || "" };
 let manifest, history = null, historyTransport, archiveInfo, datasets = {};
 let evidencePromise, viewGeneration = 0;
+let snapshotDownloadInfo;
+let legacyRecoveryInfo;
 const runtimeDetails = new Map();
 const datasetPromises = new Map();
 let targetLoadError, historyLoadError;
@@ -26,6 +29,19 @@ const badge = status => `<span class="status ${status}"><b></b>${statusNames[sta
 const icons = () => window.lucide?.createIcons({ attrs: { "stroke-width": 1.6 } });
 scheduleIconLibrary(window,document,icons);
 const option = (value, label, selected) => `<option value="${esc(value)}" ${value === selected ? "selected" : ""}>${esc(label)}</option>`;
+function fullSnapshotLink() {
+  snapshotDownloadInfo ??= manifest.deferred_evidence?.snapshot_download;
+  const download = snapshotDownloadInfo && snapshotDownload(snapshotDownloadInfo);
+  return download ? `<a data-full-snapshot href="./src/progress/data/${esc(download.file)}" download>${ic("download")}${t("完整清单恢复配方", "Complete snapshot recipe")}</a><a data-snapshot-restore href="./downloads/restore-engineering-snapshot.py" download>${ic("download")}${t("清单恢复工具", "Snapshot restoration tool")}</a>` :
+    `<a data-full-snapshot href="./src/progress/data/manifest.json.gz" download>${ic("download")}${t("完整证据清单", "Complete evidence register")} (JSON.gz)</a>`;
+}
+function legacyRecoveryLink() {
+  legacyRecoveryInfo ??= manifest.deferred_evidence?.legacy_snapshot_recovery;
+  const value = legacyRecoveryInfo;
+  if (!value) return "";
+  if (!/^[0-9a-f]{64}$/.test(value.sha256 || "") || value.file !== `snapshot-recovery-${value.sha256}.json`) throw Error("Invalid legacy recovery download");
+  return `<a data-legacy-snapshot-recovery href="./src/progress/data/${esc(value.file)}" download>${ic("download")}${t("旧单文件下载恢复配方", "Former single-file recovery recipe")}</a>`;
+}
 const reason = row => ({ explicit_stub: t("源码中存在明确的空实现或拒绝路径，待逐合同审核。", "Explicit empty/refusal path; contract review required."), six_gate_batch_strict_failures: t("六类门批次仍有严格失败；当前源码与历史测试不同，尚未完成验收。", "Six-gate batch has strict failures; current source differs from historical tests."), historical_export_inventory: t("历史公共导出清单；名称或可导入不等于 Native 实现。", "Historical exported name, not evidence of Native implementation."), contract_review_pending: t("已列入候选清单，尚未完成逐函数合同、对应关系与当前证据审核。", "Candidate inventoried; function contract, Native mapping and current evidence are not reviewed."), reviewed_contract: t("已按源码指纹登记合同审查。", "Contract review recorded for this source fingerprint.") }[row.reason] || row.reason);
 
 async function json(url) {
@@ -40,6 +56,8 @@ async function loadEvidence() {
   if (!manifest.deferred_evidence) return;
   if (!evidencePromise) {
     const bootstrap = manifest, descriptor = bootstrap.deferred_evidence;
+    snapshotDownloadInfo ??= descriptor.snapshot_download;
+    legacyRecoveryInfo ??= descriptor.legacy_snapshot_recovery;
     evidencePromise = verifiedEvidence(new URL(`./data/${descriptor.file}`, import.meta.url), descriptor)
       .then(async payload => { manifest = await restoreMigrationPool(restoreManifest(bootstrap, payload)); })
       .catch(error => { evidencePromise = undefined; throw error; });
@@ -84,7 +102,7 @@ function shell() {
 }
 function historicalArchiveView() {
   if (!archiveInfo) return "";
-  return `<section class="band" id="historical-archive"><h2>${t("历史证据存档", "Historical evidence archive")}</h2><p class="muted">${t("无损传输存档，原采集日期与失败记录保留；恢复不等于新验证，也不增加函数验收。", "Lossless transport archive. Original collection dates and failures remain; restoration is not new verification or function acceptance.")}</p><div class="case-links"><a data-history-catalog href="./src/progress/data/${esc(archiveInfo.file)}" download>${ic("download")}${t("历史快照目录", "Historical snapshot catalog")}</a><a data-history-restore href="./downloads/restore-engineering-history.py" download>${ic("download")}${t("精确恢复工具", "Exact restoration tool")}</a><a data-snapshot-transport href="./src/progress/data/manifest-transport.json" download>${ic("download")}${t("快照编码收据", "Snapshot encoding receipt")}</a></div></section>`;
+  return `<section class="band" id="historical-archive"><h2>${t("历史证据存档", "Historical evidence archive")}</h2><p class="muted">${t("无损传输存档，原采集日期与失败记录保留；恢复不等于新验证，也不增加函数验收。", "Lossless transport archive. Original collection dates and failures remain; restoration is not new verification or function acceptance.")}</p><div class="case-links"><a data-history-catalog href="./src/progress/data/${esc(archiveInfo.file)}" download>${ic("download")}${t("历史快照目录", "Historical snapshot catalog")}</a><a data-history-restore href="./downloads/restore-engineering-history.py" download>${ic("download")}${t("精确恢复工具", "Exact restoration tool")}</a><a data-snapshot-transport href="./src/progress/data/manifest-transport.json" download>${ic("download")}${t("快照编码收据", "Snapshot encoding receipt")}</a>${legacyRecoveryLink()}</div></section>`;
 }
 function overview() {
   const target = manifest.datasets.find(x => x.id === "target");
@@ -121,7 +139,7 @@ function evidenceView() {
   state.backlogPage = backlogWindow.index;
   const labels = { current_failure: t("当前批次失败", "Current batch failure"), selected_batch_pass_only: t("仅选定批次通过，未结项", "Selected batch pass only"), reproduction_pending: t("当前源码待复现", "Current-source reproduction pending") };
   const batches = window.rows.map(run => `<details data-verification-run><summary><strong>${esc(run.name)}</strong> · ${run.passed} PASS / <span class="${run.failed ? "failure" : ""}">${run.failed} FAIL</span> / ${run.skipped} SKIP · ${run.source_match ? t("当前源码匹配", "Current source matched") : t("验证身份不匹配或不完整", "Verification identity mismatched or incomplete")}</summary><dl><dt>${t("证据时间", "Evidence time")}</dt><dd>${date(run.recorded_at)}</dd><dt>${t("环境", "Environment")}</dt><dd><code>${esc(JSON.stringify(run.environment))}</code><br>${run.environment_validation?.verified ? t("工作进程环境回执已核验", "Worker environment receipt verified") : t("历史环境归属未核验", "Historical worker environment unverified")}</dd><dt>${t("源码指纹", "Source fingerprint")}</dt><dd><code>${esc(run.source_fingerprint)}</code></dd><dt>JUnit SHA-256</dt><dd><code>${esc(run.evidence_hash)}</code></dd><dt>${t("导入校验", "Import origin check")}</dt><dd>${run.matching_modules} ${t("个模块", "modules")} · ${run.protected_tests} ${t("个旧测试/帮助文件未改", "inherited test/helper files unchanged")}</dd></dl><ul>${run.cases.filter(x => x.status !== "passed").map(x => `<li><code>${esc(x.id)}</code> · ${esc(x.status)}</li>`).join("")}</ul></details>`).join("");
-  const paging = `<div class="pagination"><a href="./src/progress/data/manifest.json.gz" download>${ic("download")}${t("完整证据清单", "Complete evidence register")}</a><div><button class="icon-button" data-evidence-page="-1" ${window.index === 0 ? "disabled" : ""} aria-label="${t("上一批记录", "Previous records")}" title="${t("上一批记录", "Previous records")}">${ic("chevron-left")}</button><span>${window.index + 1} / ${window.pages} · ${fmt(window.total)}</span><button class="icon-button" data-evidence-page="1" ${window.index + 1 >= window.pages ? "disabled" : ""} aria-label="${t("下一批记录", "Next records")}" title="${t("下一批记录", "Next records")}">${ic("chevron-right")}</button></div></div>`;
+  const paging = `<div class="pagination"><div class="case-links">${fullSnapshotLink()}</div><div><button class="icon-button" data-evidence-page="-1" ${window.index === 0 ? "disabled" : ""} aria-label="${t("上一批记录", "Previous records")}" title="${t("上一批记录", "Previous records")}">${ic("chevron-left")}</button><span>${window.index + 1} / ${window.pages} · ${fmt(window.total)}</span><button class="icon-button" data-evidence-page="1" ${window.index + 1 >= window.pages ? "disabled" : ""} aria-label="${t("下一批记录", "Next records")}" title="${t("下一批记录", "Next records")}">${ic("chevron-right")}</button></div></div>`;
   const failures = backlogWindow.rows.map(row => `<details data-backlog-record><summary><code>${esc(row.id)}</code><br><span class="${row.status === "current_failure" ? "failure" : "muted"}">${labels[row.status]}</span></summary><p>${t("历史批次", "Historical batches")}: ${esc(row.historical_batches.join(", ") || "none")}</p><ul>${row.observations.map(o => `<li>${esc(o.batch)} / ${esc(o.profile)} · ${esc(o.status)} · ${o.source_match ? t("同源", "Matched") : t("身份未匹配", "Identity unmatched")}</li>`).join("")}</ul>${row.review_note ? `<h3>${t("诊断记录", "Diagnosis")} · <code>${esc(row.review_note.classification)}</code></h3><p>${esc(t(row.review_note.diagnosis_zh || row.review_note.diagnosis, row.review_note.diagnosis))}</p><h3>${t("下一步验证", "Next verification")}</h3><p>${esc(t(row.review_note.next_zh || row.review_note.next, row.review_note.next))}</p>` : ""}${historicalDiagnosisView(row)}</details>`).join("");
   const backlogPaging = `<div class="pagination"><span>${fmt(backlogWindow.total)} ${t("项", "records")}</span><div><button class="icon-button" data-backlog-page="-1" ${backlogWindow.index === 0 ? "disabled" : ""} aria-label="${t("上一页失败记录", "Previous failure records")}" title="${t("上一页失败记录", "Previous failure records")}">${ic("chevron-left")}</button><span>${backlogWindow.index + 1} / ${backlogWindow.pages}</span><button class="icon-button" data-backlog-page="1" ${backlogWindow.index + 1 >= backlogWindow.pages ? "disabled" : ""} aria-label="${t("下一页失败记录", "Next failure records")}" title="${t("下一页失败记录", "Next failure records")}">${ic("chevron-right")}</button></div></div>`;
   return `${currentValidationView()}${testCollectionView()}${processObservationView()}<section class="band" id="verification-batches"><h2>${t("本目标冻结源码验证", "Frozen-source verification for this goal")}</h2><p class="muted">${t("仅验证列出的选定测试，不代表完整函数合同或全套门禁通过。核对源码、导入位置、原测试指纹及真实进程退出码；缺少退出回执的历史批次不算当前验证。", "Selected tests only, not full-contract or full-suite acceptance. Source, imports, test hashes and real process exits are checked; historical batches without exit receipts are not current verification.")}</p>${batches || t("尚无已登记的同源批次。", "No matched batches recorded yet.")}${paging}</section><section class="band"><h2>${t("逐项严格失败台账", "Case-level strict failure backlog")} · ${backlog.length}</h2><p class="muted">${t("历史失败不删除、不算通过；局部通过仍需双环境及完整回归验收。", "Historical failures are retained, not counted as passes; selected passes still require both environments and full regression.")}</p>${failures}${backlogPaging}</section>${historicalEvidenceView()}`;
@@ -233,7 +251,7 @@ function runtimeAuditView() {
     const modules=(groups ? `<li><a href="./src/progress/data/${esc(groups.file)}" download>${t("完整进程内对象分组", "Complete worker-local object groups")} · ${fmt(audit.object_identity_group_count)}</a><br>${t("对象组不是独立函数分母或实现验收。", "Object groups are not unique-function denominators or implementation acceptance.")}</li>` : "")+audit.modules.map(module=>`<li><code>${esc(module.name)}</code> · ${esc(module.version || t("未安装，仍在范围内", "Not installed; remains in scope"))}${module.available===false ? `<br><span class="failure">${t("导入未完成，仍在范围内", "Import incomplete; remains in scope")}: ${esc(module.error || "unverified")}</span>` : ""}</li>`).join("");
     return `<details><summary>${esc(audit.profile)} · ${fmt(audit.records)} ${t("候选", "candidates")} · ${fmt(audit.inherited_contexts)} ${t("继承上下文", "inherited contexts")}</summary><p>${date(audit.collected_at)} · ${audit.signature_reviews_pending} ${t("项签名待核实", "signatures pending review")}</p>${receipts}${traversal ? `<ul class="traversal-summary">${traversal}</ul>` : ""}<ul>${modules}</ul><p>${audit.unresolved.length} ${t("项身份问题待审；清单未封闭。", "identity issues pending review; census open.")}</p></details>`;
   }).join("");
-  return `<section class="band"><h2>${t("公共导出与继承清点", "Public-export and inheritance census")}</h2><p class="muted">${t("当前覆盖列出的模块；可选包、导入顺序、借用符号、闭包身份和缺失签名仍待审核，尚不能作为全量分母。", "Listed modules are covered; optional packages, import order, foreign exports, closure identities and missing signatures remain open. Not a full denominator.")}</p><div class="case-links"><a href="./src/progress/data/manifest.json.gz" download>${t("完整验证快照", "Complete verification snapshot")} (JSON.gz)</a><a href="./src/progress/data/${esc(fullRuntime.file)}" download>${t("完整导出与继承清单", "Complete export and inheritance inventory")} (JSON.gz)</a></div>${audits}</section>`;
+  return `<section class="band"><h2>${t("公共导出与继承清点", "Public-export and inheritance census")}</h2><p class="muted">${t("当前覆盖列出的模块；可选包、导入顺序、借用符号、闭包身份和缺失签名仍待审核，尚不能作为全量分母。", "Listed modules are covered; optional packages, import order, foreign exports, closure identities and missing signatures remain open. Not a full denominator.")}</p><div class="case-links">${fullSnapshotLink()}<a href="./src/progress/data/${esc(fullRuntime.file)}" download>${t("完整导出与继承清单", "Complete export and inheritance inventory")} (JSON.gz)</a></div>${audits}</section>`;
 }
 function runtimeDetail(row) {
   if (!row.runtime_observations) return "";

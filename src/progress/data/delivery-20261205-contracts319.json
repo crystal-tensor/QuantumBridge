@@ -1,0 +1,93 @@
+{
+  "format": "quantumbridge.engineering-delivery.v1",
+  "source_fingerprint": "833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce",
+  "generated_at": "2026-12-04T17:29:59.647144+00:00",
+  "native_complete": 319,
+  "target_complete": 270,
+  "previous_online_native_complete": 313,
+  "previous_online_target_complete": 264,
+  "new_core_acceptances_since_previous_online": 6,
+  "new_acceptances_by_this_transport_work": 0,
+  "latest_core_checkpoint": "goal-algorithm-result-integration-20261205",
+  "canonical_rows": 26895,
+  "current_normal_process_rows": 491,
+  "pure_sdk_reference_scopes": 20,
+  "whole_strict_suite_accepted": false,
+  "selected_tf_failures_each": {
+    "main": 4,
+    "alternate": 4
+  },
+  "abnormal_processes": 13,
+  "diagnostic_observations": 75,
+  "strict_backlog_rows": 15512,
+  "frozen_top10_required": 6809,
+  "frozen_top10_current": 270,
+  "frozen_top10_gap": 6539,
+  "top10_half_met": 0,
+  "sprint_deadline_beijing": "2026-12-08T17:50:00+08:00",
+  "full_goal_deadline_beijing": "2027-05-11T23:59:59+08:00",
+  "forecast": "HIGH_RISK_UNVERIFIED",
+  "full_function_denominator_closed": false,
+  "new_hardware_or_paid_jobs": 0,
+  "hardware_receipt_original_date": "2026-11-19",
+  "source_code_delivery_not_accepted": true,
+  "publication_and_online_verification_pending": true,
+  "full_json_bytes": 2013621464,
+  "current_shards": 156,
+  "full_json_sha256": "42822a569149f41229cc3d170dd204a728bb00de12068900490c8c218a9d3bfe",
+  "sequence_storage_references": 1580082,
+  "pool_gzip_bytes": 22755397,
+  "function_evidence_public_projection": {
+    "file": "function-native-result-protocol-integration-833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce-20261205.json.gz",
+    "bytes": 105909,
+    "sha256": "23c375e56e5431fb86a096ef0a5891e9f7a4af813ca073715278c94b5baf49a3",
+    "original_gzip_sha256": "9b4c21665a3c8acac3a5f637f974977179524f28b2f15c62c8a985ba0d95abe0",
+    "redactions_recorded_inside_packet": true,
+    "redacted_metadata_original_sha256": "19137d8ef5f6875461b5d802581f5d3086faed111024614d37fa54203d65f2e0"
+  },
+  "frozen_modules": {
+    "openfermion": {
+      "total": 80,
+      "accepted": 2
+    },
+    "pennylane": {
+      "total": 5835,
+      "accepted": 100
+    },
+    "plugins / plugin-adjacent discovery": {
+      "total": 19,
+      "accepted": 0
+    },
+    "qiskit": {
+      "total": 3915,
+      "accepted": 141
+    },
+    "qiskit_aer": {
+      "total": 464,
+      "accepted": 11
+    },
+    "qiskit_algorithms": {
+      "total": 715,
+      "accepted": 6
+    },
+    "qiskit_ibm_runtime": {
+      "total": 693,
+      "accepted": 0
+    },
+    "qiskit_nature": {
+      "total": 913,
+      "accepted": 10
+    },
+    "qml top-level": {
+      "total": 120,
+      "accepted": 0
+    },
+    "qml": {
+      "total": 858,
+      "accepted": 0
+    }
+  },
+  "prior_local_delivery_metadata_sha256": "3decff4652064a5e1bd220698bd19ef97d36f25b08b4dda9828b459dc06ad6a2",
+  "public_metadata_normalization_not_new_scientific_execution": true,
+  "original_scientific_dates_and_failure_statuses_retained": true
+}
