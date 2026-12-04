@@ -1,6 +1,6 @@
 {
-  "recorded_at": "2026-12-04T05:52:42.458283+00:00",
-  "state": "PREPARED_NOT_YET_PUBLISHED_OR_VERIFIED",
+  "recorded_at": "2026-12-04T06:27:14.697589+00:00",
+  "state": "PUBLISHED_ACTUAL_BYTES_AND_DESKTOP_MOBILE_VERIFIED",
   "source_fingerprint": "2750019a178dc9c7c63e5e96b40153d3a2b2671bb17a56a516f31b0ed0fcc020",
   "snapshot_generated_at": "2026-12-04T05:27:23.946521+00:00",
   "current_distinct_full_native_contracts": 303,
@@ -36,7 +36,7 @@
   "complete_download_sha256": "309f606fdfcb6978613fbdeb265f0bfe46b1a610956f76e15e707d6cd19bda58",
   "core_source_included": false,
   "main_branch_not_modified": true,
-  "desktop_mobile_navigation_not_yet_certified": true,
+  "desktop_mobile_navigation_not_yet_certified": false,
   "deadline": "2027-05-11T23:59:59+08:00",
   "sprint_deadline_beijing": "2026-12-04T17:50:00+08:00",
   "delivery_risk": "HIGH_RISK_UNVERIFIED",
@@ -1868,5 +1868,115 @@
     "new_function_acceptances": 0
   },
   "packet_normalization_preserves_original_bundle_bytes_and_case_IDs": true,
-  "latest_core_partial_capability_entries": 43
+  "latest_core_partial_capability_entries": 43,
+  "source_data_pages_commit": "9450f4fd1c0cd6923ba5a3d48a0c3d3232833b62",
+  "main_head": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "online_byte_verification_sha256": "7b96c90548dc8c97706e2c0d2831cd963b2a88801847ff713f2cb2755d83528b",
+  "browser_online_report_sha256": "e171b5f66a57bd9b1a700457780677ae561518622e02313cc224e4e2fe30c22b",
+  "fresh_critical_dependency_HTTP_report_sha256": "8dc698a41a3e10ed900052bf72017325d5d6891dc2c716b1cc89fc593bb5fc26",
+  "fresh_critical_dependency_HTTP_files": 26,
+  "first_ten_module_chart_browser_report_sha256": "b3887edc59e2ac1ea62dbbb85ecf93af49e2496098da67c9252bf507b78b55be",
+  "actual_desktop_mobile_first_ten_bars_and_frozen_counts_verified": true,
+  "first_ten_modules": [
+    {
+      "family": "openfermion",
+      "total": 80,
+      "implemented": 2,
+      "percent": 2.5,
+      "aria": "已实现 2, 部分实现 0, 未实现 0, 未验证 78"
+    },
+    {
+      "family": "pennylane",
+      "total": 5835,
+      "implemented": 100,
+      "percent": 1.7138,
+      "aria": "已实现 100, 部分实现 34, 未实现 0, 未验证 5701"
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "total": 19,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 19"
+    },
+    {
+      "family": "qiskit",
+      "total": 3915,
+      "implemented": 141,
+      "percent": 3.60153,
+      "aria": "已实现 141, 部分实现 6, 未实现 0, 未验证 3768"
+    },
+    {
+      "family": "qiskit_aer",
+      "total": 464,
+      "implemented": 11,
+      "percent": 2.37069,
+      "aria": "已实现 11, 部分实现 0, 未实现 0, 未验证 453"
+    },
+    {
+      "family": "qiskit_algorithms",
+      "total": 715,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 8, 未实现 0, 未验证 707"
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "total": 693,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 693"
+    },
+    {
+      "family": "qiskit_nature",
+      "total": 913,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 60, 未实现 0, 未验证 853"
+    },
+    {
+      "family": "qml",
+      "total": 858,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 858"
+    },
+    {
+      "family": "qml top-level",
+      "total": 120,
+      "implemented": 0,
+      "percent": 0,
+      "aria": "已实现 0, 部分实现 0, 未实现 0, 未验证 120"
+    }
+  ],
+  "browser_online_recorded_at": "2026-12-04T06:21:19.616Z",
+  "all_changed_online_bytes_verified": true,
+  "complete_online_gzip_and_byte_view_replay": true,
+  "desktop_mobile_navigation_verified": true,
+  "local_shared_8765_navigation_verified": true,
+  "original_qualifying_contract_evidence_dates_not_refreshed": true,
+  "observer_generated_at_not_restamped": "2026-12-04T05:27:23.946521+00:00",
+  "prior_provisional_receipt": {
+    "commit": "9450f4fd1c0cd6923ba5a3d48a0c3d3232833b62",
+    "path": "src/progress/data/delivery-20261204-contracts303.json",
+    "sha256": "58beff60051e7495bcb61eb0977d2d4271e9809415e30b4f0ac23e7c6f9e587d"
+  },
+  "obsolete_transport_objects_retired": 95,
+  "original_objects_in_exact_verified_immutable_Git_history": true,
+  "selected_cached_TF_failures_retained_each_profile": 4,
+  "original_three_named_crashes_and_all13_observations_retained": true,
+  "original_diagnostics_retained": 75,
+  "selected_full_core_suite_accepted": false,
+  "late_halfday_publication_not_backdated": true,
+  "actual_observer_qualified_at": "2026-12-04T06:27:14.697032+00:00",
+  "actual_daily18_evidence_ready_at": null,
+  "daily18_lateness_seconds": 0,
+  "Node_final_20_observer_groups_normal": true,
+  "Root_Node_binding_before": null,
+  "Root_Node_binding_after": {
+    "passed": 48,
+    "failed": 0
+  },
+  "original_failed_tooling_and_browser_receipts_retained": true,
+  "new_scientific_verifications_by_observer": 0
 }
