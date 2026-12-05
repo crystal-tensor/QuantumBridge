@@ -1,0 +1,427 @@
+{
+  "format": "quantumbridge.engineering-core-status.v1",
+  "status_observed_at": "2026-12-05T08:55:00.639859+00:00",
+  "current_root_source_fingerprint": "de2a4ed3542fdd94ac150a37acda23de44e91977451f06644eaca6051bac7457",
+  "private_candidate_source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+  "private_candidate_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+  "candidate_checkpoint": "goal-nature-query-derivatives-20261205/final",
+  "current_root_changed_by_candidate": false,
+  "candidate_root_integration_pending": true,
+  "candidate_full_function_acceptances": 0,
+  "local_registered_native_contracts": 340,
+  "local_registered_frozen_target_entries": 291,
+  "previous_full_public_snapshot": {
+    "generated_at": "2026-12-04T17:29:59.647144+00:00",
+    "source_fingerprint": "833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce",
+    "native_contracts": 319,
+    "target_entries": 270
+  },
+  "status_update_does_not_refresh_previous_snapshot_or_scientific_dates": true,
+  "canonical_candidate_scopes": [
+    {
+      "name": "natural-final-main-nature-norm-autograd",
+      "profile": "main",
+      "recorded_at": "2026-12-05T08:45:51.493727+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "3500fe07a8b739979ed9c2b8a803ebea851974ed4c01a27cd854d035d24cb626",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "385195c5b2322aa558c37fedcf3765bd9469d3d2aebc8c529a5918dc662cd275",
+      "junit_sha256": "3500fe07a8b739979ed9c2b8a803ebea851974ed4c01a27cd854d035d24cb626",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-alternate-nature-norm-autograd",
+      "profile": "alternate",
+      "recorded_at": "2026-12-05T08:45:51.494206+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "28208a548239179b337e55e73bf2964e6f2631219a43473ce9304755480b8b43",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "bc0a8ba6f6c97b1fe2590fcad196bd689a95f919c446718ee3e291b102a61617",
+      "junit_sha256": "28208a548239179b337e55e73bf2964e6f2631219a43473ce9304755480b8b43",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-main-nature-norm-torch",
+      "profile": "main",
+      "recorded_at": "2026-12-05T08:45:55.664159+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "f91a128f8cfaf8f8a03f2bab5e555b6f87f2962c9fd39b63bc8ca64af94d485a",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "b12da97144701cdc0689bfb68de141fbb452a385360ee06588bf8b2e10ebeea8",
+      "junit_sha256": "f91a128f8cfaf8f8a03f2bab5e555b6f87f2962c9fd39b63bc8ca64af94d485a",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-alternate-nature-norm-torch",
+      "profile": "alternate",
+      "recorded_at": "2026-12-05T08:45:55.664898+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "4ffaafe954ffadfa5ea8788f773cc4a413576cc9f4ac4008aaaf5a2bed95d00c",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "95706d310fe6b27f14b78b9f64cba78f01891a7f948c381731c8cba660ec8395",
+      "junit_sha256": "4ffaafe954ffadfa5ea8788f773cc4a413576cc9f4ac4008aaaf5a2bed95d00c",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-alternate-nature-norm-jax",
+      "profile": "alternate",
+      "recorded_at": "2026-12-05T08:45:58.721859+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "bd1348bfcc7ac889c073042966662b3cb27595fc250c5b2f07af4408218e0daf",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "8c6eca480f1825401de5444ef1d18ac93444058d177f7927f0b7bcaa172b7890",
+      "junit_sha256": "bd1348bfcc7ac889c073042966662b3cb27595fc250c5b2f07af4408218e0daf",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-main-nature-norm-jax",
+      "profile": "main",
+      "recorded_at": "2026-12-05T08:45:59.175169+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "88ec26fe37de0b9ff2e040690c12585a5751f5d9249af36cf9f89c358dcd4dc3",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "11f77824d04744d79258b9bd7db01915352f8bb429d701f320372cf71cf73d0d",
+      "junit_sha256": "88ec26fe37de0b9ff2e040690c12585a5751f5d9249af36cf9f89c358dcd4dc3",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-main-nature-norm-tensorflow",
+      "profile": "main",
+      "recorded_at": "2026-12-05T08:46:04.608689+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "f857f111527eddd5c210111a8a34f54bb9b054bca9254aca832b8479bb8698ef",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "b80bd5bb17d49f3cad58b22090186466c9051e6e0bc1aea8aed5d0c5e2e19835",
+      "junit_sha256": "f857f111527eddd5c210111a8a34f54bb9b054bca9254aca832b8479bb8698ef",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-alternate-nature-norm-tensorflow",
+      "profile": "alternate",
+      "recorded_at": "2026-12-05T08:46:04.607709+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "a92c10a8cc7660677a1aa67546708d6953c9bb6969e2649de7819885b41b8bdb",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "b37bb9e015f03d10d6f9e93de4858cc16d125a1c06b3b903ec03b2ce4e9a96a3",
+      "junit_sha256": "a92c10a8cc7660677a1aa67546708d6953c9bb6969e2649de7819885b41b8bdb",
+      "failure_ids": [],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-main-nature-public-foreign-native",
+      "profile": "main-arrow25-reference-v1",
+      "recorded_at": "2026-12-05T08:46:05.167026+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "fe2f343e0e1ea6a690d1aa075f71b17d0aa15a686faebcb21e1bc4ff1efa94e2",
+      "total": 1008,
+      "passed": 1008,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "cc7a09559a61083ff53e642a986e6a50a418ef0d85ffb8bdb23a1fe524eeebe2",
+      "junit_sha256": "fe2f343e0e1ea6a690d1aa075f71b17d0aa15a686faebcb21e1bc4ff1efa94e2",
+      "failure_ids": [],
+      "scope": "Native execution with actual Qiskit inputs, not a pure upstream reference"
+    },
+    {
+      "name": "natural-final-alternate-nature-public-foreign-native",
+      "profile": "alternate-arrow25-reference-v1",
+      "recorded_at": "2026-12-05T08:46:05.167288+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "c82129c3aa55f1b145cd76a408e9961ca0e94c2e32fc490c79793b3daa20e0ed",
+      "total": 1008,
+      "passed": 1008,
+      "failed": 0,
+      "skipped": 0,
+      "actual_exit": 0,
+      "terminal_sha256": "7c1867189263dbc1d153034f3d8d42c092628c860a562668273e07917c3a0071",
+      "junit_sha256": "c82129c3aa55f1b145cd76a408e9961ca0e94c2e32fc490c79793b3daa20e0ed",
+      "failure_ids": [],
+      "scope": "Native execution with actual Qiskit inputs, not a pure upstream reference"
+    },
+    {
+      "name": "natural-final-main-strict",
+      "profile": "main",
+      "recorded_at": "2026-12-05T08:49:26.629772+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "81373498e60b21adcca40997b186900669ef10a006995314e63572211a6e8f62",
+      "total": 144,
+      "passed": 140,
+      "failed": 4,
+      "skipped": 0,
+      "actual_exit": 1,
+      "terminal_sha256": "8f1162ae8a2f8e50ecfc8352c0f116481ce9af0f258945f656db26547723e82a",
+      "junit_sha256": "81373498e60b21adcca40997b186900669ef10a006995314e63572211a6e8f62",
+      "failure_ids": [
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[False-True-forward_reverse]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[False-True-reverse_forward]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[True-True-forward_reverse]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[True-True-reverse_forward]"
+      ],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    },
+    {
+      "name": "natural-final-alternate-strict",
+      "profile": "alternate",
+      "recorded_at": "2026-12-05T08:49:26.619175+00:00",
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "evidence_hash": "265155afe7440f67d728e05bd5f4c42dee6c7e3ff006f92041fcda12ae4b5dc2",
+      "total": 144,
+      "passed": 140,
+      "failed": 4,
+      "skipped": 0,
+      "actual_exit": 1,
+      "terminal_sha256": "943f6542aa38fcef84e233e9b7618f6246a2a31d29006d7bc1e47876f8bbfe4b",
+      "junit_sha256": "265155afe7440f67d728e05bd5f4c42dee6c7e3ff006f92041fcda12ae4b5dc2",
+      "failure_ids": [
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[False-True-forward_reverse]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[False-True-reverse_forward]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[True-True-forward_reverse]",
+        "tests.interfaces.test_native_tf_cached_derivative_graphs::test_cached_tensor_rules_keep_mixed_loss_curvature[True-True-reverse_forward]"
+      ],
+      "scope": "Native-only framework execution with quantum SDK imports denied"
+    }
+  ],
+  "raw_public_diagnostics": [
+    {
+      "terminal": true,
+      "exit": 1,
+      "normal_termination": true,
+      "pid": 14909,
+      "started_at": "2026-12-05T08:52:05.175113+00:00",
+      "ended_at": "2026-12-05T08:52:07.699595+00:00",
+      "command": [
+        "<private-home>/.cache/quantumbridge/test-envs/qpy1h-main-20261026/bin/python",
+        "-B",
+        "<private-home>/.cache/quantumbridge/checkpoints/goal-nature-query-derivatives-20261205/probe-public.py",
+        "--child",
+        "<private-home>/.cache/quantumbridge/checkpoints/goal-nature-query-derivatives-20261205/raw-public-boundary-main"
+      ],
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "original_test_sha256": "be1899dee0681cdf37d7bff0b2035275fd750c69e6b700a9ae2c8d38236bee05",
+      "junit_sha256": "ed1259fdb23dd9c7afe803517a468a45b4517b51e3e22d37f191841848d067ce",
+      "imports_sha256": "2923818f4b4a142eaf64c2860cf26e8ce8fb39ca3468d9dc944cfda2c9d7c5bf",
+      "stdout_sha256": "32c730b85c4c8351b99d7bf7a223c2245fed9995c8ea20b2d46cba6161ab7546",
+      "counts": {
+        "tests": 21,
+        "failures": 3,
+        "errors": 0,
+        "skipped": 0
+      },
+      "imports": {
+        "versions": {
+          "qiskit": "2.4.1",
+          "qiskit-nature": "0.8.0",
+          "numpy": "2.4.6"
+        },
+        "entries": {
+          "qiskit": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe",
+          "qiskit_nature": "17f293063013940090624181e9dfcf3df0e9aded36450144455193c224013c35"
+        },
+        "Native_imported": false,
+        "pytest_return": 1
+      },
+      "failed_ids": [
+        "test_nonzero_and_chop_keep_actual_expression_owners[True-bound_complex]",
+        "test_nonzero_and_chop_keep_actual_expression_owners[False-bound_complex]",
+        "test_bound_complex_owner_uses_independent_numeric_value_not_sdk_arithmetic"
+      ],
+      "scientific_diagnostic_only": true,
+      "new_function_acceptances": 0
+    },
+    {
+      "terminal": true,
+      "exit": 1,
+      "normal_termination": true,
+      "pid": 14917,
+      "started_at": "2026-12-05T08:52:07.700088+00:00",
+      "ended_at": "2026-12-05T08:52:09.456042+00:00",
+      "command": [
+        "<private-home>/.cache/quantumbridge/test-envs/qpy1h-alternate-20261026/bin/python",
+        "-B",
+        "<private-home>/.cache/quantumbridge/checkpoints/goal-nature-query-derivatives-20261205/probe-public.py",
+        "--child",
+        "<private-home>/.cache/quantumbridge/checkpoints/goal-nature-query-derivatives-20261205/raw-public-boundary-alternate"
+      ],
+      "source_fingerprint": "251e382eff9cce2035b70b8ad245a0a0a91e6fcaa8a5da47c45fcb78a369ff87",
+      "source_manifest_sha256": "6863c547487038c9ad686e9458ded5ee594169a580b97f4a3d96419e59c8f20b",
+      "original_test_sha256": "be1899dee0681cdf37d7bff0b2035275fd750c69e6b700a9ae2c8d38236bee05",
+      "junit_sha256": "f6a300dd39514f072e469a7c0c225e0dd47f48c9a781f18e3459ad999cd3a8e6",
+      "imports_sha256": "43d92f4f1f0ef877b1642890741aecd65721a2a3e86a8bd5a0b203e028fe8e62",
+      "stdout_sha256": "efe3bd5b0fa8884a9ee6bc8e17a59eb594773e9dfbe981562939e5440648a5e7",
+      "counts": {
+        "tests": 21,
+        "failures": 3,
+        "errors": 0,
+        "skipped": 0
+      },
+      "imports": {
+        "versions": {
+          "qiskit": "2.6.0",
+          "qiskit-nature": "0.8.0",
+          "numpy": "2.4.6"
+        },
+        "entries": {
+          "qiskit": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833",
+          "qiskit_nature": "17f293063013940090624181e9dfcf3df0e9aded36450144455193c224013c35"
+        },
+        "Native_imported": false,
+        "pytest_return": 1
+      },
+      "failed_ids": [
+        "test_nonzero_and_chop_keep_actual_expression_owners[True-bound_complex]",
+        "test_nonzero_and_chop_keep_actual_expression_owners[False-bound_complex]",
+        "test_bound_complex_owner_uses_independent_numeric_value_not_sdk_arithmetic"
+      ],
+      "scientific_diagnostic_only": true,
+      "new_function_acceptances": 0
+    }
+  ],
+  "added_tests": {
+    "tests/nature_public/test_norm_origin_curvature.py": "c79fee019e0a42c6ecf7ea2d0bf6a45e2743a1880ccfcfbc7635688e376473bf",
+    "tests/nature_public/test_symbolic_query_boundaries.py": "be1899dee0681cdf37d7bff0b2035275fd750c69e6b700a9ae2c8d38236bee05"
+  },
+  "original_and_later_assertion_migrations": 0,
+  "normal_exit_not_whole_test_success": true,
+  "overlapping_scopes_not_added_as_functions": true,
+  "whole_strict_suite_accepted": false,
+  "full_snapshot_publication_blocked": {
+    "last_attempt": {
+      "merged_progress_bytes": 515752262,
+      "progress_limit": 471859200,
+      "merged_site_bytes": 651608605,
+      "site_limit": 1000000000,
+      "passed": false,
+      "limits_not_raised": true
+    },
+    "previous_failed_package": "publication-package-v2",
+    "exact_old_failures_and_scientific_receipts_retained": true
+  },
+  "current_first_ten_entries": [
+    2,
+    106,
+    0,
+    141,
+    11,
+    18,
+    0,
+    13,
+    0,
+    0
+  ],
+  "frozen_half_thresholds": [
+    40,
+    2918,
+    10,
+    1958,
+    232,
+    358,
+    347,
+    457,
+    429,
+    60
+  ],
+  "first_ten_modules_at_half": 0,
+  "remaining_entries": 6518,
+  "sprint_deadline_beijing": "2026-12-08 17:50",
+  "full_goal_deadline_beijing": "2027-05-11 23:59",
+  "forecast": "HIGH_RISK_UNVERIFIED_NO_VERIFIED_PATH_TO_SPRINT_TARGET",
+  "hardware_evidence_date": "2026-11-19",
+  "new_hardware_tasks": 0,
+  "source_code_published_by_this_status_update": false,
+  "online_status_publication_verification_pending": true,
+  "public_projection": {
+    "private_source_modified": false,
+    "status_dates_source_and_evidence_identities_not_refreshed": true,
+    "path_redactions": [
+      {
+        "pointer": "/raw_public_diagnostics/0/command/0",
+        "original_value_sha256": "fd5507fd62aa8a47c13ce68c97bd5667788c6abe3893ea38ec8d7a489f4ff422",
+        "public_value_sha256": "0acf74972a32ee1b1e76c3770ee313ca751e03caaaa9e80352944933b1d3011f",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/raw_public_diagnostics/0/command/2",
+        "original_value_sha256": "3a422298c0bd04d5e508400e850021aabfadbb8231722fb2c21ea0e2e01a7736",
+        "public_value_sha256": "7de62a1e3a9f829222043082070c5fce8e2ab00f2a93d35b3f449773a44a0d7d",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/raw_public_diagnostics/0/command/4",
+        "original_value_sha256": "f059518af280a5877a95ff5b96478ec8a920202996d75aa2c7a1f7997b4ddaf7",
+        "public_value_sha256": "7c2b3aaeec8b23f4cbc8d2831bf5be673f84b23d510ee9d437a2bb1ffdc55b3d",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/raw_public_diagnostics/1/command/0",
+        "original_value_sha256": "5b501c061f8f712abcb580b059d479961dd11b9569e37032ea147f3e835c55e3",
+        "public_value_sha256": "a481058d5c61cf42c504b501db791ad67489e21ae5b03432d388635a47c3c80c",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/raw_public_diagnostics/1/command/2",
+        "original_value_sha256": "3a422298c0bd04d5e508400e850021aabfadbb8231722fb2c21ea0e2e01a7736",
+        "public_value_sha256": "7de62a1e3a9f829222043082070c5fce8e2ab00f2a93d35b3f449773a44a0d7d",
+        "reason": "private_local_path"
+      },
+      {
+        "pointer": "/raw_public_diagnostics/1/command/4",
+        "original_value_sha256": "bb92ad12fa36b645683aa54519efc882bd1dc6cc2daa8e400ee875a819e3ba5a",
+        "public_value_sha256": "f5be2521eafc99ef1f1a31156f03c7942fb2cd24598ec5109daf9ccc242928da",
+        "reason": "private_local_path"
+      }
+    ]
+  }
+}
