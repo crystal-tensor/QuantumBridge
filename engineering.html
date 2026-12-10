@@ -10,11 +10,12 @@
 </head>
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-10 恢复记录：本地完整合同 361 项、冻结目标入口 304 条</strong>
-    <p data-current-local-native="361" data-current-local-target="304" data-local-source="a83ea52d45671f68cd2e04727692d50105648660594bd45161da7cfea502c124">本地验收较上一份线上状态的 357 / 302 增加 4 / 2，来自 12 月 6 日的冻结证据；今天恢复时新增完整合同 0 项。下方总览、函数清单和完整下载仍是旧 319 / 270 快照，保留原采集日期及过期提示。这是状态更新，不是整份快照已更新。</p>
-    <p>组合观测量候选已通过两套环境的结构往返和实际执行复验，但矩阵输入所有权及上游共享源更新仍有差异，候选不计入完整验收。已登记的本地证据仍有 42 个失败范围，包含交叠的 Native 与独立 SDK 参考，不是全库失败总数。夸父证据保留 2026-11-19 原日期，无新硬件任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>追加三天：</strong>截至 2026-12-13 16:02（北京时间），原前十项各至少 50%。已验收 304 条，距各项门槛合计还差 6,505 条，0 / 10 项达标。原一周目标未达标；此次不更改分母或验收标准。三天达标仍无已验证路径，2027-05-11 完整目标硬截止不变。<a href="./src/progress/data/core-update-20261210-contracts361.json.gz" download>下载逐模块差距、失败清单与追加记录</a>；<a href="./src/progress/data/function-native-public-instance-matrices-contract-a83ea52d45671f68cd2e04727692d50105648660594bd45161da7cfea502c124-20261206.json.gz" download>下载对应冻结证据</a>。</p>
+    <strong>2026-12-10 日报：本地完整合同 362 项、前十模块冻结目标入口 305 条</strong>
+    <p data-current-local-native="362" data-current-local-target="305" data-local-source="044666fa5e54a9c2f3f98853fcb977f80c0af1999f95a8b3a0d44edbf220eda2">今天新增完整合同 1 项：OpenFermion 的 <code>binary_partition_iterator</code>。此前已通过用例在该份源码下重新执行，未发现新增回归。下方总览、函数清单和完整下载仍是旧 319 / 270 快照，保留原采集日期和过期提示。这是状态更新，不是整份快照已更新。</p>
+    <p>重新执行了原 767 个 Native 验证范围和另计的 90 个 SDK 对照，原用例结果均不变。仍有 42 个失败范围，交叠范围不相加为全库失败总数。PennyLane 的旧快照断言尚未迁移。夸父证据仍为 2026-11-19，无新硬件任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>追加三天：</strong>截至 2026-12-13 16:02（北京时间），原前十项各至少 50%。OpenFermion 已验收 3 / 80 条，距其门槛 40 条还差 37 条；十项合计仍差 6,504 条，0 / 10 项达标。原一周目标未达标；分母和验收标准不变。三天达标仍无已验证路径，2027-05-11 完整目标硬截止不变。<a href="./src/progress/data/core-update-20261210-contracts362.json" download>下载本次验收、逐模块差距与失败范围</a>。</p>
     <details><summary>查看旧完整快照的合同范围、严格失败与证据边界</summary>
+      <p><a href="./src/progress/data/core-update-20261210-contracts361.json.gz" download>本日较早状态与追加记录</a>；<a href="./src/progress/data/function-native-public-instance-matrices-contract-a83ea52d45671f68cd2e04727692d50105648660594bd45161da7cfea502c124-20261206.json.gz" download>对应冻结证据</a>。</p>
       <p>旧线上快照的目标入口从 264 增至 270，Native 完整合同从 313 增至 319，分别净增 6 条。新增的是 OptimizerResult 的 x、fun、jac、nfev、njev、nit 六个属性入口，不是整个结果类完成。</p>
       <p><a href="./src/progress/data/week-sprint-amendment-20261204.json" download>前十项一周目标与延期记录</a>；<a href="./src/progress/data/three-day-module-sprint-20261201.json" download>原三天冻结记录</a>；<a href="./src/progress/data/delivery-20261205-contracts319.json" download>旧完整快照收据</a>；<a href="./src/progress/data/dataset-recovery.json" download>历史数据恢复收据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261206-contracts357.json.gz" download>上一次线上状态与差距</a>；<a href="./src/progress/data/function-native-result-data-contract-b2b043076d02e0ace0e8e2b444b3458551838d38f3dfe05a946417f35a906982-20261206.json.gz" download>上一次线上状态的冻结证据</a>。</p>
