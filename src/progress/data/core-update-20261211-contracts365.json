@@ -1,0 +1,334 @@
+{
+  "report_date_beijing": "2026-12-11",
+  "local_replay_recorded_at_beijing": "2026-12-11T00:21:10.228061+08:00",
+  "source_fingerprint": "2860a548dbef4b801fbe841744143d3780db15b2be2542b61cc6a8795486a7c0",
+  "full_native_contracts": 365,
+  "frozen_first_ten_contract_entries": 308,
+  "new_complete_contracts_this_batch": 3,
+  "new_native_entries": [
+    "quantumbridge.results.distribution.ProbDistribution.__init__",
+    "quantumbridge.results.distribution.ProbDistribution.hex_probabilities",
+    "quantumbridge.simulator.public_save.SaveData.inverse"
+  ],
+  "new_frozen_target_entries": [
+    "qiskit.result.distributions.probability.ProbDistribution.__init__",
+    "qiskit.result.distributions.probability.ProbDistribution.hex_probabilities",
+    "qiskit_aer.library.save_instructions.save_data.SaveData.inverse"
+  ],
+  "native_root_smoke_tests": 291,
+  "prior_canonical_replayed": 774,
+  "separate_prior_SDK_reference_scopes_replayed": 92,
+  "prior_passed_case_regressions": 0,
+  "failed_scopes": [
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-strict",
+      "profile": "main",
+      "failed": 4
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-strict",
+      "profile": "alternate",
+      "failed": 4
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-kernel-framework-autograd-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-kernel-framework-autograd-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-kernel-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 3
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-kernel-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 3
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-kernel-framework-jax-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-kernel-framework-jax-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-kernel-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-kernel-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-sparse-method-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 12
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-sparse-method-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 12
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-unitary-query-six-framework-torch-native",
+      "profile": "main",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-unitary-query-six-framework-torch-native",
+      "profile": "alternate",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-unitary-query-six-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-unitary-query-six-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-sparse-copy-geometry-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 1
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-sparse-copy-geometry-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 1
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-raw21-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 44
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-raw21-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 44
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-raw21-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 12
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-raw21-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 12
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-raw21-torch-math-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 88
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-raw21-torch-math-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 88
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-builder-data-fixture-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 322
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-builder-data-fixture-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 322
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-logical-wire-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 75
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-logical-wire-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 75
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-readout-consumer-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 14
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-readout-consumer-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 14
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-readout-instruction-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 16
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-readout-instruction-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 16
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-nature-public-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 20
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-nature-public-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 17
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-tensor-algebra-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 10
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-tensor-algebra-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 10
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-operation-decomp-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 7
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-operation-decomp-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 7
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-main-logical-artifacts-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-current-alternate-logical-artifacts-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 2
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-migrated-alternate-raw-domain-tensorflow-rank-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "failed": 24
+    },
+    {
+      "name": "goal-aer-public-save-integrated-20261210--natural-migrated-main-raw-domain-tensorflow-rank-reference",
+      "profile": "main-arrow25-reference-v1",
+      "failed": 24
+    }
+  ],
+  "strict_group_failures_preserved": 42,
+  "scopes_not_summed_into_full_suite": true,
+  "complete_denominator_closed": false,
+  "whole_strict_suite_accepted": false,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 3,
+      "remaining_to_threshold": 37,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 109,
+      "remaining_to_threshold": 2809,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 10,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 145,
+      "remaining_to_threshold": 1813,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 12,
+      "remaining_to_threshold": 220,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "all_ten_met": false,
+  "additional_required_entries": 6501,
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "forecast": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_snapshot_updated": false,
+  "old_full_snapshot_date": "2026-12-04T17:29:59.647144+00:00",
+  "old_full_snapshot_Native_contracts": 319,
+  "old_full_snapshot_frozen_entries": 270,
+  "prior_status_commit": "a920654e3d67aacf9c82edbb855ef45d2ae0c608",
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "core_source_included": false,
+  "no_1800_delivery_time_claim": true
+}
