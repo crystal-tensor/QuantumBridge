@@ -11,6 +11,7 @@ import { frozenStrictCount } from "./model.js?manifest=contracts254-native303-27
 
 const root = document.querySelector("#engineering-app");
 const params = new URLSearchParams(location.search);
+const observedAcceptance = publishedAcceptance();
 const state = { en: params.get("lang") === "en", tab: params.has("domain") ? "domains" : "overview", dataset: "target", query: "", family: "", module: "", status: "", kind: "", hardware: "", page: 0, evidencePage: 0, backlogPage: 0, domain: params.get("domain") || "" };
 let manifest, history = null, historyTransport, archiveInfo, datasets = {};
 let evidencePromise, viewGeneration = 0;
@@ -29,6 +30,27 @@ const badge = status => `<span class="status ${status}"><b></b>${statusNames[sta
 const icons = () => window.lucide?.createIcons({ attrs: { "stroke-width": 1.6 } });
 scheduleIconLibrary(window,document,icons);
 const option = (value, label, selected) => `<option value="${esc(value)}" ${value === selected ? "selected" : ""}>${esc(label)}</option>`;
+function publishedAcceptance() {
+  const note = document.querySelector(".publication-note");
+  const summary = note?.querySelector("[data-current-local-native][data-local-source]");
+  const recordedAt = note?.querySelector("time[datetime]")?.getAttribute("datetime");
+  const report = note?.querySelector("[data-current-acceptance-report][download]")?.getAttribute("href");
+  const { currentLocalNative, localSource } = summary?.dataset || {};
+  // The historical manifest lists target entries, not current Native contracts.
+  const native = Number(currentLocalNative);
+  if (!/^\d+$/.test(currentLocalNative || "") || !Number.isSafeInteger(native) ||
+      !/^[a-f0-9]{64}$/.test(localSource || "") || !Number.isFinite(Date.parse(recordedAt)) ||
+      !/^\.\/src\/progress\/data\/core-update-[a-z0-9-]+\.json(?:\.gz)?$/.test(report || "")) return null;
+  return { native, source: localSource, recordedAt, report };
+}
+function acceptanceMetric() {
+  const label = t("已按完整合同验收", "Full-contract accepted");
+  if (!observedAcceptance) return `<div data-overview-acceptance><small>${label}</small><strong>--</strong><span>${t("当前验收摘要不可用", "Current acceptance summary unavailable")}</span></div>`;
+  const { native, source, recordedAt, report } = observedAcceptance;
+  const stale = isStale(recordedAt);
+  const note = stale ? t("本地冻结合同 · 摘要已过期", "Local frozen contracts · stale summary") : t("本地冻结合同", "Local frozen contracts");
+  return `<div data-overview-acceptance data-acceptance-source="${esc(source)}" data-stale="${stale}"><small>${label}</small><strong>${fmt(native)}</strong><span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download>${note}</a></span></div>`;
+}
 function fullSnapshotLink() {
   snapshotDownloadInfo ??= manifest.deferred_evidence?.snapshot_download;
   const download = snapshotDownloadInfo && snapshotDownload(snapshotDownloadInfo);
@@ -94,7 +116,7 @@ function shell() {
   root.innerHTML = `<a class="skip" href="#content">${t("跳到工程清单", "Skip to inventory")}</a>
   <header class="topbar"><a class="identity" href="./framework.html${state.en ? "?lang=en" : ""}"><img src="./assets/xianggan-logo.jpg" width="118" height="40" alt="相干(北京)科技有限公司"><span>QuantumBridge<small>${t("工程验收 / 相干(北京)科技有限公司", "Engineering acceptance / Xianggan (Beijing)")}</small></span></a><div class="toplinks"><a href="./framework.html">${ic("arrow-left")}${t("项目首页", "Home")}</a><a href="./ecosystem.html">${t("生态", "Ecosystem")}</a><button data-lang title="${t("Switch to English", "切换中文")}" aria-label="${t("Switch to English", "切换中文")}">${state.en ? "中文" : "EN"}</button></div></header>
   <main id="content"><div class="heading"><div><div class="eyebrow">ENGINEERING / ACCEPTANCE REGISTER</div><h1>${t("工程进展", "Engineering progress")}</h1><p>${t("核心库融合优先。每个函数，以合同和证据验收。", "Core-library fusion first. Function-level contracts and evidence.")}</p></div><div class="case-links"><a class="download" href="./downloads/quantumbridge-six-month-goal.txt" download>${ic("download")}${t("六个月 /goal 提示词", "Six-month /goal prompt")}</a><a class="download" data-first-week-review href="${esc(resourceHref(engineeringReviewDownload))}" download>${ic("download")}${esc(tr(engineeringReviewDownload.title))}</a></div></div>
-  <div class="snapshot"><span class="${isStale(manifest.generated_at) ? "stale" : "fresh"}">${ic(isStale(manifest.generated_at) ? "clock-alert" : "clock")}${t(isStale(manifest.generated_at) ? "快照已过期" : "最近采集", isStale(manifest.generated_at) ? "Snapshot stale" : "Last collected")} <time>${date(manifest.generated_at)}</time></span><span>${t("更新目标", "Refresh target")} 12h</span><span>${t("截止", "Deadline")} 2027-05-11</span><span>${t("核心执行", "Core execution")}: ${manifest.core_execution === "active" ? t("执行中", "Active") : t("等待新目标启动", "Awaiting new goal")}</span></div>
+  <div class="snapshot"><span class="${isStale(manifest.generated_at) ? "stale" : "fresh"}">${ic(isStale(manifest.generated_at) ? "clock-alert" : "clock")}${t(isStale(manifest.generated_at) ? "完整清单快照已过期" : "完整清单采集时间", isStale(manifest.generated_at) ? "Full register snapshot stale" : "Full register collected")} <time>${date(manifest.generated_at)}</time></span><span>${t("更新目标", "Refresh target")} 12h</span><span>${t("截止", "Deadline")} 2027-05-11</span><span>${t("核心执行", "Core execution")}: ${manifest.core_execution === "active" ? t("执行中", "Active") : t("等待新目标启动", "Awaiting new goal")}</span></div>
   <div class="notice">${ic("shield-alert")}<p>${t("验收分母尚未封闭，不显示虚假完成率。源码存在 ≠ 完整实现；历史通过 ≠ 当前源码通过。此页面是公开工程快照，不是完整兼容或真机认证。", "The acceptance denominator is not closed: no fabricated completion percentage. Source presence is not full implementation; historical passes do not certify current source. This public snapshot is not a parity or hardware certificate.")}</p></div>
   <nav class="tabs" aria-label="${t("工程视图", "Engineering views")}">${[["overview", "总览", "Overview"], ["functions", "函数清单", "Functions"], ["domains", "4 类 / 19 方向", "4 domains / 19 directions"], ["evidence", "测试与真机", "Tests & hardware"], ["plan", "六个月验收计划", "Six-month plan"]].map(([id, zh, en]) => `<button data-tab="${id}" aria-pressed="${state.tab === id}">${t(zh, en)}</button>`).join("")}</nav><section id="view"></section></main>
   <footer><span>QuantumBridge · ${t("公开观察页，隐藏入口不是访问控制。", "Public observability. A subtle entrance is not access control.")}</span><a href="./framework.html">${t("返回项目首页", "Return home")}</a></footer><dialog id="detail" aria-labelledby="detail-title"></dialog>`;
@@ -107,9 +129,8 @@ function historicalArchiveView() {
 function overview() {
   const target = manifest.datasets.find(x => x.id === "target");
   const backlogCount = manifest.strict_backlog?.length ?? manifest.strict_backlog_count;
-  const acceptanceNote = target.status_counts.implemented ? (manifest.source.dirty ? t("本地冻结合同", "Local frozen contracts") : t("唯一函数计数，不代表 SDK 完成率", "Distinct functions, not SDK completion")) : t("不能据此推断已有功能为零", "Not a claim that no functionality exists");
-  return `<section class="metrics"><div><small>${t("目标 API 候选项", "Target API candidates")}</small><strong>${fmt(target.count)}</strong><span>${t("含类、方法与历史导出；待审计去重", "Classes, methods & exports; audit pending")}</span></div><div><small>${t("Native 定义项", "Native definitions")}</small><strong>${fmt(manifest.datasets.find(x => x.id === "native").count)}</strong><span>${manifest.source.python_files} ${t("个 Python 文件（含内部帮助函数）", "Python files (includes internal helpers)")}</span></div><div><small>${t("已按完整合同验收", "Full-contract accepted")}</small><strong>${target.status_counts.implemented || 0}</strong><span>${acceptanceNote}</span></div><div><small>${t("交付硬截止", "Delivery deadline")}</small><strong class="deadline">2027-05-11</strong><span>${t("六个月计划约束，非完成保证", "Six-month constraint, not a guarantee")}</span></div></section>
-  <section class="band"><div class="section-heading"><h2>${t("目标模块验收分布", "Target-module acceptance")}</h2><button data-tab="functions">${t("查看逐函数清单", "Open function register")}${ic("arrow-up-right")}</button></div><div class="legend">${statuses.map(s => badge(s)).join("")}</div><div class="module-bars">${moduleRows()}</div></section>
+  return `<section class="metrics"><div><small>${t("目标 API 候选项", "Target API candidates")}</small><strong>${fmt(target.count)}</strong><span>${t("含类、方法与历史导出；待审计去重", "Classes, methods & exports; audit pending")}</span></div><div><small>${t("Native 定义项", "Native definitions")}</small><strong>${fmt(manifest.datasets.find(x => x.id === "native").count)}</strong><span>${manifest.source.python_files} ${t("个 Python 文件（含内部帮助函数）", "Python files (includes internal helpers)")}</span></div>${acceptanceMetric()}<div><small>${t("交付硬截止", "Delivery deadline")}</small><strong class="deadline">2027-05-11</strong><span>${t("六个月计划约束，非完成保证", "Six-month constraint, not a guarantee")}</span></div></section>
+  <section class="band" data-historical-module-register><div class="section-heading"><h2>${t("目标模块验收分布（历史快照）", "Target-module acceptance (historical snapshot)")}</h2><button data-tab="functions">${t("查看逐函数清单", "Open function register")}${ic("arrow-up-right")}</button></div><p class="muted">${t(`采集于 ${date(manifest.generated_at)}，记录 ${fmt(target.status_counts.implemented || 0)} 条已验收目标入口。此数不是当前 Native 合同数。`, `Collected ${date(manifest.generated_at)} with ${fmt(target.status_counts.implemented || 0)} accepted target entries. This is not the current Native contract count.`)}</p><div class="legend">${statuses.map(s => badge(s)).join("")}</div><div class="module-bars">${moduleRows()}</div></section>
   <section class="band split"><div><h2>${t("当前阻塞与下一步", "Blockers & next acceptance")}</h2><ol class="blockers"><li>${t(`严格失败台账已登记 ${backlogCount} 项；局部通过不是最终修复验收，详见“测试与真机”。`, `Strict backlog: ${backlogCount} cases; a selected pass is not final resolution. See Tests & hardware.`)}</li><li>${t("TensorFlow 缓存图导数边界正在修复；原始失败、混合求导与资源门禁分别保留，不掩盖失败。", "TensorFlow cached derivative boundaries are under repair; original failures, mixed AD and resource gates remain separately visible.")}</li><li>${t("公共 API 别名、继承方法、动态扩展与 Native 对应关系尚未完成逐函数审核。", "Public aliases, inherited methods, dynamic extensions and Native mappings need per-function audit.")}</li><li>${t("首先封闭验收清单并修复严格失败，然后按模块推进；Studio 最后。", "Close the acceptance register and fix strict failures first, then advance modules. Studio last.")}</li></ol></div><div><h2>${t("快照身份", "Snapshot identity")}</h2><dl><dt>HEAD</dt><dd><code>${manifest.source.head}</code></dd><dt>${t("源码指纹", "Source fingerprint")}</dt><dd><code>${manifest.source.fingerprint}</code></dd><dt>${t("工作区", "Working tree")}</dt><dd>${t(manifest.source.dirty ? "存在未提交核心修改；不等于远端 main" : "核心源码已提交", manifest.source.dirty ? "Uncommitted core changes; not remote main" : "Core source committed")}</dd><dt>${t("解析错误", "Parse errors")}</dt><dd>${manifest.source.parse_errors.length}</dd><dt>${t("历史快照", "Prior snapshots")}</dt><dd>${history ? fmt(history.length) : historyLoadError ? t("读取失败", "Unavailable") : t("待读取", "Pending")}</dd></dl></div></section>`;
 }
 function functionView() {
@@ -401,7 +422,11 @@ try {
     refreshOverview();
   })().catch(error => { historyLoadError = error.message; refreshOverview(); });
   void Promise.allSettled([targetReady, historyReady]);
-  setInterval(() => { const stale = isStale(manifest.generated_at); if (stale && !root.querySelector(".snapshot .stale")) shell(); }, 60000);
+  setInterval(() => {
+    if (isStale(manifest.generated_at) && !root.querySelector(".snapshot .stale")) shell();
+    else if (observedAcceptance && isStale(observedAcceptance.recordedAt)
+        && root.querySelector('[data-overview-acceptance][data-stale="false"]')) refreshOverview();
+  }, 60000);
 } catch (error) {
   root.setAttribute("aria-busy", "false"); root.innerHTML = `<main><h1>${t("工程快照暂不可用", "Engineering snapshot unavailable")}</h1><p>${esc(error.message)}</p><a href="./framework.html">${t("返回首页", "Return home")}</a></main>`;
 }
