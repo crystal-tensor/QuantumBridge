@@ -10,15 +10,15 @@
 </head>
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-12 工程进展：已按完整合同验收 389 项，前十模块冻结入口 332 条</strong>
-    <p data-current-local-native="389" data-current-local-target="332" data-local-source="46d51e1038522534a9103de9e1731549e4a57e7c25cdb63590568221d82056e8">本批从 386 到 389：新增验收 <code>ReadoutError.to_dict</code>、<code>set_atol</code>、<code>set_rtol</code>。修复读出概率数组的广播比较，并重新验收既有容差属性；两项既有属性不重复计数。</p>
-    <p>本地验收确认于 <time datetime="2026-12-12T00:24:10.799+08:00">12 月 12 日 00:24（北京时间）</time>。两套工作区的定向检查各通过 274 项；825 个既有验证范围和 110 个独立 SDK 对照逐一复跑，未发现已通过用例退步。仍有 42 个范围含失败，严格套件未全绿。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截至 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,477 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261212-contracts389.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
+    <strong>2026-12-12 工程进展：已按完整合同验收 391 项，前十模块冻结入口 334 条</strong>
+    <p data-current-local-native="391" data-current-local-target="334" data-local-source="262da3f9a719ce9cbe49f0b55ba39ab05e28d2284b161b3932802119a3164a8b">本批从 389 到 391：新增验收 OpenFermion 的 <code>anticommutator</code> 和 <code>bit_mask_of_modes_acted_on_by_fermionic_terms</code>。两个固定环境使用同一个 OpenFermion 1.7.1 版本；上游二进制变换每个环境仍有 4 项失败，不计作完整验收。</p>
+    <p>本地验收确认于 <time datetime="2026-12-12T03:51:34.288+08:00">12 月 12 日 03:51（北京时间）</time>。两套环境的实际工作区和独立离线安装的定向检查各通过 596 项。重跑 828 个既有验证范围和 112 个独立 SDK 对照，未发现用例状态变化；仍有 42 个范围含失败。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截至 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,475 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261212-contracts391.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
-        <li><code>openfermion</code>：3 / 80，差 37</li>
+        <li><code>openfermion</code>：5 / 80，差 35</li>
         <li><code>pennylane</code>：116 / 5,835，差 2,802</li>
         <li>插件发现：0 / 19，差 10</li>
         <li><code>qiskit</code>：147 / 3,915，差 1,811</li>
@@ -32,6 +32,7 @@
     </details>
     <p><strong>历史完整快照：</strong>历史模块图、逐函数清单和完整下载仍对应 12 月 5 日的 319 项完整合同和 270 条目标入口。总览验收卡片使用最新摘要，不把历史目标入口数当作当前合同数。</p>
     <details><summary>查看旧完整快照的合同范围、严格失败与证据边界</summary>
+      <p><a href="./src/progress/data/core-update-20261212-contracts389.json" download>12 月 12 日 389 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261211-contracts386.json" download>12 月 11 日 386 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261211-contracts385.json" download>12 月 11 日 385 项验收状态</a>；<a href="./src/progress/data/core-update-20261211-contracts381.json" download>12 月 11 日 381 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261211-contracts378.json" download>12 月 11 日 378 项验收状态</a>；<a href="./src/progress/data/core-update-20261211-contracts377.json" download>12 月 11 日 377 项验收状态</a>；<a href="./src/progress/data/core-update-20261211-contracts365.json" download>12 月 11 日较早状态</a>；<a href="./src/progress/data/core-update-20261210-contracts362.json" download>12 月 10 日状态</a>；<a href="./src/progress/data/core-update-20261210-contracts361.json.gz" download>12 月 10 日较早状态与追加记录</a>；<a href="./src/progress/data/function-native-public-instance-matrices-contract-a83ea52d45671f68cd2e04727692d50105648660594bd45161da7cfea502c124-20261206.json.gz" download>对应冻结证据</a>。</p>
@@ -48,6 +49,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=current-acceptance-20261212"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts391-20261212"></script>
 </body>
 </html>
