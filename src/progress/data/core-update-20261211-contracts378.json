@@ -1,0 +1,421 @@
+{
+  "report_date_beijing": "2026-12-11",
+  "local_summary_written_at_utc": "2026-12-11T08:11:53Z",
+  "acceptance_recorded_at": "2026-12-11T07:10:07.526753+00:00",
+  "source_fingerprint": "a64b605e59654e916c0fd3e83a3487a291dbd6cd12891b123a63c16b6b06b21e",
+  "prior_native_contracts": 377,
+  "full_native_contracts": 378,
+  "native_contracts_new": 3,
+  "native_contracts_reopened": 2,
+  "net_native_contracts": 1,
+  "new_native_entry_ids": [
+    "quantumbridge.results.distribution.ProbDistribution.binary_probabilities",
+    "quantumbridge.qml.script.QuantumScript.op_wires",
+    "quantumbridge.qml.script.QuantumScript.samples_computational_basis"
+  ],
+  "new_target_entry_ids": [
+    "qiskit.result.distributions.probability.ProbDistribution.binary_probabilities",
+    "pennylane.tape.qscript.QuantumScript.op_wires",
+    "pennylane.tape.qscript.QuantumScript.samples_computational_basis"
+  ],
+  "reopened_entry_ids": [
+    "quantumbridge.simulator.public_save.SaveUnitary.__init__",
+    "qiskit_aer.library.save_instructions.save_unitary.SaveUnitary.__init__",
+    "quantumbridge.simulator.public_save.SaveSuperOp.__init__",
+    "qiskit_aer.library.save_instructions.save_superop.SaveSuperOp.__init__"
+  ],
+  "frozen_first_ten_contract_entries": 321,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6488,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 3,
+      "remaining_to_threshold": 37,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 111,
+      "remaining_to_threshold": 2807,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 10,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 146,
+      "remaining_to_threshold": 1812,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 22,
+      "remaining_to_threshold": 210,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_denominator_closed": false,
+  "selected_native_scopes_with_normal_terminations": 810,
+  "independently_selected_sdk_reference_scopes": 104,
+  "prior_passed_case_regressions": 0,
+  "exact_source_smoke": [
+    {
+      "profile": "main-sdk-independent",
+      "passed": 328,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "3d88b2df7d8c46944bd040e3116cf632e06ff2dab1b96a0363c15572cbd0eb12"
+    },
+    {
+      "profile": "alternate-sdk-independent",
+      "passed": 328,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "d1a876b1626cc5a33a99fce15bf7769c6f6ce38db526c4fa17d32e94b1cf0bcb"
+    }
+  ],
+  "selected_scopes_with_failures": [
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-strict",
+      "profile": "main",
+      "fail": 4
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-strict",
+      "profile": "alternate",
+      "fail": 4
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-kernel-framework-autograd-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-kernel-framework-autograd-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-kernel-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-kernel-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-kernel-framework-jax-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-kernel-framework-jax-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-kernel-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-kernel-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-sparse-method-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-sparse-method-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-unitary-query-six-framework-torch-native",
+      "profile": "main",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-unitary-query-six-framework-torch-native",
+      "profile": "alternate",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-unitary-query-six-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-unitary-query-six-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-sparse-copy-geometry-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-sparse-copy-geometry-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-raw21-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-raw21-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-raw21-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-raw21-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-raw21-torch-math-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-raw21-torch-math-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-builder-data-fixture-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-builder-data-fixture-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-logical-wire-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-logical-wire-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-readout-consumer-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-readout-consumer-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-readout-instruction-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-readout-instruction-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-nature-public-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 20
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-nature-public-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 17
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-tensor-algebra-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-tensor-algebra-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-operation-decomp-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-operation-decomp-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-main-logical-artifacts-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-current-alternate-logical-artifacts-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-migrated-alternate-raw-domain-tensorflow-rank-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 24
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--natural-migrated-main-raw-domain-tensorflow-rank-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 24
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-v3-native-main-native",
+      "profile": "main",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-v3-native-alternate-native",
+      "profile": "alternate",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-v3-native-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-v3-installed-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 3
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-zero-baseline-native-main-native",
+      "profile": "main",
+      "fail": 13
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-zero-baseline-native-alternate-native",
+      "profile": "alternate",
+      "fail": 13
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-zero-baseline-native-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 13
+    },
+    {
+      "name": "goal-tape-phase-requalification-20261211-B1fjCl--fresh-contracts-zero-baseline-installed-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 13
+    }
+  ],
+  "whole_strict_suite_accepted": false,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "evidence": {
+    "source_manifest_sha256": "06a3b73c0d2e23ac52ce719cbb9e9ee4cac4eebe1ba6ce1f22be9f50623e7aff",
+    "canonical_index_sha256": "ae43f4adb72aa309950c4331a05669d9480fbceff0a273e2b3021bc27f4773be",
+    "function_review_index_sha256": "b1fd9802037d6092cce140274b6b66fcd24eb8898d062978f883e34cdcda8f6f",
+    "exact_reference_declaration_sha256": "f91c1554f36d4ecd068057ed320e66d6e3e3d0a686850e7ed77f385b0e93b227",
+    "frozen_native_and_comparison_evidence_sha256": "b08bd94dbd5118b8384e0badb6071523f01a9afb3963097941fdbfafb4336451",
+    "root_smoke_primary_receipt_sha256": "3d88b2df7d8c46944bd040e3116cf632e06ff2dab1b96a0363c15572cbd0eb12"
+  },
+  "extra_candidate_not_counted": {
+    "state": "SCOPED_ZERO_WIDTH_AND_LOGICAL_WIRE_PASS_FULL_REPLAY_PENDING",
+    "source_fingerprint": "d98736a03851bc4a6cb4d3db3cd5ebca6e23be0ae5ffeb4e0f164459f2771a48",
+    "focused_receipt_sha256": "cf3876fd06b40de816bbc69e33c8e22c25d1512cfdda7f2d9351970ce5e531c5",
+    "unresolved_native_failures": [
+      "Authored tensor-product measurement owner replaced by a lowered Hamiltonian, introducing a synthetic parameter.",
+      "Tensor-product observable diagonalization rejects the lowered measurement owner."
+    ],
+    "complete_contract_credit": 0
+  },
+  "historical_full_snapshot": {
+    "date": "2026-12-04T17:29:59.647144+00:00",
+    "full_native_contracts": 319,
+    "frozen_target_entries": 270,
+    "refreshed_by_this_update": false,
+    "staleness_hours": 12
+  },
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "publication_scope": "Local observer summary only",
+  "claims_scheduled_delivery": false
+}

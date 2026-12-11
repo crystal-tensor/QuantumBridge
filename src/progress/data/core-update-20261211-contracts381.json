@@ -1,0 +1,416 @@
+{
+  "report_date_beijing": "2026-12-11",
+  "local_summary_written_at_utc": "2026-12-11T09:21:20Z",
+  "acceptance_recorded_at": "2026-12-11T09:17:24.865633+00:00",
+  "source_fingerprint": "d98736a03851bc4a6cb4d3db3cd5ebca6e23be0ae5ffeb4e0f164459f2771a48",
+  "prior_native_contracts": 378,
+  "full_native_contracts": 381,
+  "native_contracts_new": 1,
+  "native_contracts_restored": 2,
+  "net_native_contracts": 3,
+  "new_native_entry_ids": [
+    "quantumbridge.qml.script.QuantumScript.num_wires"
+  ],
+  "new_target_entry_ids": [
+    "pennylane.tape.qscript.QuantumScript.num_wires"
+  ],
+  "restored_entry_ids": [
+    "quantumbridge.simulator.public_save.SaveUnitary.__init__",
+    "qiskit_aer.library.save_instructions.save_unitary.SaveUnitary.__init__",
+    "quantumbridge.simulator.public_save.SaveSuperOp.__init__",
+    "qiskit_aer.library.save_instructions.save_superop.SaveSuperOp.__init__"
+  ],
+  "frozen_first_ten_contract_entries": 324,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6485,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 3,
+      "remaining_to_threshold": 37,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 112,
+      "remaining_to_threshold": 2806,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 10,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 146,
+      "remaining_to_threshold": 1812,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 24,
+      "remaining_to_threshold": 208,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_denominator_closed": false,
+  "selected_native_scopes_with_normal_terminations": 814,
+  "independently_selected_sdk_reference_scopes": 106,
+  "prior_passed_case_regressions": 0,
+  "reexecuted_prior_native_scopes": 810,
+  "reexecuted_prior_reference_scopes": 104,
+  "repaired_case_runs": 56,
+  "reexecuted_scopes_still_containing_failures": 46,
+  "additional_overlapping_scopes_with_known_failures": 4,
+  "exact_source_smoke": [
+    {
+      "profile": "main-zero-wire",
+      "passed": 353,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "64eac2fbdd157bd912fb8d74f3c575ec6966cb3179c3c50de1a8f12cdeb53899"
+    },
+    {
+      "profile": "alternate-zero-wire",
+      "passed": 353,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "542c794d172add606ee99906cf78a6de85b24c4c7491a25b94b895952f5fd736"
+    }
+  ],
+  "selected_scopes_with_failures": [
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-strict",
+      "profile": "main",
+      "fail": 4
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-strict",
+      "profile": "alternate",
+      "fail": 4
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-kernel-framework-autograd-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-kernel-framework-autograd-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-kernel-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-kernel-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-kernel-framework-jax-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-kernel-framework-jax-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-kernel-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-kernel-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-sparse-method-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-sparse-method-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-unitary-query-six-framework-torch-native",
+      "profile": "main",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-unitary-query-six-framework-torch-native",
+      "profile": "alternate",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-unitary-query-six-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-unitary-query-six-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-sparse-copy-geometry-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-sparse-copy-geometry-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-raw21-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-raw21-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-raw21-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-raw21-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-raw21-torch-math-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-raw21-torch-math-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-builder-data-fixture-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-builder-data-fixture-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-logical-wire-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-logical-wire-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-readout-consumer-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-readout-consumer-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-readout-instruction-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-readout-instruction-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-nature-public-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 20
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-nature-public-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 17
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-tensor-algebra-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-tensor-algebra-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-operation-decomp-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-operation-decomp-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-main-logical-artifacts-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-current-alternate-logical-artifacts-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-migrated-alternate-raw-domain-tensorflow-rank-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 24
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--natural-migrated-main-raw-domain-tensorflow-rank-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 24
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--fresh-contracts-v3-native-main-native",
+      "profile": "main",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--fresh-contracts-v3-native-alternate-native",
+      "profile": "alternate",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--fresh-contracts-v3-native-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--fresh-contracts-v3-installed-sdk-free-native",
+      "profile": "sdk-free",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--combined-wire-main",
+      "profile": "main",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--combined-wire-alternate",
+      "profile": "alternate",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--combined-wire-sdk-free",
+      "profile": "sdk-free",
+      "fail": 2
+    },
+    {
+      "name": "goal-zero-wire-admission-20261211-JXlD0z--combined-wire-installed",
+      "profile": "sdk-free",
+      "fail": 2
+    }
+  ],
+  "whole_strict_suite_accepted": false,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "evidence": {
+    "source_manifest_sha256": "564a3df37be813857cb5ac5c5a85c38b315dc26b60d929c4fec90bdf51dea50e",
+    "canonical_index_sha256": "802ed78f9add38a2605b3b178be1eb5b67809b36ac5d44952f406b3d9efb8ba3",
+    "function_review_index_sha256": "bd95453154a4cb032b53381d1e5f4863ac2f6238b414f559a597c137984b8d0a",
+    "exact_reference_declaration_sha256": "fb61239f958534e8594b131503b8f266b543712ad07890b9649fc87a225181f3",
+    "frozen_native_and_comparison_evidence_sha256": "98aea1f4cd860c6d8e6d23f701edb9d5aa6cdd0d32cb29a662e1b8b1daf802f4",
+    "root_smoke_primary_receipt_sha256": "64eac2fbdd157bd912fb8d74f3c575ec6966cb3179c3c50de1a8f12cdeb53899"
+  },
+  "remaining_composite_observable_failures": [
+    "Authored tensor-product measurement owner replaced by a lowered Hamiltonian, introducing a synthetic parameter.",
+    "Tensor-product observable diagonalization rejects the lowered measurement owner."
+  ],
+  "historical_full_snapshot": {
+    "date": "2026-12-04T17:29:59.647144+00:00",
+    "full_native_contracts": 319,
+    "frozen_target_entries": 270,
+    "refreshed_by_this_update": false,
+    "staleness_hours": 12
+  },
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "publication_scope": "Engineering observer status and summarized evidence; acceptance executed locally",
+  "claims_scheduled_delivery": false
+}
