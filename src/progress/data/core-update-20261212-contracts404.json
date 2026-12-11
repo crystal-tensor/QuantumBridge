@@ -1,0 +1,413 @@
+{
+  "report_date_beijing": "2026-12-12",
+  "acceptance_recorded_at": "2026-12-12T06:41:21.002+08:00",
+  "publication_scope": "Current engineering observer summary; the historical full census was not rebuilt for this status update",
+  "claims_scheduled_delivery": false,
+  "source_fingerprint": "99ce638ff4487d1bfd4fa1e667c47dbe73557257dd8b5aa780bd8f477f3aaef3",
+  "full_native_contracts": 404,
+  "prior_native_contracts": 391,
+  "native_contracts_new": 13,
+  "net_native_contracts": 13,
+  "new_native_entry_ids": [
+    "quantumbridge.operators.pauli.Pauli.apply_layout",
+    "quantumbridge.operators.pauli.Pauli.to_label",
+    "quantumbridge.operators.pauli.Pauli.to_matrix",
+    "quantumbridge.operators.pauli.Pauli.tensor",
+    "quantumbridge.operators.pauli.Pauli.expand",
+    "quantumbridge.operators.pauli.Pauli.equiv",
+    "quantumbridge.operators.pauli.Pauli.x",
+    "quantumbridge.operators.pauli.Pauli.z",
+    "quantumbridge.pauli.PauliWord.commutes_with",
+    "quantumbridge.pauli.PauliWord.pauli_rep",
+    "quantumbridge.pauli.PauliWord.wires",
+    "quantumbridge.pauli.PauliSentence.pauli_rep",
+    "quantumbridge.pauli.PauliSentence.wires"
+  ],
+  "new_target_entry_ids": [
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.apply_layout",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.to_label",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.to_matrix",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.tensor",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.expand",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.equiv",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.x",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.z",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.commutes_with",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.pauli_rep",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.wires",
+    "pennylane.pauli.pauli_arithmetic.PauliSentence.pauli_rep",
+    "pennylane.pauli.pauli_arithmetic.PauliSentence.wires"
+  ],
+  "frozen_first_ten_contract_entries": 347,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6462,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 121,
+      "remaining_to_threshold": 2797,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 10,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 155,
+      "remaining_to_threshold": 1803,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_denominator_closed": false,
+  "whole_strict_suite_accepted": false,
+  "exact_source_smoke": [
+    {
+      "profile": "main-shared-pauli-members",
+      "passed": 192,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "b85e137b808e0d0c5a80263acab878d421ac720639558fe41099a68f0045cfbc"
+    },
+    {
+      "profile": "alternate-shared-pauli-members",
+      "passed": 192,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "10f67a8115c6ffc84a4c923c6ab20d067c793b7cf48831e122e4e8ed7c4450fb"
+    }
+  ],
+  "selected_native_scopes_with_normal_terminations": 834,
+  "selected_scopes_with_failures": 42,
+  "selected_failing_scope_summary": [
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-strict",
+      "profile": "main",
+      "fail": 4
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-strict",
+      "profile": "alternate",
+      "fail": 4
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-kernel-framework-autograd-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-kernel-framework-autograd-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-kernel-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-kernel-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 3
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-kernel-framework-jax-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-kernel-framework-jax-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-kernel-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-kernel-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-sparse-method-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-sparse-method-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-unitary-query-six-framework-torch-native",
+      "profile": "main",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-unitary-query-six-framework-torch-native",
+      "profile": "alternate",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-unitary-query-six-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-unitary-query-six-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-sparse-copy-geometry-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-sparse-copy-geometry-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 1
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-raw21-framework-torch-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-raw21-framework-torch-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 44
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-raw21-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-raw21-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 12
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-raw21-torch-math-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-raw21-torch-math-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 88
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-builder-data-fixture-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-builder-data-fixture-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 322
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-logical-wire-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-logical-wire-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 75
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-readout-consumer-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-readout-consumer-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 14
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-readout-instruction-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-readout-instruction-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 16
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-nature-public-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 20
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-nature-public-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 17
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-tensor-algebra-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-tensor-algebra-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 10
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-operation-decomp-framework-tensorflow-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-operation-decomp-framework-tensorflow-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 7
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-main-logical-artifacts-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-current-alternate-logical-artifacts-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 2
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-migrated-alternate-raw-domain-tensorflow-rank-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "fail": 24
+    },
+    {
+      "name": "goal-shared-pauli-layout-20261212-6cs5lM--natural-migrated-main-raw-domain-tensorflow-rank-reference",
+      "profile": "main-arrow25-reference-v1",
+      "fail": 24
+    }
+  ],
+  "independently_selected_sdk_reference_scopes": 118,
+  "reexecuted_prior_native_scopes": 831,
+  "reexecuted_prior_reference_scopes": 114,
+  "exact_case_state_regressions": 0,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "installed_native_sdk_free_independently_verified": true,
+  "focused_native_passed_per_profile": 192,
+  "broader_native_scope": {
+    "passed": 1665,
+    "failed": 0,
+    "skipped": 436
+  },
+  "pinned_sdk_reference": {
+    "qiskit": {
+      "main": "2.4.1",
+      "alternate": "2.6.0",
+      "passed_per_version": 59
+    },
+    "pennylane": {
+      "main": "0.44.1",
+      "alternate": "0.42.3",
+      "passed_per_version": 50
+    }
+  },
+  "unaccepted_scope": [
+    "Whole Pauli classes",
+    "PennyLane operation queuing across versions",
+    "Pauli transformation/selection view aliases",
+    "Pauli composition index/inplace parity",
+    "Trainable Pauli coefficient coverage"
+  ],
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "historical_full_snapshot": {
+    "date": "2026-12-04T17:29:59.647144+00:00",
+    "full_native_contracts": 319,
+    "frozen_target_entries": 270,
+    "refreshed_by_this_update": false,
+    "staleness_hours": 12
+  },
+  "first_month_milestone_achieved": false,
+  "evidence": {
+    "source_manifest_sha256": "93ff41f108e35d92323194bbf605784699bf1a36cc73f85fa77d4d04d1bff9ff",
+    "canonical_index_sha256": "5f15ce4c3002b62d51a78234101fd558c5e09db25c8ef6980e4ca59f3a06879b",
+    "function_review_index_sha256": "66eed3c2a2b4386770b0fa4c8ee10a9c6df9b010e30c92ecb2acd9e58de725b2",
+    "exact_reference_declaration_sha256": "c2c4c72a8535cfee355d99b5e5dea5f70d74d1e9d6f5f000464b0e1807b03ba6",
+    "frozen_native_and_comparison_evidence_sha256": "50eb3b1f138c455ed61ab184497a4012b59ceeaad6eb287d9c1cca1dfa0baa67",
+    "exact_focus_summary_sha256": "4c14a310fd84c4d6bf7fb121ed9b60e48ea102f3e8f99335e0ae8f2afad9db1b"
+  }
+}

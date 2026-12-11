@@ -10,18 +10,18 @@
 </head>
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-12 工程进展：已按完整合同验收 391 项，前十模块冻结入口 334 条</strong>
-    <p data-current-local-native="391" data-current-local-target="334" data-local-source="262da3f9a719ce9cbe49f0b55ba39ab05e28d2284b161b3932802119a3164a8b">本批从 389 到 391：新增验收 OpenFermion 的 <code>anticommutator</code> 和 <code>bit_mask_of_modes_acted_on_by_fermionic_terms</code>。两个固定环境使用同一个 OpenFermion 1.7.1 版本；上游二进制变换每个环境仍有 4 项失败，不计作完整验收。</p>
-    <p>本地验收确认于 <time datetime="2026-12-12T03:51:34.288+08:00">12 月 12 日 03:51（北京时间）</time>。两套环境的实际工作区和独立离线安装的定向检查各通过 596 项。重跑 828 个既有验证范围和 112 个独立 SDK 对照，未发现用例状态变化；仍有 42 个范围含失败。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截至 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,475 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261212-contracts391.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
+    <strong>2026-12-12 工程进展：已按完整合同验收 404 项，前十模块冻结入口 347 条</strong>
+    <p data-current-local-native="404" data-current-local-target="347" data-local-source="99ce638ff4487d1bfd4fa1e667c47dbe73557257dd8b5aa780bd8f477f3aaef3">本批从 391 到 404：新增验收 Qiskit 的 8 个 <code>Pauli</code> 成员，以及 PennyLane 的 5 个 <code>PauliWord</code> 和 <code>PauliSentence</code> 成员。覆盖布局映射、全局相位、矩阵、张量顺序和 Pauli 词查询；不把整类、版本有差异的排队行为或可训练系数算作完成。</p>
+    <p>本地验收确认于 <time datetime="2026-12-12T06:41:21.002+08:00">12 月 12 日 06:41（北京时间）</time>。两套环境的实际工作区和独立离线安装的定向检查各通过 192 项。重跑 831 个既有验证范围和 114 个独立 SDK 对照，未发现用例状态变化；仍有 42 个范围含失败。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,462 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261212-contracts404.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
         <li><code>openfermion</code>：5 / 80，差 35</li>
-        <li><code>pennylane</code>：116 / 5,835，差 2,802</li>
+        <li><code>pennylane</code>：121 / 5,835，差 2,797</li>
         <li>插件发现：0 / 19，差 10</li>
-        <li><code>qiskit</code>：147 / 3,915，差 1,811</li>
+        <li><code>qiskit</code>：155 / 3,915，差 1,803</li>
         <li><code>qiskit_aer</code>：27 / 464，差 205</li>
         <li><code>qiskit_algorithms</code>：23 / 715，差 335</li>
         <li><code>qiskit_ibm_runtime</code>：0 / 693，差 347</li>
@@ -32,6 +32,7 @@
     </details>
     <p><strong>历史完整快照：</strong>历史模块图、逐函数清单和完整下载仍对应 12 月 5 日的 319 项完整合同和 270 条目标入口。总览验收卡片使用最新摘要，不把历史目标入口数当作当前合同数。</p>
     <details><summary>查看旧完整快照的合同范围、严格失败与证据边界</summary>
+      <p><a href="./src/progress/data/core-update-20261212-contracts391.json" download>12 月 12 日 391 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261212-contracts389.json" download>12 月 12 日 389 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261211-contracts386.json" download>12 月 11 日 386 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261211-contracts385.json" download>12 月 11 日 385 项验收状态</a>；<a href="./src/progress/data/core-update-20261211-contracts381.json" download>12 月 11 日 381 项验收状态</a>。</p>
@@ -49,6 +50,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts391-20261212"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts404-20261212"></script>
 </body>
 </html>
