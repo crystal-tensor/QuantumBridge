@@ -1,0 +1,176 @@
+{
+  "schema": "quantumbridge.engineering.native-acceptance-status.v1",
+  "report_date_beijing": "2026-12-13",
+  "acceptance_recorded_at": "2026-12-12T16:09:53.951180+00:00",
+  "source_fingerprint": "e6d903894771d7c171918371942931daf6221f52ded9bc2d8298d21918922646",
+  "source_manifest_sha256": "d7f1a66a832681b22d424defc0f7a05e1eca2909c81d6c3aa2839db169093caf",
+  "evidence_bundle_sha256": "3848fb9389e9c64d725614db63be7b2a3bb5a5fb767a1a17d1adbac9dc96d58e",
+  "capture_verification_sha256": "eb7d1867e6c2d3ac2de73fa2544c3d79b3b74ced7b766f97d934504b9d7a009a",
+  "observable_overlap_verification_sha256": "91ef2cdfdb1ee9cb8d7c49d80e4db4023e2844a8c969190847a0be7007630a50",
+  "full_native_contracts": 422,
+  "prior_native_contracts": 419,
+  "new_native_contracts": 3,
+  "new_native_entry_ids": [
+    "quantumbridge.qml.tape.make_qscript",
+    "quantumbridge.qml.script.QuantumScript.obs_sharing_wires",
+    "quantumbridge.qml.script.QuantumScript.obs_sharing_wires_id"
+  ],
+  "new_target_entry_ids": [
+    "pennylane.tape.qscript.make_qscript",
+    "pennylane.tape.qscript.QuantumScript.obs_sharing_wires",
+    "pennylane.tape.qscript.QuantumScript.obs_sharing_wires_id"
+  ],
+  "net_frozen_target_entries": 3,
+  "description": "make_qscript preserves a public Shots descriptor and its analytic, single-copy, or partitioned result layout. The two observable overlap views preserve terminal indices and original observable identity, including repeated and multiwire observables. They were checked on an executed Bell-state circuit.",
+  "frozen_first_ten_contract_entries": 365,
+  "total_accepted_target_entries": 366,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6444,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 130,
+      "remaining_to_threshold": 2788,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 1,
+      "remaining_to_threshold": 9,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 163,
+      "remaining_to_threshold": 1795,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "exact_source_smoke": 109,
+  "root_smoke_by_profile": [
+    {
+      "profile": "capture-main",
+      "passed": 109,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "2bbbb8d549b55f0edf3ec4bfcf623ef6b3b229b4f01b0c8d1f3ecded623077b1"
+    },
+    {
+      "profile": "capture-alternate",
+      "passed": 109,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "13645f5e66b805fc8a941d5e3b3d627b3328b3f192637c53956dd4a0ea6e6e5f"
+    }
+  ],
+  "sdk_free_offline_cases_by_scope": {
+    "tape_capture": 106,
+    "observable_overlap": 3
+  },
+  "focused_native_cases_by_profile": {
+    "tape_capture": 106,
+    "observable_overlap": 3
+  },
+  "pinned_sdk_reference": {
+    "pennylane": {
+      "versions": [
+        "0.44.1",
+        "0.42.3"
+      ],
+      "passed_per_version": 36,
+      "separate_observable_overlap_cases_per_version": 1
+    }
+  },
+  "make_qscript_complete_credit": 1,
+  "retained_partial_contract": {
+    "function": "quantumbridge.qml.script.QuantumScript.get_parameters",
+    "boundary": "The measured return values and owners agree. Both references expose **kwargs and the current Native signature does not. No complete credit.",
+    "diagnostic_sha256": "247180e41b347c05ba6847fae80b295bbf542878edf4d05ad74a3a1586d1f131"
+  },
+  "reexecuted_prior_native_scopes": 850,
+  "reexecuted_prior_reference_scopes": 126,
+  "selected_scopes_with_failures": 42,
+  "separate_failed_sdk_reference_scopes": 30,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "first_month_milestone_achieved": false,
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "historical_full_snapshot": {
+    "date_beijing": "2026-12-05",
+    "native_contracts": 319,
+    "accepted_target_entries": 270,
+    "source_fingerprint": "833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce"
+  },
+  "publication_scope": "Local frozen acceptance summary, not a refresh of the historical per-function evidence register or a software release.",
+  "claims_scheduled_delivery": false
+}
