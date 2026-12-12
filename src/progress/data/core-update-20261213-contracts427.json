@@ -1,0 +1,200 @@
+{
+  "schema": "quantumbridge.engineering.native-acceptance-status.v1",
+  "report_date_beijing": "2026-12-13",
+  "acceptance_recorded_at": "2026-12-12T18:24:55.481255+00:00",
+  "source_fingerprint": "94c9405dd51529b01c6a5317fb2dfd233a0d93a7f1da08c97f0027bd4ac2b5fc",
+  "source_manifest_sha256": "6eb66c896558ffe81677be18786231c1ea795a98b41569d35e1cc7b7ff446ce0",
+  "evidence_bundle_sha256": "836d93b2967b1cc71d2c47eacab850d6a0baf429db010554c83ec85b32252228",
+  "parameter_focus_sha256": "f8915ddb59bdaf9ea052e95cb2a0a2f42ae90dccefa4e8f7ffbd9836ede82272",
+  "state_group_sha256": "470a8256de25ffe39d4d427c54475ba54bb70602109803d897c24337339004ae",
+  "full_native_contracts": 427,
+  "prior_native_contracts": 422,
+  "new_native_contracts": 6,
+  "new_native_entry_ids": [
+    "quantumbridge.qml.script.QuantumScript.get_parameters",
+    "quantumbridge.information.statevector.Statevector.copy",
+    "quantumbridge.information.density_matrix.DensityMatrix.copy",
+    "quantumbridge.information.statevector.Statevector.dim",
+    "quantumbridge.information.statevector.Statevector.__len__",
+    "quantumbridge.information.density_matrix.DensityMatrix.num_qubits"
+  ],
+  "retired_complete_contracts": [
+    "quantumbridge.information.statevector.Statevector.from_label"
+  ],
+  "net_native_contracts": 5,
+  "new_target_entry_ids": [
+    "pennylane.tape.qscript.QuantumScript.get_parameters"
+  ],
+  "retired_complete_target_entries": [
+    "qiskit.quantum_info.states.statevector.Statevector.from_label"
+  ],
+  "net_frozen_target_entries": 0,
+  "description": "get_parameters supports the pinned keyword ABI and returns the original live parameter payloads. Five Native state geometry and copy entry points have actual complex-value, ownership and RNG evidence. The shared Qiskit ancestor entries have not been credited across unverified classes.",
+  "legacy_label_conflict": {
+    "prior_native_entry": "quantumbridge.information.statevector.Statevector.from_label",
+    "prior_target_entry": "qiskit.quantum_info.states.statevector.Statevector.from_label",
+    "original_case": "tests.derivative_execution.test_quantum_info_state_resources::test_pauli_eigenstate_labels_have_actual_native_amplitudes[]",
+    "supported_observation": "Both pinned Qiskit versions reject an empty public label. The unmodified Native resource test expects a scalar state.",
+    "observed_on_predecessor_and_candidate": true,
+    "newly_introduced_regression": false,
+    "resolution_status": "PENDING_EXACT_LEGACY_INVOKER_DECISION",
+    "original_assertion_changed": false,
+    "comparison_sha256": "019bae7ca0a67cc4b787c46c3e0e752574a2269391e5c713fbb1f43e7846b08b"
+  },
+  "frozen_first_ten_contract_entries": 365,
+  "total_accepted_target_entries": 366,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6444,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 131,
+      "remaining_to_threshold": 2787,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 1,
+      "remaining_to_threshold": 9,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 162,
+      "remaining_to_threshold": 1796,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "exact_source_smoke": 233,
+  "root_smoke_by_profile": [
+    {
+      "profile": "parameters-main",
+      "passed": 233,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "9cd0dfbb4e7e039a713eccc330b28dc501b78edc7e125740c608d0856d926b28"
+    },
+    {
+      "profile": "parameters-alternate",
+      "passed": 233,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "19cd0f55b8c6f1f0ff9d6705b6922d0795b693904ec9a73834686a9386768739"
+    }
+  ],
+  "independent_native_parameter_cases_per_profile": 223,
+  "independent_state_selection": {
+    "passed_per_profile": 100,
+    "failed_per_profile": 1,
+    "optional_skips_per_profile": 11,
+    "newly_admitted_native_entry_cases_are_green": true,
+    "full_selection_is_not_a_green_suite": true
+  },
+  "pinned_sdk_reference": {
+    "pennylane": {
+      "versions": [
+        "0.44.1",
+        "0.42.3"
+      ],
+      "passed_per_version": 7
+    },
+    "qiskit": {
+      "versions": [
+        "2.4.1",
+        "2.6.0"
+      ],
+      "passed_per_version": 10
+    }
+  },
+  "get_parameters_complete_credit": 1,
+  "other_parameter_protocols_complete": false,
+  "reexecuted_prior_native_scopes": 857,
+  "reexecuted_prior_reference_scopes": 130,
+  "selected_scopes_with_failures": 45,
+  "previous_selected_scopes_with_failures": 42,
+  "newly_selected_old_failure_unique_cases": 1,
+  "newly_selected_old_failure_profiles": 3,
+  "separate_failed_sdk_reference_scopes": 30,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "first_month_milestone_achieved": false,
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "historical_full_snapshot": {
+    "date_beijing": "2026-12-05",
+    "native_contracts": 319,
+    "accepted_target_entries": 270,
+    "source_fingerprint": "833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce"
+  },
+  "publication_scope": "Local frozen acceptance summary only. Historical detailed registers retain their original scope and dates.",
+  "claims_scheduled_delivery": false
+}

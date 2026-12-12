@@ -10,19 +10,19 @@
 </head>
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-13 工程进展：已按完整合同验收 422 项，前十模块冻结入口 365 条</strong>
-    <p data-current-local-native="422" data-current-local-target="365" data-local-source="e6d903894771d7c171918371942931daf6221f52ded9bc2d8298d21918922646">本批从 419 到 422。<code>make_qscript</code> 返回标准 <code>Shots</code> 对象，验证了解析、单项和分组采样。两个共享可观测量查询 <code>obs_sharing_wires</code>、<code>obs_sharing_wires_id</code> 保留原对象和测量索引，实跑验证了纠缠态与重复观测。<code>get_parameters</code> 的关键词签名仍有差异，不计完整验收。</p>
-    <p>本地验收确认于 <time datetime="2026-12-13T00:09:53.951+08:00">12 月 13 日 00:09（北京时间）</time>。两套环境各通过 109 条工作区核验；独立离线安装和两版 PennyLane 均通过对应专项验证。重跑 850 个既有验证范围及 126 个独立 SDK 对照，原用例状态未变，仍有 42 个既有验证范围含失败。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,444 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts422.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
+    <strong>2026-12-13 工程进展：已按完整合同验收 427 项，前十模块冻结入口 365 条</strong>
+    <p data-current-local-native="427" data-current-local-target="365" data-local-source="94c9405dd51529b01c6a5317fb2dfd233a0d93a7f1da08c97f0027bd4ac2b5fc">本批从 422 到 427：新增验收 <code>get_parameters</code> 的关键词协议，以及量子态复制和维度查询的五个 Native 入口。一个旧空标签合同暂列部分实现：两版 Qiskit 都拒绝空标签，但现有旧测试要求产生标量态。原断言保留，上一份源码也复现了相同失败。</p>
+    <p>本地验收确认于 <time datetime="2026-12-13T02:24:55.481+08:00">12 月 13 日 02:24（北京时间）</time>。两套工作区环境各通过 233 条专项核验。重跑 857 个既有验证范围及 130 个独立 SDK 对照，原用例状态未变。原 42 个失败范围仍在，另将同一条旧空标签断言的三次失败纳入记录。夸父历史证据仍为 2026-11-19，无新硬件任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,444 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts427.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
     <p data-engineering-daily="20261212-1800"><strong>18:00 工程日检：</strong><time datetime="2026-12-12T18:08:03.000+08:00">18:08:03（北京时间）</time>核对线上和本地验收记录，当时为 418 项。<a data-current-daily-report href="./src/progress/data/daily-20261212-1800.json" download>下载本次日检记录</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
         <li><code>openfermion</code>：5 / 80，差 35</li>
-        <li><code>pennylane</code>：130 / 5,835，差 2,788</li>
+        <li><code>pennylane</code>：131 / 5,835，差 2,787</li>
         <li>插件发现：1 / 19，差 9</li>
-        <li><code>qiskit</code>：163 / 3,915，差 1,795</li>
+        <li><code>qiskit</code>：162 / 3,915，差 1,796</li>
         <li><code>qiskit_aer</code>：27 / 464，差 205</li>
         <li><code>qiskit_algorithms</code>：23 / 715，差 335</li>
         <li><code>qiskit_ibm_runtime</code>：0 / 693，差 347</li>
@@ -33,6 +33,7 @@
     </details>
     <p><strong>历史完整快照：</strong>历史模块图、逐函数清单和完整下载仍对应 12 月 5 日的 319 项完整合同和 270 条目标入口。总览验收卡片使用最新摘要，不把历史目标入口数当作当前合同数。</p>
     <details><summary>查看旧完整快照的合同范围、严格失败与证据边界</summary>
+      <p><a href="./src/progress/data/core-update-20261213-contracts422.json" download>12 月 13 日 422 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261212-contracts419.json" download>12 月 12 日 419 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261212-contracts418.json" download>12 月 12 日 418 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261212-contracts413.json" download>12 月 12 日 413 项验收状态</a>。</p>
@@ -56,6 +57,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts422-20261213"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts427-20261213"></script>
 </body>
 </html>
