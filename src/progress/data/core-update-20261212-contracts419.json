@@ -1,0 +1,165 @@
+{
+  "schema": "quantumbridge.engineering.native-acceptance-status.v1",
+  "report_date_beijing": "2026-12-12",
+  "acceptance_recorded_at": "2026-12-12T13:38:01.907965+00:00",
+  "source_fingerprint": "ad03e54b1dbbd0ff97072d82f0a256d9082aa3ab95065d93cc74bba5718a372c",
+  "source_manifest_sha256": "cb861a62a01df94430d0c407798099e7be07989db440eba1776a2e053b81e3a9",
+  "evidence_bundle_sha256": "f91571ed6db6fcd359fdd1c1d530ca153b788d681421eeec126fe1370021b1c6",
+  "focused_verification_summary_sha256": "93498ab18794231492c6baf8651475922e5eac84c05d00d4d67fdbf2c3eaeb6c",
+  "full_native_contracts": 419,
+  "prior_native_contracts": 418,
+  "new_native_contracts": 1,
+  "new_native_entry_ids": [
+    "quantumbridge.qml.tape.expand_tape_state_prep"
+  ],
+  "description": "Native one-level state-preparation expansion executes with preserved wire order, complex amplitudes, shot configuration, and the measured differentiable state-preparation case. It is one independent Native function.",
+  "new_target_entry_ids": [
+    "pennylane.tape.expand_tape.expand_tape_state_prep",
+    "pennylane.tape.tape.expand_tape_state_prep"
+  ],
+  "net_frozen_target_entries": 2,
+  "frozen_first_ten_contract_entries": 362,
+  "total_accepted_target_entries": 363,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6447,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 127,
+      "remaining_to_threshold": 2791,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 1,
+      "remaining_to_threshold": 9,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 163,
+      "remaining_to_threshold": 1795,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "exact_source_smoke": 210,
+  "root_smoke_by_profile": [
+    {
+      "profile": "tape-main",
+      "passed": 210,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "d976e4daeb3bb9e7106c22c3121a4af247dccbe95cbb6625dc7c7bd14d98aebd"
+    },
+    {
+      "profile": "tape-alternate",
+      "passed": 210,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "a55221130eeca35080adbebf0fed476891d30c67a3e4614dfc30e0defa6b7601"
+    }
+  ],
+  "sdk_free_offline_cases": 210,
+  "focused_native_passed_per_profile": 47,
+  "pinned_sdk_reference": {
+    "pennylane": {
+      "versions": [
+        "0.44.1",
+        "0.42.3"
+      ],
+      "passed_per_version": 36
+    }
+  },
+  "make_qscript_complete_credit": 0,
+  "retained_partial_contract": {
+    "function": "quantumbridge.qml.tape.make_qscript",
+    "boundary": "Current capture uses raw None, integer, or list shots. Both pinned PennyLane references use Shots.",
+    "diagnostic_sha256": "34179d4dec67791db74c6823d78817ace30ca66ad526577d9bd9ad64322e9d54"
+  },
+  "reexecuted_prior_native_scopes": 844,
+  "reexecuted_prior_reference_scopes": 124,
+  "selected_scopes_with_failures": 42,
+  "separate_failed_sdk_reference_scopes": 30,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "first_month_milestone_achieved": false,
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "historical_full_snapshot": {
+    "date_beijing": "2026-12-05",
+    "native_contracts": 319,
+    "accepted_target_entries": 270,
+    "source_fingerprint": "833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce"
+  },
+  "publication_scope": "Local frozen acceptance summary, not a refresh of the historical per-function evidence register or a software release.",
+  "claims_scheduled_delivery": false
+}
