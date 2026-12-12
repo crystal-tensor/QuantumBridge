@@ -1,0 +1,113 @@
+{
+  "scheduled_slot_beijing": "2026-12-12T18:00:00+08:00",
+  "observed_at": "2026-12-12T10:08:03Z",
+  "scope": "Recorded the scheduled check and actual site bytes; no new acceptance added by publication",
+  "checked_pages_commit": "f03f84112ee1e037461b175109bb76e9ef066ff3",
+  "checked_public_page_sha256": "0aaca94c8cce69dc778d1bd2e75a7454c13796753ad4f7d8b03f38b8f7a65ce1",
+  "accepted_source_fingerprint": "a607c08b0ff0c578c1c7179a89f21f16ddf2521a66e977666f1a811764e4bfd0",
+  "source_acceptance_summary": "core-update-20261212-contracts418.json",
+  "accepted_native_contracts": 418,
+  "frozen_first_ten_entries": 360,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6449,
+  "selected_failed_scope_count": 42,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 125,
+      "remaining_to_threshold": 2793,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 1,
+      "remaining_to_threshold": 9,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 163,
+      "remaining_to_threshold": 1795,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "new_complete_contracts_since_preceding_418_report": 0,
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "current_work": {
+    "scope": "Measurement and QuantumScript output layouts; independent script recording",
+    "edition_observations": [
+      "PennyLane 0.44.1 has per-measurement shape queries but no QuantumScript.shape/numeric_type",
+      "PennyLane 0.42.3 has script-level queries and squeezes sampled size-one axes"
+    ],
+    "pinned_reference_probes_per_edition": 184,
+    "probe_report_sha256": "b2e66e766f66c6b3da0ddafbf71d7ae74503075d4f8157b3d1f33336615c1b4c",
+    "full_validation_complete": false,
+    "credited_new_native_contracts": 0
+  },
+  "hardware_last_evidence": "2026-11-19",
+  "new_hardware_tasks": 0,
+  "history_and_previous_measurement_times_unchanged": true
+}
