@@ -1,0 +1,184 @@
+{
+  "report_date_beijing": "2026-12-12",
+  "acceptance_recorded_at": "2026-12-12T09:37:32.378+08:00",
+  "publication_scope": "Current engineering observer summary; historical function catalog unchanged",
+  "claims_scheduled_delivery": false,
+  "source_fingerprint": "31d013964ffca5e2e65c1d5802ecd9ef11020ff0e6722e6a07b89179aad59a9c",
+  "full_native_contracts": 408,
+  "prior_native_contracts": 404,
+  "native_contracts_new": 4,
+  "net_native_contracts": 4,
+  "new_native_entry_ids": [
+    "quantumbridge.operators.pauli.Pauli.adjoint",
+    "quantumbridge.operators.pauli.Pauli.conjugate",
+    "quantumbridge.operators.pauli.Pauli.transpose",
+    "quantumbridge.operators.pauli.Pauli.qargs"
+  ],
+  "new_target_entry_ids": [
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.adjoint",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.conjugate",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.transpose",
+    "qiskit.quantum_info.operators.symplectic.pauli.Pauli.inverse"
+  ],
+  "inverse_is_a_distinct_upstream_entry_not_a_second_native_function": true,
+  "frozen_first_ten_contract_entries": 351,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6458,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 5,
+      "remaining_to_threshold": 35,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 121,
+      "remaining_to_threshold": 2797,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 10,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 159,
+      "remaining_to_threshold": 1799,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 23,
+      "remaining_to_threshold": 335,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 16,
+      "remaining_to_threshold": 441,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 429,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "sprint_deadline": "2026-12-13T16:02:00+08:00",
+  "full_deadline_beijing": "2027-05-11T23:59:00+08:00",
+  "sprint_feasibility": "UNVERIFIED_HIGH_RISK_NO_VERIFIED_PATH_TO_ALL_TEN_THRESHOLDS",
+  "full_denominator_closed": false,
+  "whole_strict_suite_accepted": false,
+  "exact_source_smoke": [
+    {
+      "profile": "main-pauli-view-transforms",
+      "passed": 355,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "dbd611166ac243618fcccc897251e9b74d70b8ae6a02b4858a96e692d9851dbb"
+    },
+    {
+      "profile": "alternate-pauli-view-transforms",
+      "passed": 355,
+      "failed": 0,
+      "skipped": 0,
+      "exit": 0,
+      "terminal_sha256": "d6d284fb383e3076fb698a11523ff7429dde7dad8792092176a7e6a18b7044ce"
+    }
+  ],
+  "selected_native_scopes_with_normal_terminations": 837,
+  "selected_scopes_with_failures": 42,
+  "selected_failed_scope_identity_reconciliation": "Same existing scientific case IDs and outcomes; see preceding frozen scope listing",
+  "previous_failed_scope_summary": "core-update-20261212-contracts404.json",
+  "independently_selected_sdk_reference_scopes": 120,
+  "reexecuted_prior_native_scopes": 834,
+  "reexecuted_prior_reference_scopes": 118,
+  "exact_case_state_regressions": 0,
+  "scopes_are_not_additive": true,
+  "original_assertions_changed_this_batch": false,
+  "installed_native_sdk_free_independently_verified": true,
+  "focused_native_passed_per_profile": 323,
+  "sparse_unary_original_resource_tests_per_worktree_scope": 32,
+  "broader_native_scope": {
+    "passed": 1796,
+    "failed": 0,
+    "skipped": 436
+  },
+  "pinned_sdk_reference": {
+    "qiskit": {
+      "main": "2.4.1",
+      "alternate": "2.6.0",
+      "passed_per_version": 123
+    }
+  },
+  "rejected_candidate_original_resource_failures_retained": 16,
+  "pending_contracts": [
+    "custom metadata on Pauli.copy",
+    "subclass preservation on Pauli binding",
+    "compound NumPy index rules",
+    "Pauli constructor aliasing and input coverage",
+    "complete Device and plugin discovery"
+  ],
+  "hardware_last_evidence": "2026-11-19",
+  "new_baihua_tasks": 0,
+  "historical_full_snapshot": {
+    "date": "2026-12-04T17:29:59.647144+00:00",
+    "full_native_contracts": 319,
+    "frozen_target_entries": 270,
+    "refreshed_by_this_update": false,
+    "staleness_hours": 12
+  },
+  "first_month_milestone_achieved": false,
+  "evidence": {
+    "source_manifest_sha256": "57639ca6a6d42d607b4bb33cc2dd6f1cede5261ca776800938b6bd5c85ea9e5d",
+    "canonical_index_sha256": "a44aef9f63e07ac79615e2de9e44865c7bb855a472c2aca192269b3c9385c39f",
+    "function_review_index_sha256": "52fada1b1d65221604037b93124c0f4258542e49f9be4d73f5ef104c98181405",
+    "exact_reference_declaration_sha256": "1b957d8c4100ca469a64ffbefc41a70598812b8be6a6c78d3584b1313a4e5dde",
+    "frozen_native_and_comparison_evidence_sha256": "4bf526887b4c1326e9ce8ec6ab75ef03993aa2f4a7559cde24ad8d68ff9b20b7",
+    "exact_focus_summary_sha256": "e174698865fdd40bbd78a70898bea1feab1163f3c84360cea8d711c34065bb18",
+    "exact_predecessor_case_reconciliation_sha256": "2c7494f1c9ff45bae4a1d1abc3e1876ed6ceaaa666751bccea678f27eef4e241"
+  }
+}
