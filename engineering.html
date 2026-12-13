@@ -10,10 +10,10 @@
 </head>
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
-    <strong>2026-12-13 工程进展：已按完整合同验收 443 项，前十模块冻结入口 380 条</strong>
-    <p data-current-local-native="443" data-current-local-target="380" data-local-source="66463110c3a31c8c3f78e9019e6aef4577312920e25c0457594105c70e3c2ef6">本批从 439 到 443。新增 OpenFermion 的 <code>antisymmetric_canonical_form</code>、<code>append_random_vectors</code>、<code>generate_random_vectors</code> 和 <code>orthonormalize</code>。其中前两项在原冲刺清单内；本批未验收整个 Davidson 求解器。</p>
-    <p>本地证据确认于 <time datetime="2026-12-13T13:23:08+08:00">12 月 13 日 13:23（北京时间）</time>。实际工作区两套环境各通过 42 项专项，两套 OpenFermion 1.7.1 环境各通过 39 项对照。复跑 897 个既有 Native 范围与 148 个独立 SDK 范围，原用例状态不变。仍有 45 个 Native 失败范围和 30 个独立 SDK 失败范围，未通过全套验收。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,429 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts443-openfermion-subspace.json" download>下载当前验收证据及逐模块差距</a>。</p>
+    <strong>2026-12-13 工程进展：已按完整合同验收 453 项，前十模块冻结入口 390 条</strong>
+    <p data-current-local-native="453" data-current-local-target="390" data-local-source="72faa5348f8215360a8012ff316bec677f21ca783d41684b043a6fe186d9f76f">本批从 443 到 453。新增验收本征求解器与结果对象的 6 个构造入口，以及 4 个辅助算子支持查询。普通稠密和稀疏求解已实际运行，两个计算入口仍为部分验收。</p>
+    <p>本地证据确认于 <time datetime="2026-12-13T14:45:38+08:00">12 月 13 日 14:45（北京时间）</time>。两套工作区环境各通过 37 项专项，Qiskit 2.4.1 与 2.6.0 各通过 32 项 Algorithms 0.4.0 对照。复跑 900 个既有 Native 范围和 150 个独立 SDK 范围，原用例状态不变。仍有 45 个 Native 失败范围和 30 个独立 SDK 失败范围，未通过全套验收。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,419 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts453-spectral.json.gz" download>下载当前验收证据及逐模块差距（JSON.gz）</a>。</p>
     <p data-engineering-daily="20261212-1800"><strong>上次 18:00 工程日检：</strong><time datetime="2026-12-12T18:08:03.000+08:00">12 月 12 日 18:08（北京时间）</time>，当时为 418 项。<a data-current-daily-report href="./src/progress/data/daily-20261212-1800.json" download>下载上一份日检记录</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
@@ -24,7 +24,7 @@
         <li>插件发现：2 / 19，差 8</li>
         <li><code>qiskit</code>：162 / 3,915，差 1,796</li>
         <li><code>qiskit_aer</code>：27 / 464，差 205</li>
-        <li><code>qiskit_algorithms</code>：23 / 715，差 335</li>
+        <li><code>qiskit_algorithms</code>：33 / 715，差 325</li>
         <li><code>qiskit_ibm_runtime</code>：0 / 693，差 347</li>
         <li><code>qiskit_nature</code>：16 / 913，差 441</li>
         <li><code>qml</code>：0 / 858，差 429</li>
@@ -34,6 +34,7 @@
     <p>下方历史模块图和逐函数清单仍对应 12 月 5 日快照；当前数字以上方摘要为准。</p>
     <details data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
       <p>12 月 5 日完整快照：319 项 Native 合同、270 条目标入口。它们均不是当前验收数。</p>
+      <p><a href="./src/progress/data/core-update-20261213-contracts443-openfermion-subspace.json" download>12 月 13 日 13:23：443 项完整合同及 OpenFermion 数值验收证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts439-null-qubit.json" download>12 月 13 日 12:00：439 项完整合同及 NullQubit 验收证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts435-qnode.json" download>12 月 13 日 09:53：435 项完整合同及 QNode 局部执行证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts435.json" download>12 月 13 日 08:22：435 项完整合同的能力查询验收证据</a>。</p>
