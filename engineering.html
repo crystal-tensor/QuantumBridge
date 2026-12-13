@@ -10,17 +10,17 @@
 </head>
 <body>
   <aside class="publication-note" aria-label="本次发布范围" data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="current-contracts">
-    <strong>2026-12-13 工程进展：已按完整合同验收 432 项，前十模块冻结入口 371 条</strong>
-    <p data-current-local-native="432" data-current-local-target="371" data-local-source="ecb1ebc0f5b749c38ef6148fbac06c3e70b981a291720e8bf5484d0c1a9058cd">本批从 431 到 432：新增验收 <code>MCMConfig</code>，覆盖 PennyLane 当前与旧版的中途测量配置。Native 实测逐次采样、测量后重置、经典反馈、后选择、位序和分组采样；不把所有设备运行方式计为已验收。</p>
-    <p>本地验收确认于 <time datetime="2026-12-13T07:00:24.298+08:00">12 月 13 日 07:00（北京时间）</time>。三个 Native 环境各通过 97 项，两个独立 PennyLane 参考进程各通过 45 项。复跑了 869 个既有 Native 范围和 136 个独立 SDK 对照，原用例状态未变；45 个已有 Native 失败范围保留。夸父历史证据仍为 2026-11-19，本批无新真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,438 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts432.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
+    <strong>2026-12-13 工程进展：已按完整合同验收 435 项，前十模块冻结入口 374 条</strong>
+    <p data-current-local-native="435" data-current-local-target="374" data-local-source="67ad94602b94fd5d74eb346b567816d4d34fab5bd8b317c3923046aceb2439c1">本批从 432 到 435：新增验收 <code>Device.supports_derivatives</code>、<code>Device.supports_jvp</code> 和 <code>Device.supports_vjp</code>。验证了独立钩子、组合钩子和求导配置的识别，并确认查询不会触发执行；不把整个设备或求导工作流计为已验收。</p>
+    <p>本地验收确认于 <time datetime="2026-12-13T08:22:31.664+08:00">12 月 13 日 08:22（北京时间）</time>。Native、无 SDK 安装及两版 PennyLane 各通过 165 项能力查询专项；实际工作区两套环境各通过 183 项。复跑了 875 个既有 Native 范围和 138 个 SDK 对照，原用例状态未变；45 个既有 Native 失败范围保留。夸父历史证据仍为 2026-11-19，本批无新真机任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺：</strong>截止时间为 2026-12-13 16:02（北京时间），每项门槛仍是原冻结分母的 50%。目前 0 / 10 项达标，合计还差 6,435 条；没有经验证的达标路径。2027-05-11 完整目标硬截止不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts435.json" download>下载本次验收、逐模块差距及失败范围摘要</a>。</p>
     <p data-engineering-daily="20261212-1800"><strong>18:00 工程日检：</strong><time datetime="2026-12-12T18:08:03.000+08:00">18:08:03（北京时间）</time>核对线上和本地验收记录，当时为 418 项。<a data-current-daily-report href="./src/progress/data/daily-20261212-1800.json" download>下载本次日检记录</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
         <li><code>openfermion</code>：9 / 80，差 31</li>
-        <li><code>pennylane</code>：132 / 5,835，差 2,786</li>
+        <li><code>pennylane</code>：135 / 5,835，差 2,783</li>
         <li>插件发现：2 / 19，差 8</li>
         <li><code>qiskit</code>：162 / 3,915，差 1,796</li>
         <li><code>qiskit_aer</code>：27 / 464，差 205</li>
@@ -33,6 +33,7 @@
     </details>
     <p><strong>历史完整快照：</strong>历史模块图、逐函数清单和完整下载仍对应 12 月 5 日的 319 项完整合同和 270 条目标入口。总览验收卡片使用最新摘要，不把历史目标入口数当作当前合同数。</p>
     <details><summary>查看旧完整快照的合同范围、严格失败与证据边界</summary>
+      <p><a href="./src/progress/data/core-update-20261213-contracts432.json" download>12 月 13 日 432 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts431.json" download>12 月 13 日 431 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts427.json" download>12 月 13 日 427 项验收状态</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts422.json" download>12 月 13 日 422 项验收状态</a>。</p>
@@ -59,6 +60,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts432-20261213"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts435-20261213"></script>
 </body>
 </html>
