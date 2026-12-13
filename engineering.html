@@ -10,10 +10,10 @@
 </head>
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
-    <strong>2026-12-13 工程进展：已按完整合同验收 466 项，前十模块冻结入口 410 条</strong>
-    <p data-current-local-native="466" data-current-local-target="410" data-local-source="04d9d611a0f7a41f7295c52ec763b1b4f51355dd188f713fe1cca5474059859b">本批新增验收 <code>LogarithmicMapper.__init__</code> 一项。有限复数补位在有效和闲置自旋位点都保留相位，已按完整矩阵验证；映射执行与受管资源仍是部分验收。</p>
-    <p>本地证据确认于 <time datetime="2026-12-13T19:06:46+08:00">12 月 13 日 19:06（北京时间）</time>。两套工作区环境和独立 SDK-free 安装各通过 42 项专项，两套 Qiskit Nature 参考环境各通过 30 项。复跑 915 个既有 Native 范围和 160 个独立 SDK 范围，原用例状态不变。仍有 45 个 Native 失败范围和 30 个独立 SDK 失败范围，未通过全套验收。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 410 条，还差 6,399 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts466-complex-padding.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
+    <strong>2026-12-13 工程进展：已按完整合同验收 473 项，前十模块冻结入口 419 条</strong>
+    <p data-current-local-native="473" data-current-local-target="419" data-local-source="1741fc60a19a700c90450e46a135f1d265969994cafdafefd9e44940401f1dcc">本批新增验收 7 个独立格点函数，对应 9 条冻结入口。Ising、Heisenberg 和 Fermi–Hubbard 已有本地实际执行，Hubbard 案例验证了基态能量、复数波函数制备和辅助可观测量。通用求解、图类型与 <code>HyperCubicLattice.dim</code> 签名仍是部分验收。</p>
+    <p>本地证据确认于 <time datetime="2026-12-13T21:13:38+08:00">12 月 13 日 21:13（北京时间）</time>。两套工作区环境和独立 SDK-free 安装各通过 54 项专项，两套 Qiskit Nature 参考环境各通过 44 项。复跑 918 个既有范围和 162 个独立 SDK 范围，原用例状态不变。仍有 45 个本地验证失败范围和 30 个独立 SDK 失败范围，未通过全套验收。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 419 条，还差 6,390 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261213-contracts473-lattice-ground.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
     <p data-engineering-daily="20261213-1800"><strong>今日 18:00 工程日检：</strong><time datetime="2026-12-13T18:01:46+08:00">12 月 13 日 18:01（北京时间）</time>，465 项完整合同，较上一日检的 418 项增加 47 项。<a data-current-daily-report href="./src/progress/data/daily-20261213-1800.json" download>下载本次日检记录</a>；<a href="./src/progress/data/daily-20261212-1800.json" download>上一份日检记录</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
@@ -26,14 +26,27 @@
         <li><code>qiskit_aer</code>：27 / 464，差 205</li>
         <li><code>qiskit_algorithms</code>：42 / 715，差 316</li>
         <li><code>qiskit_ibm_runtime</code>：0 / 693，差 347</li>
-        <li><code>qiskit_nature</code>：20 / 913，差 437</li>
+        <li><code>qiskit_nature</code>：29 / 913，差 428</li>
         <li><code>qml</code>：7 / 858，差 422</li>
         <li><code>qml</code> 顶层：0 / 120，差 60</li>
+      </ul>
+    </details>
+    <details id="latest-lattice-contracts">
+      <summary>本批 7 个完整函数合同</summary>
+      <ul>
+        <li><code>Lattice.num_nodes</code>（含 <code>LineLattice</code> 入口）</li>
+        <li><code>SquareLattice.rows</code></li>
+        <li><code>SquareLattice.cols</code></li>
+        <li><code>LatticeModel.lattice</code></li>
+        <li><code>LatticeModel.register_length</code>（含 Ising、Heisenberg 两个入口）</li>
+        <li><code>FermiHubbardModel.register_length</code></li>
+        <li><code>LatticeModelProblem.hamiltonian</code></li>
       </ul>
     </details>
     <p>下方历史模块图和逐函数清单仍对应 12 月 5 日快照；当前数字以上方摘要为准。</p>
     <details data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
       <p>12 月 5 日完整快照：319 项 Native 合同、270 条目标入口。它们均不是当前验收数。</p>
+      <p><a href="./src/progress/data/core-update-20261213-contracts466-complex-padding.json.gz" download>12 月 13 日 19:06：466 项完整合同及复数自旋补位证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts465-mappers-aliases.json.gz" download>12 月 13 日 17:48：465 项完整合同、409 条冻结入口及七个真实入口证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts465-spin.json.gz" download>12 月 13 日 16:31：465 项完整合同及自旋算符证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts462-spectral-precision.json.gz" download>12 月 13 日 15:30：462 项完整合同及本征求解器属性证据</a>。</p>
