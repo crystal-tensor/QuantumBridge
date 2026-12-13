@@ -1,0 +1,106 @@
+{
+  "scheduled_slot_beijing": "2026-12-13T18:00:00+08:00",
+  "actual_check_wall_time_beijing": "2026-12-13T18:01:46+08:00",
+  "accepted_native_contracts": 465,
+  "accepted_source_fingerprint": "4eb7447f24f912b21f1159ba7db6966d2365374de5eeca33fa45f165af10c881",
+  "frozen_first_ten_entries": 409,
+  "independent_native_contracts_since_previous_daily": 47,
+  "new_independent_contracts_in_this_batch": 0,
+  "new_frozen_alias_entries_in_this_batch": 7,
+  "aliases_not_double_counted_as_functions": true,
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6400,
+  "selected_failed_scope_count": 45,
+  "separate_failed_sdk_scopes": 30,
+  "latest_verified_pages_commit_before_this_publication": "7dc1cd844b606aa4e547d7320e4046cc0d7ab32b",
+  "checked_remote_main": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "hardware_last_evidence": "2026-11-19",
+  "new_hardware_tasks": 0,
+  "source_acceptance_summary": "src/progress/data/core-update-20261213-contracts465-mappers-aliases.json.gz",
+  "recent_full_export_failed_bytes": 1279436204,
+  "this_check_does_not_certify_this_deployment_until_live_byte_and_navigation_verification": true,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 11,
+      "remaining_to_threshold": 29,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 139,
+      "remaining_to_threshold": 2779,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 2,
+      "remaining_to_threshold": 8,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 162,
+      "remaining_to_threshold": 1796,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 42,
+      "remaining_to_threshold": 316,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 19,
+      "remaining_to_threshold": 438,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 7,
+      "remaining_to_threshold": 422,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ]
+}
