@@ -11,12 +11,12 @@
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
     <strong>最新工程进展：已按完整合同验收 480 项，前十模块冻结入口 426 条</strong>
-    <p data-current-local-native="480" data-current-local-target="426" data-local-source="19ef6e0b311abb6f2ed2bbbd081210a16a2029fb301a714a123485158a200489">原 474 项完整合同在新源码上复验，净增 6 项：<code>ScalarOp</code> 的 <code>coeff</code>、<code>conjugate</code>、<code>transpose</code>、<code>is_unitary</code>、<code>to_matrix</code> 和 <code>to_operator</code>。验证了复数相位、数据类型、输入输出维度和资源释放。只计这 6 个入口，不代表整类验收。</p>
-    <p>本地证据确认于 <time datetime="2026-12-14T07:17:24.411553+00:00">12 月 14 日 15:17（北京时间）</time>。938 个正式范围与 168 个独立 SDK 参考范围逐用例复验，原失败保留。新专项在三套 Native 环境各通过 216 例，两版 Qiskit 各通过 82 个参考用例，含一条不计验收的诊断。仍有 45 个本地失败组和 30 个独立 SDK 失败组。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 426 条，还差 6,383 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261214-contracts480-scalar.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
+    <p data-current-local-native="480" data-current-local-target="426" data-local-source="a0813220ae8bc7da4bc6123b391d7ab8867d4b76bd2b4f9e0036d2dc52064fae">480 项完整合同已在当前源码上复验。<code>ScalarOp</code> 与公共 <code>Operator</code> 统一了子系统维度查询、维度重分区和边界校验；这两种表示的证据已登记为部分验收，本轮不新增完整合同。</p>
+    <p>本地证据确认于 <time datetime="2026-12-14T12:01:05.082711+00:00">12 月 14 日 20:01（北京时间）</time>。941 个正式范围与 170 个独立 SDK 参考范围逐用例复验，没有新增失败。实际工作区两套环境各通过 207 例。仍有 45 个本地失败组和 30 个独立 SDK 失败组；夸父历史证据仍为 2026-11-19，无新真机任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 426 条，还差 6,383 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261214-contracts480-geometry.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
     <p data-engineering-daily="20261214-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-14T18:00:34+08:00">12 月 14 日 18:00（北京时间）</time>，480 项完整合同，较上一日检的 465 项增加 15 项；前十模块冻结入口由 409 增至 426 条。<a data-current-daily-report href="./src/progress/data/daily-20261214-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261213-1800.json" download>上一份日检记录</a>。</p>
-    <p>日检确认：两版 Qiskit 隔离运行原 QPY 对照，各 452 例通过。旧进程的导入污染记录保留；这项复验不新增函数验收，也不代表全套严格测试通过。</p>
-    <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
+    <p>当前源码的两版 Qiskit 独立 QPY 对照各 452 例通过。旧进程的导入污染记录保留；这项复验不新增函数验收，也不代表全套严格测试通过。</p>
+    <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。两版冻结清单各列出 17 个与 <code>BaseOperator</code> 几何接口相关的类型；本轮只覆盖其中两种表示的相关方法。下一组将修复六种量子通道的分区保存及矩形通道执行。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
@@ -47,6 +47,7 @@
     <p>下方历史模块图和逐函数清单仍对应 12 月 5 日快照；当前数字以上方摘要为准。</p>
     <details data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
       <p>12 月 5 日完整快照：319 项 Native 合同、270 条目标入口。12 月 11 日曾验收 381 项完整合同。这些都不是当前数字。</p>
+      <p><a href="./src/progress/data/core-update-20261214-contracts480-scalar.json.gz" download>此前的 480 项完整合同，含新增的 6 个 ScalarOp 入口</a>。</p>
       <p><a href="./src/progress/data/core-update-20261214-contracts474-pauli-inverse.json.gz" download>上一份线上摘要：474 项完整合同与 PauliGate 逆操作验收证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261214-contracts473-pauli-wire.json.gz" download>此前的 473 项完整合同、Pauli 线路及稀疏算子证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261214-contracts473-pennylane-spin.json.gz" download>此前的 473 项完整合同及 PennyLane 自旋部分验收证据</a>。</p>
@@ -87,6 +88,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts480-scalar-20261214"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts480-geometry-20261214"></script>
 </body>
 </html>
