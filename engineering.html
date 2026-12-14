@@ -11,9 +11,9 @@
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
     <strong>最新工程进展：已按完整合同验收 473 项，前十模块冻结入口 419 条</strong>
-    <p data-current-local-native="473" data-current-local-target="419" data-local-source="054d6fd644cb9ee5aa827ebf77ab28f05c267f77dd0558fc8811f9f11cb84ba6">已有 473 项完整合同在新源码上复验，净增 0 项。PennyLane 自旋新增 11 条目标入口的部分验收：覆盖晶格构建、六种自旋哈密顿量和自定义相互作用，已验证选定模型可从 QNode 和 Estimator 实际调用。完整算符属性、错误处理、资源边界及求导合同仍待验收。</p>
-    <p>本地证据确认于 <time datetime="2026-12-13T23:52:36+08:00">12 月 13 日 23:52（北京时间）</time>。两套工作区环境和独立 SDK-free 安装各通过 33 项专项；PennyLane 0.44.1 和 0.42.3 的独立参考各通过 30 项。选定范围仍有 45 个本地失败组和 30 个独立 SDK 失败组，不能算作全套通过。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 419 条，还差 6,390 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261214-contracts473-pennylane-spin.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
+    <p data-current-local-native="473" data-current-local-target="419" data-local-source="a51f900d0fb7afb749cfc4c4739d903b7af11e46bfac658f17f7b9af71039c5b">已有 473 项完整合同在新源码上复验，净增 0 项。本批在本地合入 Pauli 线路转换、稀疏张量积与伴随修复，新增 5 个 Native 入口的部分验证。完整合同仍有待验证的操作数类型、错误和运行边界。</p>
+    <p>本地证据确认于 <time datetime="2026-12-14T10:23:31+08:00">12 月 14 日 10:23（北京时间）</time>。929 个正式范围与 166 个独立 SDK 参考范围逐用例复验；另有三套环境各通过 191 个 Pauli 专项用例。选定范围内仍有 45 个本地失败组和 30 个独立 SDK 失败组，不能算作全套通过。夸父历史证据仍为 2026-11-19，无新真机任务。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261210"><strong>前十项冲刺未达标：</strong>12 月 13 日 16:02（北京时间）截止时，0 / 10 项达到各自冻结分母的 50%，已有 399 条验收入口，合计尚差 6,410 条。当前为 419 条，还差 6,390 条，仍为 0 / 10 项。2027-05-11 完整目标硬截止不变，交付预测仍为高风险、未验证。<a data-current-acceptance-report href="./src/progress/data/core-update-20261214-contracts473-pauli-wire.json.gz" download>下载当前验收证据、逐模块差距与截止记录（JSON.gz）</a>。</p>
     <p data-engineering-daily="20261213-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-13T18:01:46+08:00">12 月 13 日 18:01（北京时间）</time>，465 项完整合同，较上一日检的 418 项增加 47 项。<a data-current-daily-report href="./src/progress/data/daily-20261213-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261212-1800.json" download>上一份日检记录</a>。</p>
     <p><strong>首月里程碑未完成：</strong>完整函数分母与严格测试仍未闭合。后续优先修复可复现的严格失败，并分批验证已有核心实现；不调低验收门槛。</p>
     <details id="latest-frozen-module-progress">
@@ -32,7 +32,7 @@
       </ul>
     </details>
     <details id="latest-lattice-contracts">
-      <summary>上一批新增的 7 个完整格点函数合同</summary>
+      <summary>此前新增的 7 个完整格点函数合同</summary>
       <ul>
         <li><code>Lattice.num_nodes</code>（含 <code>LineLattice</code> 入口）</li>
         <li><code>SquareLattice.rows</code></li>
@@ -46,6 +46,7 @@
     <p>下方历史模块图和逐函数清单仍对应 12 月 5 日快照；当前数字以上方摘要为准。</p>
     <details data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
       <p>12 月 5 日完整快照：319 项 Native 合同、270 条目标入口。12 月 11 日曾验收 381 项完整合同。这些都不是当前数字。</p>
+      <p><a href="./src/progress/data/core-update-20261214-contracts473-pennylane-spin.json.gz" download>上一份线上摘要：473 项完整合同及 PennyLane 自旋部分验收证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts473-lattice-ground.json.gz" download>12 月 13 日 21:13：473 项完整合同及格点基态验收证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts466-complex-padding.json.gz" download>12 月 13 日 19:06：466 项完整合同及复数自旋补位证据</a>。</p>
       <p><a href="./src/progress/data/core-update-20261213-contracts465-mappers-aliases.json.gz" download>12 月 13 日 17:48：465 项完整合同、409 条冻结入口及七个真实入口证据</a>。</p>
@@ -83,6 +84,6 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=contracts473-spin-20261214"></script>
+  <script type="module" src="./src/progress/main.js?observer=contracts473-pauli-20261214"></script>
 </body>
 </html>
