@@ -1,0 +1,119 @@
+{
+  "scheduled_slot_beijing": "2026-12-14T18:00:00+08:00",
+  "actual_check_wall_time_beijing": "2026-12-14T18:00:34+08:00",
+  "accepted_source_fingerprint": "19ef6e0b311abb6f2ed2bbbd081210a16a2029fb301a714a123485158a200489",
+  "accepted_native_contracts": 480,
+  "frozen_first_ten_entries": 426,
+  "prior_daily_native_contracts": 465,
+  "prior_daily_frozen_entries": 409,
+  "independent_native_contracts_since_previous_daily": 15,
+  "frozen_entries_since_previous_daily": 17,
+  "previous_daily_report_sha256": "da788b3c3b8da0dab4141e08c2d29dfe46f7e751dd3d6fc52d82b5e0a68fb891",
+  "latest_verified_pages_commit_before_this_publication": "bca0f3cd5a1d68a771cfd2197dc24008c342fd46",
+  "checked_remote_main": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "source_acceptance_summary": "src/progress/data/core-update-20261214-contracts480-scalar.json.gz",
+  "first_ten_thresholds_met": 0,
+  "additional_entries_needed": 6383,
+  "modules": [
+    {
+      "family": "openfermion",
+      "frozen_denominator": 80,
+      "required_for_50_percent": 40,
+      "current_complete_target_entries": 11,
+      "remaining_to_threshold": 29,
+      "separately_met": false
+    },
+    {
+      "family": "pennylane",
+      "frozen_denominator": 5835,
+      "required_for_50_percent": 2918,
+      "current_complete_target_entries": 139,
+      "remaining_to_threshold": 2779,
+      "separately_met": false
+    },
+    {
+      "family": "plugins / plugin-adjacent discovery",
+      "frozen_denominator": 19,
+      "required_for_50_percent": 10,
+      "current_complete_target_entries": 2,
+      "remaining_to_threshold": 8,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit",
+      "frozen_denominator": 3915,
+      "required_for_50_percent": 1958,
+      "current_complete_target_entries": 169,
+      "remaining_to_threshold": 1789,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_aer",
+      "frozen_denominator": 464,
+      "required_for_50_percent": 232,
+      "current_complete_target_entries": 27,
+      "remaining_to_threshold": 205,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_algorithms",
+      "frozen_denominator": 715,
+      "required_for_50_percent": 358,
+      "current_complete_target_entries": 42,
+      "remaining_to_threshold": 316,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_ibm_runtime",
+      "frozen_denominator": 693,
+      "required_for_50_percent": 347,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 347,
+      "separately_met": false
+    },
+    {
+      "family": "qiskit_nature",
+      "frozen_denominator": 913,
+      "required_for_50_percent": 457,
+      "current_complete_target_entries": 29,
+      "remaining_to_threshold": 428,
+      "separately_met": false
+    },
+    {
+      "family": "qml",
+      "frozen_denominator": 858,
+      "required_for_50_percent": 429,
+      "current_complete_target_entries": 7,
+      "remaining_to_threshold": 422,
+      "separately_met": false
+    },
+    {
+      "family": "qml top-level",
+      "frozen_denominator": 120,
+      "required_for_50_percent": 60,
+      "current_complete_target_entries": 0,
+      "remaining_to_threshold": 60,
+      "separately_met": false
+    }
+  ],
+  "canonical_failed_scope_records_retained": 45,
+  "separate_failed_sdk_scopes": 30,
+  "qpy_sdk_only_recovery": {
+    "old_reference_scopes": 2,
+    "exact_cases_each": 452,
+    "old_test_import_failures_each": 322,
+    "protected_test_sha256": "b9ba33d8a9f9b7fe1331cb2e345ec3b09685066f0d99bc69d6aed1ea26ca82b2",
+    "original_failures_retained": true,
+    "new_function_credit": 0,
+    "report_sha256": "509b3316dcbfe7577721d44d1015c53aeec07858c266fff3cdaebef39b8218f6",
+    "exact_current_validator_sha256": "4b1f2a599276c4c6c8eccdec4db74ac44351f385609f338fb66220ffb49ccba6"
+  },
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "full_snapshot_refreshed": false,
+  "hardware_last_evidence": "2026-11-19",
+  "new_hardware_tasks": 0,
+  "recent_full_export_failed_bytes": 1279499599,
+  "this_check_does_not_certify_this_deployment_until_live_byte_and_navigation_verification": true,
+  "delivery_forecast": "high_risk_unverified"
+}
