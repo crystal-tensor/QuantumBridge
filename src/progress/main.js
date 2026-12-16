@@ -11,6 +11,7 @@ import { frozenStrictCount } from "./model.js?manifest=contracts254-native303-27
 
 const root = document.querySelector("#engineering-app");
 const params = new URLSearchParams(location.search);
+const pageUpdatedAt = document.querySelector('meta[name="engineering-page-updated-at"]')?.content;
 const observedAcceptance = publishedAcceptance();
 const state = { en: params.get("lang") === "en", tab: params.has("domain") ? "domains" : "overview", dataset: "target", query: "", family: "", module: "", status: "", kind: "", hardware: "", page: 0, evidencePage: 0, backlogPage: 0, domain: params.get("domain") || "" };
 let manifest, history = null, historyTransport, archiveInfo, datasets = {};
@@ -113,13 +114,16 @@ function moduleRows() {
 function shell() {
   const collectedAt = register().generated_at;
   const stale = isStale(collectedAt);
+  const updated = Number.isFinite(Date.parse(pageUpdatedAt))
+    ? `<time data-page-updated-at datetime="${esc(pageUpdatedAt)}">${date(pageUpdatedAt)}</time>`
+    : t("未登记", "Not recorded");
   document.documentElement.lang = state.en ? "en" : "zh-CN";
   document.title = t("QuantumBridge · 工程进展", "QuantumBridge · Engineering progress");
   root.setAttribute("aria-busy", "false");
   root.innerHTML = `<a class="skip" href="#content">${t("跳到工程清单", "Skip to inventory")}</a>
   <header class="topbar"><a class="identity" href="./framework.html${state.en ? "?lang=en" : ""}"><img src="./assets/xianggan-logo.jpg" width="118" height="40" alt="相干(北京)科技有限公司"><span>QuantumBridge<small>${t("工程验收 / 相干(北京)科技有限公司", "Engineering acceptance / Xianggan (Beijing)")}</small></span></a><div class="toplinks"><a href="./framework.html">${ic("arrow-left")}${t("项目首页", "Home")}</a><a href="./ecosystem.html">${t("生态", "Ecosystem")}</a><button data-lang title="${t("Switch to English", "切换中文")}" aria-label="${t("Switch to English", "切换中文")}">${state.en ? "中文" : "EN"}</button></div></header>
   <main id="content"><div class="heading"><div><div class="eyebrow">ENGINEERING / ACCEPTANCE REGISTER</div><h1>${t("工程进展", "Engineering progress")}</h1><p>${t("核心库融合优先。每个函数，以合同和证据验收。", "Core-library fusion first. Function-level contracts and evidence.")}</p></div><div class="case-links"><a class="download" href="./downloads/quantumbridge-six-month-goal.txt" download>${ic("download")}${t("六个月 /goal 提示词", "Six-month /goal prompt")}</a><a class="download" data-first-week-review href="${esc(resourceHref(engineeringReviewDownload))}" download>${ic("download")}${esc(tr(engineeringReviewDownload.title))}</a></div></div>
-  <div class="snapshot"><span class="${stale ? "stale" : "fresh"}">${ic(stale ? "clock-alert" : "clock")}${t(stale ? "完整清单快照已过期" : "完整清单采集时间", stale ? "Full register snapshot stale" : "Full register collected")} <time datetime="${esc(collectedAt)}">${date(collectedAt)}</time></span><span>${t("更新目标", "Refresh target")} 12h</span><span>${t("截止", "Deadline")} 2027-05-11</span><span>${t("核心执行", "Core execution")}: ${manifest.core_execution === "active" ? t("执行中", "Active") : t("等待新目标启动", "Awaiting new goal")}</span></div>
+  <div class="snapshot"><span class="page-update">${ic("clock")}${t("工程页更新时间（北京时间）", "Page updated (Beijing time)")} ${updated}</span><span class="register-evidence">${t("完整清单采集时间", "Full register collected")} <time data-register-collected-at datetime="${esc(collectedAt)}">${date(collectedAt)}</time>${stale ? `<span class="stale">${t("已过期", "Stale")}</span>` : ""}</span><span>${t("更新目标", "Refresh target")} 12h</span><span>${t("截止", "Deadline")} 2027-05-11</span><span>${t("核心执行", "Core execution")}: ${manifest.core_execution === "active" ? t("执行中", "Active") : t("等待新目标启动", "Awaiting new goal")}</span></div>
   <div class="notice">${ic("shield-alert")}<p>${t("验收分母尚未封闭，不显示虚假完成率。源码存在 ≠ 完整实现；历史通过 ≠ 当前源码通过。此页面是公开工程快照，不是完整兼容或真机认证。", "The acceptance denominator is not closed: no fabricated completion percentage. Source presence is not full implementation; historical passes do not certify current source. This public snapshot is not a parity or hardware certificate.")}</p></div>
   <nav class="tabs" aria-label="${t("工程视图", "Engineering views")}">${[["overview", "总览", "Overview"], ["functions", "函数清单", "Functions"], ["domains", "4 类 / 19 方向", "4 domains / 19 directions"], ["evidence", "测试与真机", "Tests & hardware"], ["plan", "六个月验收计划", "Six-month plan"]].map(([id, zh, en]) => `<button data-tab="${id}" aria-pressed="${state.tab === id}">${t(zh, en)}</button>`).join("")}</nav><section id="view"></section></main>
   <footer><span>QuantumBridge · ${t("公开观察页，隐藏入口不是访问控制。", "Public observability. A subtle entrance is not access control.")}</span><a href="./framework.html">${t("返回项目首页", "Return home")}</a></footer><dialog id="detail" aria-labelledby="detail-title"></dialog>`;
