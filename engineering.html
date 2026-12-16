@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="engineering-page-updated-at" content="2026-12-16T10:00:20.857Z">
+  <meta name="engineering-page-updated-at" content="2026-12-16T22:00:26.286Z">
   <meta name="description" content="QuantumBridge 工程验收：逐函数证据、严格失败与真实任务收据。">
   <title>QuantumBridge · 工程进展</title>
   <link rel="icon" href="./assets/ecosystem-icon.svg">
@@ -11,6 +11,8 @@
 </head>
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
+    <p data-engineering-observation="20261217-0600"><strong>12 月 17 日 06:00 档工程观察：</strong>Qiskit <code>BitArray</code> 的布尔数组构造、位切片、shot 切片和寄存器拼接：三套 Native／安装环境各通过 855 项，两套固定 Qiskit 对照逐项匹配 56 个观察输入。上游批次 <code>concatenate</code> 的 4 个负轴失败仍保留。 Runtime 执行时段与 Native 采样结果的组合已验证，三套环境各通过 74 项；夸父 Baihua 提交与结果路径各通过 37 项离线测试，未向真机提交任务。<a data-current-morning-report href="./src/progress/data/observer-20261217-0600.json" download>下载本次观察、源码指纹和退出回执</a>。</p>
+    <p>以上是定向验证，不计新增完整合同，不刷新完整清单时间。4 项 TensorFlow 缓存混合求导失败仍未关闭；前十模块没有可验证的全部达标路径，原期限不变。</p>
     <strong>12 月 16 日工程进展：已按完整合同验收 495 项，前十模块冻结入口 440 条</strong>
     <p data-current-local-native="495" data-current-local-target="440" data-local-source="c99c83cc1c990189d9d045f0d2a0addd9ed883f840ad14a4136bc3de78c8105c">本批新增 PennyLane 的 <code>FermiA</code>、<code>FermiC</code> 各自的构造和 <code>adjoint</code>，共四个完整方法合同。完整复数矩阵、三种映射和实际电路已验证；整个类、继承方法和顶层别名不计入。</p>
     <p>验收登记于 <time datetime="2026-12-15T09:44:32.085487+00:00">12 月 15 日 17:44（北京时间）</time>。979 个既有正式范围、188 个独立 SDK 范围逐例复核，原有 45 个正式失败组与 30 个独立参考失败组保留。夸父最新历史收据保持原日期 2026-11-19，本批未新增真机任务。</p>
@@ -96,7 +98,7 @@
     </details>
   </aside>
   <div id="engineering-app" aria-busy="true">
-    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/16 18:00:20</span></span><br>正在读取工程快照…</p>
+    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/17 06:00:26</span></span><br>正在读取工程快照…</p>
   </div>
   <script type="module" src="./src/progress/main.js?observer=publication-clock-fallback-20261216"></script>
 </body>

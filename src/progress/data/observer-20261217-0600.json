@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "type": "scoped_engineering_observation",
+  "scheduled_slot_beijing": "2026-12-17T06:00:00+08:00",
+  "assembled_at": "2026-12-16T21:55:19.199Z",
+  "prior_page_publication_utc": "2026-12-16T10:00:20.857Z",
+  "checked_remote_main": "aa0a45b6cfb53ad7da9ad4faa9be722ab645d510",
+  "remote_pages_parent": "b37898083c3e514b801044459518b28d379e9272",
+  "previously_frozen_native_contracts": 495,
+  "previously_frozen_first_ten_entries": 440,
+  "previous_frozen_source_fingerprint": "c99c83cc1c990189d9d045f0d2a0addd9ed883f840ad14a4136bc3de78c8105c",
+  "scoped_reports": [
+    {
+      "name": "packed-leaves",
+      "source_fingerprint": "b51384469495f0fa9e6f75cc214b61efd5631a5eec305c3f5ca382fb6e75df62",
+      "source_manifest_sha256": "ea3e48236b5b9c03600ca0da2e09af469408e7fa7be884c3db7b0f44eef06252",
+      "proof_sha256": "aa812bb16c43ce68d146088b4931ea087d21f652cb369241b547d7de9864e70f",
+      "proof_recorder_finished_at": "2026-12-16T21:54:23.301Z",
+      "passed_each": 855,
+      "source_and_installed": [
+        {
+          "profile": "main",
+          "counts": {
+            "passed": 855
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:46:45.871Z",
+          "terminal_sha256": "5398c14838075c5fd979176c3a46ada512542bb9bfd0f6a11db8db432f6d0b7d",
+          "junit_sha256": "2356e863e5f4a3264bac0f9181417f112f832b91842deab5d63dd61111c101a5"
+        },
+        {
+          "profile": "alternate",
+          "counts": {
+            "passed": 855
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:47:19.292Z",
+          "terminal_sha256": "062210f746cbbe6d90a76b49bd30698159258f57a62a354359bffc216eba0601",
+          "junit_sha256": "e8fd5ea4e1038b1e0a8cfe65b59fc217e879a8939158911e51d99e57f5853155"
+        },
+        {
+          "profile": "sdk-free",
+          "counts": {
+            "passed": 855
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:53:12.338Z",
+          "terminal_sha256": "759d671af86ddc085243b8cab71f7bd27f68620d7c83a90dd9bfe4fa4d15c668",
+          "junit_sha256": "b5059c93548d0e8412c11b6e7e30248c47d88189fb0efbf01000fe86c3dddbc8"
+        }
+      ],
+      "sdk_only": [
+        {
+          "profile": "main",
+          "counts": {
+            "passed": 201
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:50:43.961Z",
+          "terminal_sha256": "8c4bc0a985e217a79e745e7332fe00a8b5f589fc246ed8b1191788f76b32af2f",
+          "junit_sha256": "cc6acf18b64caddde26e43ea1485e19acaff2d11e44d944b3df3815e52187e67"
+        },
+        {
+          "profile": "alternate",
+          "counts": {
+            "passed": 201
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:51:14.956Z",
+          "terminal_sha256": "f5b12de341fe0b5fe624eb6a9453562c9dae8048654c14b1f5f7eb51a47d3b5b",
+          "junit_sha256": "63874c39a713fa25ce46720e8b353633f8ee6ccde504a5f1c02551d85d7e78b0"
+        }
+      ],
+      "retained_broad_reference_failures": [
+        {
+          "profile": "main",
+          "counts": {
+            "passed": 201,
+            "failed": 4
+          },
+          "exit": 1,
+          "finished_at": "2026-12-16T21:48:03.928Z",
+          "terminal_sha256": "7aceb555884caa6fae3981c07aa2b9513895ce834a9cedbeaa036e8e3171a772",
+          "junit_sha256": "4c51590caefbb85d4d696861d56d36dd2bc4bc0654937d0353dd9a3512b6c3a4"
+        },
+        {
+          "profile": "alternate",
+          "counts": {
+            "passed": 201,
+            "failed": 4
+          },
+          "exit": 1,
+          "finished_at": "2026-12-16T21:48:35.002Z",
+          "terminal_sha256": "a468e127f43f53d0fb45da946b0e34a1646de2026d31fc7d1c88bb0c5e80a847",
+          "junit_sha256": "c2e9bfc96758e68a03f664f1c68ca00a8abfbaab7b573b14c56812ad86021dfa"
+        }
+      ],
+      "charts_matching_each": null,
+      "scoped_packed_observations_each": 56,
+      "native_complete_contract_additions": 0,
+      "full_register_recollected": false,
+      "hardware_executed": false
+    },
+    {
+      "name": "local-runtime",
+      "source_fingerprint": "7603042ed19e53eeb92b607f78b485d45c7cb6e3827ddc410cbba6a159cdbfc6",
+      "source_manifest_sha256": "6fe8eb90baf459ca22f2972c0ee33cab1b48de208d18ec80c5a775413cad58aa",
+      "proof_sha256": "18b44f6f32a6543d759444f1ad023dc82ebe1be6c4816fad98ab53085f31661c",
+      "proof_recorder_finished_at": "2026-12-16T21:36:42.005Z",
+      "passed_each": 74,
+      "source_and_installed": [
+        {
+          "profile": "main",
+          "counts": {
+            "passed": 74
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:23:54.901Z",
+          "terminal_sha256": "f12731e08c3c5bc26513b754caa6dfa37132f20d04d8ae98641a37e6343defa4",
+          "junit_sha256": "165baf6b980eb145006ef08b921b9f027339777d68ed184dba28e2dd994d64ed"
+        },
+        {
+          "profile": "alternate",
+          "counts": {
+            "passed": 74
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:24:26.922Z",
+          "terminal_sha256": "eabfa4714689360fddb62586743a57e71014bfb2cde9339835fbcea1c057dbae",
+          "junit_sha256": "75781e821203b3594dd096c0a50b81bcf36822bddef093fcef318951642b7336"
+        },
+        {
+          "profile": "sdk-free",
+          "counts": {
+            "passed": 74
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:32:31.030Z",
+          "terminal_sha256": "6b719ed776f47b97a1ff0c5e9121cb85a90c43aaa1e39edbce4808e18d8834ec",
+          "junit_sha256": "364574ee712ba2d0809c8e5d4ca5fd1b24a7f2131b813c1470c2fa0c0660d373"
+        }
+      ],
+      "sdk_only": [],
+      "retained_broad_reference_failures": [],
+      "charts_matching_each": 12,
+      "scoped_packed_observations_each": null,
+      "native_complete_contract_additions": 0,
+      "full_register_recollected": false,
+      "hardware_executed": false
+    },
+    {
+      "name": "baihua-handoff",
+      "source_fingerprint": "58d2b7d7dd0cd83c42d05fe5cced40b357f8e5dee6c0dece0ed8a52afd732d64",
+      "source_manifest_sha256": "04e58994258c5d4e92843ed8fc4b0086b257e42acf90edd92749c1822ec7774c",
+      "proof_sha256": "ba88958561bc2a5663ce160e4998a5e619a9edb72f4f02b7132636ffb11e98fa",
+      "proof_recorder_finished_at": "2026-12-16T21:14:04.393Z",
+      "passed_each": 37,
+      "source_and_installed": [
+        {
+          "profile": "main",
+          "counts": {
+            "passed": 37
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:07:36.838Z",
+          "terminal_sha256": "719489d65af746d686fe375ae59f12fceec3a1706fc227f1113417043327a0dd",
+          "junit_sha256": "56863f19b02d81c2b50e580c532572d9aa07b835d0b768c31fdb8cd758baae87"
+        },
+        {
+          "profile": "alternate",
+          "counts": {
+            "passed": 37
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:08:08.593Z",
+          "terminal_sha256": "dc054bc35530b7622c5f8cf729fd736ed3ac454f4775fff0abc78833ba513f41",
+          "junit_sha256": "184aae9eaa3a9238d931d4006476601760423baf167635139bdb839f232125e5"
+        },
+        {
+          "profile": "sdk-free",
+          "counts": {
+            "passed": 37
+          },
+          "exit": 0,
+          "finished_at": "2026-12-16T21:12:52.395Z",
+          "terminal_sha256": "a593aa93961b63f658ac8a3cf012f946ed41e650d34ba599ab591bd6805316d8",
+          "junit_sha256": "1c8aeb51a9da8af481c8794e12484317c6af516ecf878a0b4720207cf2e42d8a"
+        }
+      ],
+      "sdk_only": [],
+      "retained_broad_reference_failures": [],
+      "charts_matching_each": null,
+      "scoped_packed_observations_each": null,
+      "native_complete_contract_additions": 0,
+      "full_register_recollected": false,
+      "hardware_executed": false
+    }
+  ],
+  "native_full_contract_additions_in_this_observation": 0,
+  "hardware_last_evidence_date": "2026-11-19",
+  "new_hardware_tasks": 0,
+  "full_register_recollected": false,
+  "whole_strict_suite_accepted": false,
+  "full_denominator_closed": false,
+  "owner_first_ten_separately_met": 0,
+  "owner_first_ten_left_to_threshold": 6369,
+  "retained_cached_tensorflow_failure_count_each_profile": 4,
+  "deployment_requires_remote_byte_and_browser_verification": true,
+  "source_delivery_included": false
+}
