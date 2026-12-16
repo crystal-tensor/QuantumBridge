@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "type": "scoped_engineering_observation",
+  "source_fingerprint": "da90208a1d4dfb8bf32b3725f89d83df9558a02170d7b9ac1f42a342324de2d2",
+  "source_manifest_sha256": "03c362f170ad46c7869248d4e5671f5b11e7f9cdb944cc6bac6741ea55ea3a3a",
+  "integrated_scope_proof_sha256": "1cf6626d6d4f09800188e2211ef92e0ea1d04a6e274f6155ac3936b0c6a56ba0",
+  "verification_sha256": "286128ade602fff4a76576a43789baf8e8d892ab0de81f7729ac17419fee4807",
+  "reference_verification_sha256": "0a933989f26c22018eedf691020a1344b6bb5a4c529ba8320ad01c09a116f421",
+  "last_test_terminal_utc": "2026-12-16T09:49:02.236Z",
+  "scope": [
+    "Native public NoiseModel supports basis metadata, ideal filtering, reset, local and default bindings, and ordered duplicate quantum errors with readout replacement.",
+    "Tagged operations use label-only lookup in Native finite and analytic execution and matching resource admission. Legacy Native NoiseModel keeps its existing lookup.",
+    "Supported Aer channel records round trip complex Kraus factors, Pauli channels, and ordered reset/unitary branches with explicit local wire order.",
+    "Tagged Native JSON preserves basis metadata, compact Pauli-Lindblad terms and complex amplitudes with bounds on copy and matrix work."
+  ],
+  "differences_and_limits": [
+    "Pinned actual Aer 0.17.2 keeps eighteen explicit readout instruction failures in each profile. These failed reference cases are not fixture skips.",
+    "Pinned upstream loses custom basis in its raw dictionary reader and rejects some serialized complex channels, named scalar phase instructions, and plerror. Native JSON is a distinct transport.",
+    "Native validates an entire multi-instruction binding before mutation. Pinned upstream can retain a partial binding on error.",
+    "Backend calibration construction, unsupported gate records and full ecosystem parity are not claimed. Raw dense round trips preserve channel action, not original branch IDs."
+  ],
+  "partial_scope_frozen_target_entry_ids": [
+    "qiskit_aer.noise.noise_model.NoiseModel.__init__",
+    "qiskit_aer.noise.noise_model.NoiseModel.basis_gates",
+    "qiskit_aer.noise.noise_model.NoiseModel.noise_instructions",
+    "qiskit_aer.noise.noise_model.NoiseModel.noise_qubits",
+    "qiskit_aer.noise.noise_model.NoiseModel.add_basis_gates",
+    "qiskit_aer.noise.noise_model.NoiseModel.add_all_qubit_quantum_error",
+    "qiskit_aer.noise.noise_model.NoiseModel.add_quantum_error",
+    "qiskit_aer.noise.noise_model.NoiseModel.add_all_qubit_readout_error",
+    "qiskit_aer.noise.noise_model.NoiseModel.add_readout_error",
+    "qiskit_aer.noise.noise_model.NoiseModel.is_ideal",
+    "qiskit_aer.noise.noise_model.NoiseModel.reset",
+    "qiskit_aer.noise.noise_model.NoiseModel.to_dict",
+    "qiskit_aer.noise.noise_model.NoiseModel.from_dict"
+  ],
+  "groups": {
+    "source": [
+      {
+        "profile": "main",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:42:35.596Z",
+        "terminal_sha256": "06bdd4155269071e80c67c4c6f2ed4e416825fbfa68b8ea179e62b273474e2c9",
+        "peak_sampled_system_cpu": 61.21,
+        "junit_sha256": "0d928299fd4e7d6624da39c157df5eb727c6fa6a7d9f3d5868bb08af45c05bc0",
+        "origin_sha256": "9970f34f761bd48beea3fb56ffd788d4e25fa0a47c64f8b03925e9041317224f",
+        "environment_sha256": "898ab59385a7f1c76b553364ae241c7ed40626410716ef0b77679287232076d2",
+        "passed": 1481,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:43:40.609Z",
+        "terminal_sha256": "5bcbd09c3521cba6c199c5b23c1c4e002358b6ce3fc65ddd61edc14e5cf73c15",
+        "peak_sampled_system_cpu": 57.85,
+        "junit_sha256": "83e16ca91a37917a1f08f4751e5f601122bf97cd56f99465ac4ee2db2fe869d8",
+        "origin_sha256": "9970f34f761bd48beea3fb56ffd788d4e25fa0a47c64f8b03925e9041317224f",
+        "environment_sha256": "49e2da9323d2ed7e9ac2242bd59d9094f30a9819c93962b01ad3257dd940c191",
+        "passed": 1481,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      }
+    ],
+    "actual_reference": [
+      {
+        "profile": "main",
+        "actual_exit": 1,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:44:26.872Z",
+        "terminal_sha256": "258a956c51d5410549b67427f39ef40bd47a4fbaa7af96d254725a8e9b005d6b",
+        "peak_sampled_system_cpu": 25.62,
+        "junit_sha256": "21811a8b9d57db6358b7064abb313baa45f938deda05372df9633aa22dae84d4",
+        "origin_sha256": "88e72ce845a7715e0a2440600afdc5f4f80aad0a347b27d909d867edc921d0d8",
+        "environment_sha256": "a1773f33130eeb2be911a8e4f1023c8b9e835fca15bbfbf65758889182b61276",
+        "passed": 47,
+        "failed": 18,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.4.1",
+            "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe"
+          },
+          "qiskit_aer": {
+            "version": "0.17.2",
+            "entry_sha256": "6988bb58a958d3d4ead7fe6b9ee54d30c81ecc5211fa0f8519e7ddcb6f3e68b8"
+          }
+        }
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 1,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:44:58.185Z",
+        "terminal_sha256": "ff8816a0adf6fa33aff552e6a413f4280846a1dc75217d054b66c458e9c1ac39",
+        "peak_sampled_system_cpu": 32.79,
+        "junit_sha256": "8f11d6ec24fffd1c0017ac23999b27f980cde60d979616cf3bee7bdef09fd204",
+        "origin_sha256": "7bd5f8bf8eebe0752bee07f8bf1a22243dd2409dd0ed017f549ea9f4957f5e5d",
+        "environment_sha256": "bdab4cb01a999d770fd1cba657fff51a5db1c5120026d642f59ecb9a0fce1432",
+        "passed": 47,
+        "failed": 18,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.6.0",
+            "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833"
+          },
+          "qiskit_aer": {
+            "version": "0.17.2",
+            "entry_sha256": "6988bb58a958d3d4ead7fe6b9ee54d30c81ecc5211fa0f8519e7ddcb6f3e68b8"
+          }
+        }
+      }
+    ],
+    "mixed_parameter_view": [
+      {
+        "profile": "main",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:45:51.958Z",
+        "terminal_sha256": "1547e05b3128ec71730069120ae2c4aa196359c5007910100ab13ac7433b3f62",
+        "peak_sampled_system_cpu": 26.67,
+        "junit_sha256": "868f7154ae9225ee240b625399c2281d1b5bd4296217467d49aa77d997430008",
+        "origin_sha256": "dfcc9e1c26b73d3e7412f67600debd38df15926169d73d86d76a7a5a70fc61be",
+        "environment_sha256": "c6b42c65b2a5703cb80b6f09a226043096a7d760a93e1000b61416ffcc7ef6c8",
+        "passed": 101,
+        "failed": 0,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.4.1",
+            "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe"
+          }
+        }
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:46:23.595Z",
+        "terminal_sha256": "eda090b4aab2e079fc6bc5838b285c41f1b6d6a4cc46aadd2f22a2feda6c78ff",
+        "peak_sampled_system_cpu": 52.07,
+        "junit_sha256": "463516ba0b510e70b1ee91a6186072da31050962a1c9be62c718e30a541a20ef",
+        "origin_sha256": "4f1da1de4bac96fd4f3b8520cb2f2b1f4300231a07519fc8d2157dc53173017f",
+        "environment_sha256": "6e88ba27135fd2db805009bba16ae586648e59654e9765ed5bdd87493880872e",
+        "passed": 101,
+        "failed": 0,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.6.0",
+            "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833"
+          }
+        }
+      }
+    ],
+    "offline_installation": [
+      {
+        "profile": "sdk-free",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:49:02.236Z",
+        "terminal_sha256": "1212595ad4a1bea8bfbf711a8a39c881931ea80e6e36dc92b2ebeecbb163c561",
+        "peak_sampled_system_cpu": 65.85,
+        "junit_sha256": "7105002f2e96e2820615a5e6b9dd54ae14522bc00c4df63964a9b69813231b61",
+        "origin_sha256": "1e559ee6fe8c458fd291a92cbf9a8ce1d2b7bf7066107f425a8fb67de429b1d1",
+        "environment_sha256": "239daebb7349049ca673ac74d5ba94350fdd822a43c35f320fa5c1f99d0c87c2",
+        "passed": 1481,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      }
+    ]
+  },
+  "retained_attempts": [
+    {
+      "checkpoint": "goal-aer-public-noise-model-r1-20261216-2vkntX",
+      "stage": "native-focus-v1",
+      "detail": "Initial implementation passed ten focused tests with no SDK imports.",
+      "manifest_sha256": "3f65503d4f9bd1ab42d61e55cb3921c2827d9bf95fc7fcff1d4ca340f54cc2f5",
+      "controller_sha256": "9aa7605e7f13c8f21afc2e5886b3592dfaa393439785415ba6fb8bf69bed4875",
+      "runs": [
+        {
+          "profile": "main",
+          "actual_exit": 0,
+          "signal": null,
+          "finish_utc": "2026-12-16T09:22:56.978Z",
+          "terminal_sha256": "4fdd898c3830ddf2c01c2c02fe77888a4085ca1123ae9c023c018e2cb59eb297",
+          "peak_sampled_system_cpu": 18.1,
+          "junit_sha256": "61f4cc32b3d6d670ca576229229ad89ee256b705d933aef535ed8ecf7726d50d",
+          "origin_sha256": "0a7ac879fe3fa319057f41cb900b2b054b8b0f6e2d78d0e781342faa816034d9",
+          "environment_sha256": "d0d41d4c8379531284b1df3de9a452b60a9bff65f31c5ea9b0bc324acb45e660",
+          "log_sha256": "348d97353ca1abd3dad6487ab1bae79eddbd9707363700f07838a356488404b9"
+        }
+      ]
+    },
+    {
+      "checkpoint": "goal-aer-public-noise-model-r2-20261216-kOo6Ow",
+      "stage": "native-dual-v1",
+      "detail": "Ordered two-wire branch exposed an actual control-wire reversal in the Native named-gate importer.",
+      "manifest_sha256": "3dba8a208aa30aa533867afaa0a2af5a3dee846174f63f9723efac075a7b2b1c",
+      "controller_sha256": "4a01c0a0cc149042b7fafeb01cbe9751fdd6895a33c8335411f3e0fd6bdf89ae",
+      "runs": [
+        {
+          "profile": "main",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T09:27:38.406Z",
+          "terminal_sha256": "cf9534d32a218de313d60d0870a99a6759328dce39f0e5bfb9ad8fba2eaf26e4",
+          "peak_sampled_system_cpu": 25.62,
+          "junit_sha256": "bed6a7e7c772f491669a684add7d657dc668c1d8faa4a258a5d72fa383c0696b",
+          "origin_sha256": "a67136918267f293d7c55355885e4d80433a8d69aed70e18862ca33779b93eda",
+          "environment_sha256": "45c6c6b7b99751eea050553bc55cac3f0324f99f712774fc4856a35e75a4bcea",
+          "log_sha256": "dd97dda0f2fe50ae58602f7a1d6f8c395493b1939f668af12ec8b39af350c1a4"
+        },
+        {
+          "profile": "alternate",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T09:28:41.502Z",
+          "terminal_sha256": "9e3e31b135656c5f7fca1cb22cc4f04c59c3bca6e302740c073253fee716796b",
+          "peak_sampled_system_cpu": 50,
+          "junit_sha256": "2de3c5973eedb1ac29937157f45c18aa996e5c182780ef7b7039b148b3df04c2",
+          "origin_sha256": "a67136918267f293d7c55355885e4d80433a8d69aed70e18862ca33779b93eda",
+          "environment_sha256": "5b09d4ddbfc85e5e0abe89139a129b1c18c40782b8b3f13210d2af47c8914f3e",
+          "log_sha256": "55202f09853e089c2bf7b35a293e805273496226646dc09f95edd17b6ff6369e"
+        }
+      ]
+    },
+    {
+      "checkpoint": "goal-aer-public-noise-model-r2-20261216-kOo6Ow",
+      "stage": "public-reference-v1",
+      "detail": "The pinned upstream dictionary reader rejected the named scalar phase format. The final comparison uses an equivalent complex unitary record, and Native still tests the original named phase.",
+      "manifest_sha256": "3dba8a208aa30aa533867afaa0a2af5a3dee846174f63f9723efac075a7b2b1c",
+      "controller_sha256": "564753bac27573a5d2813514f69ea70551cfe96d00acbffc034d1add9bd0e9ac",
+      "runs": [
+        {
+          "profile": "main",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T09:32:19.263Z",
+          "terminal_sha256": "77049622e64b37ad7c2e43a7521763c4a3dcf096c3f040686210ac5c849d463a",
+          "peak_sampled_system_cpu": 15.97,
+          "junit_sha256": "4684faf1141f78aaac005687b38d8cebaf2a6c40df4df1cf6682d4b500296dd4",
+          "origin_sha256": "7b5f950bcd7eecac63778797bd2eb21b22a35b8040f758b2668ff13462a5ba77",
+          "environment_sha256": "3d98424ed8f4a51811bdaaa80cfa3f9fb826ad33111d99091fd7b2e8f8fdd43f",
+          "log_sha256": "12ce8547bc1b794c293db8fd96ed8578cad1ed45060c06a9e755425d2765f4a4"
+        },
+        {
+          "profile": "alternate",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T09:32:50.402Z",
+          "terminal_sha256": "4a373db3b6cda21175a21fec924940aef5ecb3f206d41deeb34a5f7352f931a2",
+          "peak_sampled_system_cpu": 27.59,
+          "junit_sha256": "472cc532acd406b4214b844e1148799d709d2911e56e58d0c3d7574b396c3e8c",
+          "origin_sha256": "c677286c579b543a3075f62e56d46025cfa2fb79942f862aba9ef5051ccc4881",
+          "environment_sha256": "286438559be0823873ca0ceacb7ecdbc998d3c52fd7bd3c0fb3c114ac951dd64",
+          "log_sha256": "5fd1c4c5aa003fbc5177d826b0b0e6e97c947dff36433b2f039e2fffb3c74483"
+        }
+      ]
+    }
+  ],
+  "retained_actual_reference_failures": [
+    [
+      "tests.aer_public_saves.test_bound_directive_payloads",
+      "test_bound_correlated_readout_keeps_rows_measurement_order_and_reversed_cargs[0.0-11]"
+    ],
+    [
+      "tests.aer_public_saves.test_bound_directive_payloads",
+      "test_bound_correlated_readout_keeps_rows_measurement_order_and_reversed_cargs[3.141592653589793-10]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-0-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-0-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-1-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-1-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-2-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-2-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-3-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-3-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-0-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-0-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-1-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-1-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-2-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-2-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-3-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-3-qargs1]"
+    ]
+  ],
+  "new_complete_contracts": 0,
+  "whole_strict_suite_accepted": false,
+  "function_denominator_closed": false,
+  "previous_frozen_complete_contracts": 495,
+  "scopes_overlap": true,
+  "new_hardware_tasks": 0,
+  "full_register_recollected": false,
+  "core_changes_in_this_publication": false
+}

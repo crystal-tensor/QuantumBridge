@@ -1,0 +1,306 @@
+{
+  "schema": 1,
+  "type": "scoped_engineering_observation",
+  "source_fingerprint": "9ca858ea646836efb82bcb88690ed16f343fc5b9c92b9df94888a74fc9b64b18",
+  "source_manifest_sha256": "202d925ea945b8969a74b8f70039096e8761c4c38af26320bc219faa96f0ec04",
+  "integrated_scope_proof_sha256": "5c21737fbde3e7e86aa6ddcaea41baf4c5c6bc90b559ba09a16b3910b6452f35",
+  "verification_sha256": "19a300659e93835a8bc19448340f5cc3445d13635d277b1bcc294f5a3156deca",
+  "reference_verification_sha256": "dccc9a69509bcb7de75d25bece275fca5886e337c39ef341b5307d6e69760442",
+  "last_test_terminal_utc": "2026-12-16T09:05:04.912Z",
+  "scope": [
+    "Scalar binding preserves typed Pauli moment owners and fixed classical probability rows, including retained buffer ownership and atomic refusal of malformed rows.",
+    "Public QuantumCircuit dense replacements use their typed APIs; tensor and tableau replacements, state observations, and exact complex suffix results are preserved.",
+    "Direct parameter sweeps, Native IR restoration before binding, and V2 PUB execution all exercise the same typed payloads.",
+    "Actual upstream bound typed moments and six replacement types were checked in both profiles. Explicit correlated readout was checked against an independent truth table in Native."
+  ],
+  "differences_and_limits": [
+    "Pinned actual Aer 0.17.2 returned stoull: no conversion for two new and sixteen untouched explicit readout cases in each profile. These are failed reference cases, not passes or fixture skips.",
+    "Native direct AerResult still uses its c0-first historical bit representation; V2 and public comparisons use register display bit order.",
+    "Existing legacy save helpers and standard QASM/QPY restrictions are not changed. The typed controls have Native IR evidence, not a claim of unsupported standard transport.",
+    "Mixed ParameterView execution observed Qiskit plus Native at their fixed versions only; it is not co-installation certification or broader full-class validation."
+  ],
+  "partial_scope_frozen_target_entry_ids": [
+    "qiskit_aer.library.set_instructions.set_statevector.set_statevector",
+    "qiskit_aer.library.set_instructions.set_density_matrix.set_density_matrix",
+    "qiskit_aer.library.set_instructions.set_unitary.set_unitary",
+    "qiskit_aer.library.set_instructions.set_superop.set_superop",
+    "qiskit_aer.library.save_instructions.save_expectation_value.save_expectation_value",
+    "qiskit_aer.library.save_instructions.save_expectation_value.save_expectation_value_variance",
+    "qiskit_aer.noise.errors.readout_error.ReadoutError.to_instruction"
+  ],
+  "groups": {
+    "source": [
+      {
+        "profile": "main",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T08:58:13.240Z",
+        "terminal_sha256": "16cce0fb944b8a54839efeaefd1b165797715cabab62f076369caa27211251c3",
+        "peak_sampled_system_cpu": 37.61,
+        "junit_sha256": "c13b5e45203fb1e70924481a90796902775578bcaac0ec700bfe3577baf15586",
+        "origin_sha256": "e9cf7465203b1141952e2f50165501123c61406191a86955c19b08988bc8598c",
+        "environment_sha256": "95d7ea9e9f5c1c8932bdd1e8f28bf37eb7cfdb23dda8bc9e3a46d965bb251eba",
+        "passed": 1468,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T08:59:16.820Z",
+        "terminal_sha256": "f087ba994e23b9a46e1be0f42e81508f4c424befc24d9f35b26c443c3a56e317",
+        "peak_sampled_system_cpu": 81.82,
+        "junit_sha256": "49542bda79a7dc90b2eea0e910a1933849417154340ab7d157d62f14524e2e77",
+        "origin_sha256": "e9cf7465203b1141952e2f50165501123c61406191a86955c19b08988bc8598c",
+        "environment_sha256": "a3dfecc6c5db97077f7f546fb7a20f46a41430bde042b286cfc2e6a02d89d4e2",
+        "passed": 1468,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      }
+    ],
+    "actual_reference": [
+      {
+        "profile": "main",
+        "actual_exit": 1,
+        "signal": null,
+        "finish_utc": "2026-12-16T08:59:59.196Z",
+        "terminal_sha256": "e33f1645bee21e226a06ad8ae97ca6f1cfc8e731c7ad7fb63450f02e2a62ae20",
+        "peak_sampled_system_cpu": 20,
+        "junit_sha256": "8e1d9cf2a70a631b33f8656727587e36b807edc63125383517f2718c4723e95e",
+        "origin_sha256": "6d2638a1ad0ebf58d8ddb8f73951612328be59ad59c5cc40cde6e46e117cab4b",
+        "environment_sha256": "3799173411ee9dc4f7fd05cc09d4760cea0746484c2a2c7c82d2762d280707a7",
+        "passed": 40,
+        "failed": 18,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.4.1",
+            "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe"
+          },
+          "qiskit_aer": {
+            "version": "0.17.2",
+            "entry_sha256": "6988bb58a958d3d4ead7fe6b9ee54d30c81ecc5211fa0f8519e7ddcb6f3e68b8"
+          }
+        }
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 1,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:00:30.401Z",
+        "terminal_sha256": "c3a023b1aec49a0b0277293fba2edce615b7c53a26bacf662352dd7b029eeb09",
+        "peak_sampled_system_cpu": 21.31,
+        "junit_sha256": "4614a74d2b68e908769de77796d8ffe6a82ced756250e3834b62111230ef9f3a",
+        "origin_sha256": "b1d1ee567b03c65b4be6405cdf62fcb1d296df4b2a04a7c9d91b24e31f65e039",
+        "environment_sha256": "f8b89361b5a163298c41b55c24805e226a93e9cd7da07a588d24f7c207dc8f45",
+        "passed": 40,
+        "failed": 18,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.6.0",
+            "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833"
+          },
+          "qiskit_aer": {
+            "version": "0.17.2",
+            "entry_sha256": "6988bb58a958d3d4ead7fe6b9ee54d30c81ecc5211fa0f8519e7ddcb6f3e68b8"
+          }
+        }
+      }
+    ],
+    "mixed_parameter_view": [
+      {
+        "profile": "main",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:01:22.230Z",
+        "terminal_sha256": "fc40aa95c6f0cd204ae7f5c01e3b92bcfb88c838421c3f468e977e7efc9c509d",
+        "peak_sampled_system_cpu": 18.4,
+        "junit_sha256": "690a8afb4e5a5dfdff7388d0b0b7428629a70897051a856154b29f1ccd727d96",
+        "origin_sha256": "ad5e5019fa83cc5a36780dd82fee040e308fb24432d87b526753e315d2e62dd8",
+        "environment_sha256": "9342313347d845e0e12cfc544d2d71517fd9985cb3520c648bbff26677102f51",
+        "passed": 101,
+        "failed": 0,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.4.1",
+            "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe"
+          }
+        }
+      },
+      {
+        "profile": "alternate",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:02:12.034Z",
+        "terminal_sha256": "41bc09d9fc7d8d2d5d98b22968d675454a36c4cb42d498f0cee1f56b15110fc8",
+        "peak_sampled_system_cpu": 60,
+        "junit_sha256": "09aeadb3bd3fa97af18c666da77dc0114bb8250073b450485475876864e77a04",
+        "origin_sha256": "c45274fea29a1222331eb3d12ba6808b12d5191bb5877609809d9107884c9f6a",
+        "environment_sha256": "f0d2c5190934b16ec7507168b93b0013d9c4922be430efdf5d0a8dfb6034679b",
+        "passed": 101,
+        "failed": 0,
+        "skipped": 0,
+        "reference_package_identities": {
+          "qiskit": {
+            "version": "2.6.0",
+            "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833"
+          }
+        }
+      }
+    ],
+    "offline_installation": [
+      {
+        "profile": "sdk-free",
+        "actual_exit": 0,
+        "signal": null,
+        "finish_utc": "2026-12-16T09:05:04.912Z",
+        "terminal_sha256": "c49f3775cfb7edb793625cc4ca59f275826a87729f92660cbcfd4ab20b370ed4",
+        "peak_sampled_system_cpu": 57.14,
+        "junit_sha256": "fe2fa37ef88c7d2cb37aac48a989a49cf0a5f31bdd5f0017e67c211f567936e6",
+        "origin_sha256": "e6b4b68d09e7dc59b3887fa37201e7d70b33387da0784a1f1ced5010c852697d",
+        "environment_sha256": "c716197bd525106462d4998697e5c5021fbf5908660d2684159f0035f17c657e",
+        "passed": 1468,
+        "failed": 0,
+        "skipped_require_sdk": 124
+      }
+    ]
+  },
+  "retained_attempts": [
+    {
+      "checkpoint": "goal-aer-directive-binding-before-20261216-1iuH2r",
+      "stage": "native-before-v1",
+      "detail": "Original source rejected the typed moment and classical row payloads as non-scalar parameters. Four public setters also reached an unsupported legacy append signature.",
+      "manifest_sha256": "c10e6857c6af6a6881b0acd2da8171bcd5a787de31ffee2898d15ee9fb24e8fb",
+      "controller_sha256": "f5e1f7fb7cba4b55eb6ee6c162d12984dc2f3f448b990eb68f28f2ecd7ae8ba9",
+      "runs": [
+        {
+          "profile": "main",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T08:52:10.537Z",
+          "terminal_sha256": "bde2d74e018a276ad947b528d46e79e4881077e196e01bd5bc23ce729285b703",
+          "peak_sampled_system_cpu": 15.57,
+          "junit_sha256": "df25d234728fcb9c4b97e24612f557d26112c0411c4fc855a45f6e97db2370f1",
+          "origin_sha256": "5d2cfb19760e69b7689f73ff6e4955952e3760d9b49aa010a2a5cf0f18315c75",
+          "environment_sha256": "de85323a577e89a29856e5dba634ba5638d310500c1a49ed0fcffa66ffc9c89f"
+        },
+        {
+          "profile": "alternate",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T08:52:42.264Z",
+          "terminal_sha256": "d7438ae5f63935364a383d3342284c323525cd180e303e7749d6bc39a2bea394",
+          "peak_sampled_system_cpu": 18.85,
+          "junit_sha256": "5ae926799a99eff64a5c60ecdc1d92f22919321e9b4b577627c4e7f823f9aa52",
+          "origin_sha256": "5d2cfb19760e69b7689f73ff6e4955952e3760d9b49aa010a2a5cf0f18315c75",
+          "environment_sha256": "3a673f3e12aefe433e12d3df3495ac9dba1545b13d75829f28c37f940fd2e299"
+        }
+      ]
+    },
+    {
+      "checkpoint": "goal-aer-directive-binding-r1-20261216-Zfkhey",
+      "stage": "native-focus-v1",
+      "detail": "New fixtures observed typed result wrappers and the historical c0-first direct result. The final witnesses read the real arrays and verify both result coordinate conventions without changing either convention.",
+      "manifest_sha256": "c5f20973b8474b9f55e83b5bce43b318fa2470fd654edff167425f0ee3393d09",
+      "controller_sha256": "aed6defb1b2747c3ef2cff372ef46a4335f3df681611645a400c6cabef512862",
+      "runs": [
+        {
+          "profile": "main",
+          "actual_exit": 1,
+          "signal": null,
+          "finish_utc": "2026-12-16T08:55:14.234Z",
+          "terminal_sha256": "758ac3baa6f16b15bba83eebbe80eb3a6077a97aa740829d09770c0d95819d0d",
+          "peak_sampled_system_cpu": 54.62,
+          "junit_sha256": "13c5e77c183a4337f952350cdb6dc623d83e911d73633a278ea485e819844c01",
+          "origin_sha256": "e97a8d0034c3cd0815620d517773da483947ca78519a4d68ab4505b24e16926a",
+          "environment_sha256": "4a58e7bb5d0008774673341391420f4828f1352fdb2a732850be7fc300cd9111"
+        }
+      ]
+    }
+  ],
+  "retained_actual_reference_failures": [
+    [
+      "tests.aer_public_saves.test_bound_directive_payloads",
+      "test_bound_correlated_readout_keeps_rows_measurement_order_and_reversed_cargs[0.0-11]"
+    ],
+    [
+      "tests.aer_public_saves.test_bound_directive_payloads",
+      "test_bound_correlated_readout_keeps_rows_measurement_order_and_reversed_cargs[3.141592653589793-10]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-0-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-0-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-1-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-1-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-2-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-2-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-3-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[False-3-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-0-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-0-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-1-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-1-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-2-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-2-qargs1]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-3-qargs0]"
+    ],
+    [
+      "tests.aer_readout.reference_instruction_cases",
+      "test_actual_public_classical_roerror_instruction_application[True-3-qargs1]"
+    ]
+  ],
+  "new_complete_contracts": 0,
+  "whole_strict_suite_accepted": false,
+  "function_denominator_closed": false,
+  "previous_frozen_complete_contracts": 495,
+  "scopes_overlap": true,
+  "new_hardware_tasks": 0,
+  "full_register_recollected": false,
+  "core_changes_in_this_publication": false
+}

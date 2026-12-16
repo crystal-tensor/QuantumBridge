@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="engineering-page-updated-at" content="2026-12-16T04:03:14.056Z">
+  <meta name="engineering-page-updated-at" content="2026-12-16T10:00:20.857Z">
   <meta name="description" content="QuantumBridge 工程验收：逐函数证据、严格失败与真实任务收据。">
   <title>QuantumBridge · 工程进展</title>
   <link rel="icon" href="./assets/ecosystem-icon.svg">
@@ -11,13 +11,15 @@
 </head>
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
-    <strong>12 月 15 日工程进展：已按完整合同验收 495 项，前十模块冻结入口 440 条</strong>
+    <strong>12 月 16 日工程进展：已按完整合同验收 495 项，前十模块冻结入口 440 条</strong>
     <p data-current-local-native="495" data-current-local-target="440" data-local-source="c99c83cc1c990189d9d045f0d2a0addd9ed883f840ad14a4136bc3de78c8105c">本批新增 PennyLane 的 <code>FermiA</code>、<code>FermiC</code> 各自的构造和 <code>adjoint</code>，共四个完整方法合同。完整复数矩阵、三种映射和实际电路已验证；整个类、继承方法和顶层别名不计入。</p>
     <p>验收登记于 <time datetime="2026-12-15T09:44:32.085487+00:00">12 月 15 日 17:44（北京时间）</time>。979 个既有正式范围、188 个独立 SDK 范围逐例复核，原有 45 个正式失败组与 30 个独立参考失败组保留。夸父最新历史收据保持原日期 2026-11-19，本批未新增真机任务。</p>
     <p data-owner-sprint="20261201" data-owner-extension="20261215"><strong>前十项独立门槛：0 / 10。</strong>冻结清单需分别达到 50%，最低合计 6,809 条；已验收 440 条，合计还差 6,369 条。本轮期限为 12 月 17 日 13:25（北京时间）；未发现能在此期限内全部达标的验证路径。完整目标截止 2027-05-11 23:59（北京时间）不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261215-contracts495-fermi-ladders.json.gz" download>下载本批验收摘要及逐模块差距（JSON.gz）</a>。</p>
     <p data-engineering-observation="20261216-0600"><strong>12 月 16 日早间工程观察：</strong>OpenFermion 的 5 个旋转入口已在当前源码验证矩阵执行、符号参数、求导和 QPY 往返。三套环境各通过 176 项定向测试；各自更宽的回归仍有 4 个原有失败，两套 SDK 对照的 <code>float32</code> 差异仍待解决。本批未新增完整验收；495 项为此前已登记的完整合同。此观察不刷新完整清单时间。<a data-current-observer-report href="./src/progress/data/observer-20261216-0600-openfermion.json" download>下载验证摘要和证据哈希</a>。</p>
-    <p data-engineering-daily="20261215-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-15T18:00:22+08:00">12 月 15 日 18:00:22（北京时间）</time>，495 项完整合同，较上一日检的 480 项增加 15 项；前十模块冻结入口由 426 增至 440 条。<a data-current-daily-report href="./src/progress/data/daily-20261215-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261214-1800.json" download>上一份日检记录</a>。日检不刷新科学证据时间。</p>
-    <p>下方逐函数清单与模块图按本次源码重新采集。首月的完整分母和严格测试未闭合；旧验收、独立参考和历史硬件证据仍保留原始时间与范围。</p>
+    <p data-engineering-observation="20261216-aer-binding"><strong>12 月 16 日 Aer 局部验证：</strong>带类型的状态设置、观测量和噪声指令已接通参数绑定、Native IR 往返及 Primitives V2。两套 Native 源码环境及无上游 SDK 安装环境各通过 1,468 项定向用例；两套实际 Aer 0.17.2 对照各通过 40 项，保留 18 项显式读出失败。<a href="./src/progress/data/observer-20261216-aer-binding.json" download>下载验证范围和退出回执哈希</a>。这些结果不计入新增完整合同。</p>
+    <p data-engineering-observation="20261216-aer-model"><strong>Aer 噪声模型：</strong>验证了标签绑定、噪声应用顺序、复数 Kraus 与紧凑 Pauli–Lindblad 模型的保存、恢复和执行。两套 Native 源码环境及无上游 SDK 安装环境各通过 1,481 项，另有 124 项需上游 SDK 的用例未在隔离环境运行。同版 Aer 的两套对照各通过 47 项（含 7 项新模型用例），保留原 18 项失败；这些范围有重叠。<a href="./src/progress/data/observer-20261216-aer-model.json" download>下载逐环境验证摘要</a>。尚未验收后端校准导入或完整类兼容。</p>
+    <p data-engineering-daily="20261216-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-16T18:00:19+08:00">12 月 16 日 18:00:19（北京时间）</time>。上一日检为 495 项完整合同，今天新增完整合同 0 项，仍为 495 项；前十模块冻结入口仍为 440 条。上述 Aer 局部用例不计为新增完整合同。<a data-current-daily-report href="./src/progress/data/daily-20261216-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261215-1800.json" download>上一份日检记录</a>。</p>
+    <p>本次更新发布观察和日检；下方完整清单与模块图沿用已核验的冻结快照。首月的完整分母和严格测试未闭合；旧验收、独立参考和历史硬件证据仍保留原始时间与范围。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
       <ul>
@@ -93,7 +95,9 @@
       <p>工作区证据不等于完整验收的发布版交付。完整函数分母尚未封闭；450 MiB 进展数据与 1 GB 全站门禁不放宽。仅更新工程页白名单，保留远端其他内容。旧失败不删除，Studio 和非必要页面开发继续暂停。</p>
     </details>
   </aside>
-  <div id="engineering-app" aria-busy="true"><p class="loading">正在读取工程快照…</p></div>
-  <script type="module" src="./src/progress/main.js?observer=publication-clock-20261216"></script>
+  <div id="engineering-app" aria-busy="true">
+    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/16 18:00:20</span></span><br>正在读取工程快照…</p>
+  </div>
+  <script type="module" src="./src/progress/main.js?observer=publication-clock-fallback-20261216"></script>
 </body>
 </html>
