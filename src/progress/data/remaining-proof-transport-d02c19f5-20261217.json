@@ -1,0 +1,18 @@
+{
+  "original_bundle_sha256": "5d08c545a62b49498973f4470715ab5127c47a71f451cb12e9c3be96b47dd8a1",
+  "original_bytes": 2630930,
+  "compact_bundle_sha256": "c393acd0466145c360ccc06b3c6eeefcc985a04af9d63ce88aaa5cddfef4c33e",
+  "compact_bytes": 2506342,
+  "saved_bytes": 124588,
+  "original_raw_sha256": "a295ab89f292167ab1e0bc3d07774fb0893ee329fa3ee32d4d6690324fe0251d",
+  "compact_raw_sha256": "c80d2a933c73294f137c7dd18d70f84961b8a72901f7365e8dfcd7b3d931ac5e",
+  "canonical_value_sha256": "06c26d3c84087b5baafd21a40694f001cd531cb5b60db9e6f97e0e56ac7d83e6",
+  "original_bytes_retained": true,
+  "original_ids_hashes_dates_receipts_values_retained": true,
+  "Python_integer_and_float_types_retained": true,
+  "original_case_or_assertion_changes": false,
+  "historical_records_modified": false,
+  "old_failures_deleted": false,
+  "native_function_credit": 0,
+  "transport_reencoding_is_not_a_new_scientific_experiment": true
+}
