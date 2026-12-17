@@ -1,0 +1,46 @@
+{
+  "state": "AUDITED_CANDIDATE_EXACT_DELTA_INTEGRATED_CONTRACT_REGISTRATION_PENDING",
+  "checkpoint": "goal-established-requal-d02c19f5-20261217-FkzFTa",
+  "recorded_at": "2026-12-17T12:57:55.792Z",
+  "prior_source_fingerprint": "517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0",
+  "source_fingerprint": "d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4",
+  "source_manifest_sha256": "504609be2112f1c9687c4662ce360d359a801f517ed3833ff0ffe3441da66207",
+  "files": {
+    "quantumbridge/primitives/packed_bits.py": "242b0c9b5d942994a15e0b998fb762c8bf1865af5e108e8d4704420701600177",
+    "quantumbridge/primitives/packed_statistics.py": "dc793d1c9b83ac6c28511ef80cb5346ecba4f9bfe46d7bc6aad57dacd39b9b99",
+    "quantumbridge/qml/observable_operations.py": "5d411dee05091a09ae79b3ea82c0bf6fb989c6bf1254b4c0d6a12c5312944f58",
+    "tests/primitives/test_packed_statistics_protocol.py": "d27f2efe3d4ed335f14b171853e3ef750556a6ac9d0564f249557f69fcadd73f",
+    "tests/primitives/test_native_packed_statistics_resources.py": "ecfee6dd06b1c9b3f6fbebcba9b77aacbef65243c66f8add5eb5680657c3da48",
+    "tests/primitives/test_packed_statistics_selection_contract.py": "2396f86c0fd2f7bde735cdbc3730eae0d57fb2480ca786fd27aaf7ed63495b27",
+    "tests/primitives/test_native_packed_statistics_selection_resources.py": "f9d9ba46fd0884ab15647e5b5adee28ca5eb1c4239a8b76985815bc793f2383a",
+    "tests/qml/test_native_sparse_annotation_dependency.py": "fd1007910214436ad88064f5cd599fb658aeb5a07bef49858be5f63a5184f59d",
+    "tests/qml/test_fixed_sparse_reference_contract.py": "9457c08a3d80663955167e1c7117ead05da3aeb7b02ac03706f3ad40bbe20438"
+  },
+  "audit_receipt_sha256": "6973fadac8b2b9b9079c1fff9f7d20bd2f4b07756cb8877db358d5b14c787b20",
+  "exact_live_source_matches_frozen_candidate": true,
+  "original_test_files_unchanged": 3013,
+  "original_frozen_only_missing_test_files_preserved": [
+    "tests/openfermion_modes/test_public_constraint_projection_reference.py",
+    "tests/openfermion_modes/test_public_measurement_coordinates_reference.py"
+  ],
+  "new_test_files": 6,
+  "original_assertions_modified_this_batch": false,
+  "candidate_requalified_native_contract_ids": 192,
+  "candidate_requalified_frozen_target_ids": 149,
+  "current_function_review_registration_pending": true,
+  "new_independent_functions": 0,
+  "primary_cross_abi_child_still_unadmitted": true,
+  "full_statistics_contract_gaps_retained": [
+    "zero logical width behavior",
+    "nonphysical negative-width error categories"
+  ],
+  "whole_strict_suite_accepted": false,
+  "denominator_closed": false,
+  "new_hardware_tasks": 0,
+  "source_pushed": false,
+  "pages_published": false,
+  "forecast": "HIGH_RISK_UNVERIFIED",
+  "goal_complete": false,
+  "goal_before_sha256": "d8b9895968a760bfc06c9feae6add7fb668a47adad9657d2194c438f3b5fb890",
+  "goal_after_sha256": "ddb198a9544bbf37004379fffd68021c80b1fb5432fd87edb45c7f5f02ab4a89"
+}

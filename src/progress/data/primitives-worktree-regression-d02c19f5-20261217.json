@@ -1,0 +1,37 @@
+{
+  "receipts": [
+    {
+      "profile": "main",
+      "counts": {
+        "passed": 2036
+      },
+      "source_fingerprint": "d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4",
+      "receipt_sha256": "c5d0d5b3c674387c2da43e82c01d03ab5ac1dad50241d2bcd905e429eefc6615",
+      "terminal_sha256": "c7d066ee6cce47b63a209da49aaab7464bb3c37e029ce4f1a28f0b3d418c5527",
+      "actual_exit": 0,
+      "pid_matched": true,
+      "sdk_imports_absent": true,
+      "source_matched_before_and_after": true,
+      "maximum_sampled_system_cpu": 15.107913669064743,
+      "finishedAt": "2026-12-17T12:59:17.071Z"
+    },
+    {
+      "profile": "alternate",
+      "counts": {
+        "passed": 2036
+      },
+      "source_fingerprint": "d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4",
+      "receipt_sha256": "4895ea83b8bf7a831c0239e10a61dc9e2ef08edb25c3eb209b5c64bb00a0c232",
+      "terminal_sha256": "eeb5d504f67df38c9202fc9422d36f9745259b6e7fb96c8d2515dead5319c3ff",
+      "actual_exit": 0,
+      "pid_matched": true,
+      "sdk_imports_absent": true,
+      "source_matched_before_and_after": true,
+      "maximum_sampled_system_cpu": 20.85714285714285,
+      "finishedAt": "2026-12-17T12:59:49.076Z"
+    }
+  ],
+  "scope": "New regression files physically executed in the actual worktree; supplemental, not whole-suite acceptance",
+  "new_function_credit": 0,
+  "finishedAt": "2026-12-17T12:59:49.082Z"
+}

@@ -1,0 +1,67 @@
+{
+  "source_fingerprint": "d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4",
+  "source_manifest_sha256": "504609be2112f1c9687c4662ce360d359a801f517ed3833ff0ffe3441da66207",
+  "review_index_before_sha256": "1a15dd442285d3a16c1dec7a51f338d65f29741b433dcf6b1436533ae1ae16ad",
+  "review_index_after_sha256": "7546a65944ee9be7e5c114ae1b615520e71ccdf6d6b1ec5b42ade4d536bae14f",
+  "review_observations_before": 84526,
+  "review_observations_after": 84683,
+  "review_observations_added": 157,
+  "verification_index_unchanged_sha256": "19fa3d07384c7b8c204d0057782d134a80c096bc908bc73acf7ad4bfdc3cb09d",
+  "requalified_existing_native_contract_ids": 84,
+  "requalified_existing_frozen_target_ids": 73,
+  "current_native_contract_ids": 192,
+  "current_frozen_module_entries": 149,
+  "new_independent_native_functions": 0,
+  "new_target_functions": 0,
+  "count_unit": "distinct_per_entry_contract_ids_not_independently_deduplicated_callable_definitions",
+  "all_old_review_and_execution_history_retained": true,
+  "exact_new_reviews_read_back": true,
+  "proof": "current-established-contract-requalification-d02c19f5-20261217.json",
+  "proof_sha256": "a7d837c5518741a16713c7df0e74b9d9bac7f5650ccd2b7eb4ee6bbb15457513",
+  "evidence_bundle_file": "function-established-contracts-d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4-20261217.json.gz",
+  "evidence_bundle_sha256": "f9043bb14756112b3e4638d214d0fa553f9d00c2d38498031ea5b19b341a8f1d",
+  "original_assertions_changed": false,
+  "all_495_historical_contracts_requalified": false,
+  "whole_strict_suite_accepted": false,
+  "denominator_closed": false,
+  "new_hardware_tasks": 0,
+  "source_pushed": false,
+  "pages_published": false,
+  "rejected_metadata_probes": [
+    {
+      "stage": "sdk-definitions-v1",
+      "base": "main",
+      "exit": 1,
+      "terminal_sha256": "bcfd8fe6c2590e4a3b925b83768fcfa855c394ac92a4eaff8867f8d94f65640b",
+      "accepted_as_test_verification": false
+    },
+    {
+      "stage": "sdk-definitions-v1",
+      "base": "alternate",
+      "exit": 1,
+      "terminal_sha256": "9c5cec3c966c0983987f5ed3fbeee3a6c5b4487b75877cf0d4fd0f989cca3574",
+      "accepted_as_test_verification": false
+    },
+    {
+      "stage": "closure-v1",
+      "base": "main",
+      "exit": 1,
+      "terminal_sha256": "dceed465ac0e2be21384988c50097a69dadeb80a35427154f904347515e1ecea",
+      "accepted_as_test_verification": false
+    },
+    {
+      "stage": "closure-v2",
+      "base": "main",
+      "exit": 1,
+      "terminal_sha256": "a57dcf6501dfef5669acc64a43a26745998960ce0388f5ac1dc214108a1fff67",
+      "accepted_as_test_verification": false
+    },
+    {
+      "stage": "closure-v3",
+      "base": "main",
+      "exit": 1,
+      "terminal_sha256": "1da77364d0a1f3f2ef1323e5fad8e6f2023d40700048c0b55171d8f9b7076a1d",
+      "accepted_as_test_verification": false
+    }
+  ]
+}

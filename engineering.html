@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="engineering-page-updated-at" content="2026-12-17T10:22:08.750Z">
+  <meta name="engineering-page-updated-at" content="2026-12-17T13:19:38.484Z">
   <meta name="description" content="QuantumBridge 工程验收：逐函数证据、严格失败与真实任务收据。">
   <title>QuantumBridge · 工程进展</title>
   <link rel="icon" href="./assets/ecosystem-icon.svg">
@@ -12,11 +12,22 @@
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
  <p><strong>12 月 17 日工程更新：当前源码已复验 192 项合同，149 条冻结目标入口</strong></p>
- <p data-current-local-native="192" data-current-local-target="149" data-local-source="517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0">本批恢复 Qiskit 线路构建、量子信息、Primitives 任务与结果容器的 84 项既有 Native 合同、73 条冻结 Qiskit 入口；此前同源码的 108 项共享协议合同保留。不是新增 84 个独立函数，也不是完整库通过。</p>
+ <p data-current-local-native="192" data-current-local-target="149" data-local-source="d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4">packed 统计与稀疏类型注解导入修复已合入本地主工作区。108 项共享协议和 84 项 Qiskit 既有合同均在同一新源码指纹下重新验收，保留 149 条冻结目标入口；不是新增 192 个独立函数，也不是完整库通过。</p>
+ <p>合同登记于 <time datetime="2026-12-17T13:08:13.002Z">2026/12/17 21:08:13</time>（北京时间）。19 个科学测试进程均正常退出；两个固定 Qiskit 版本、Native 和实际 SDK-free 安装分别验证。另有 2 个 SDK-only 和 1 个安装包定义身份观察进程；元数据观察不计函数验收。</p>
+ <p>复验保留全部原数学输入、容差、资源和测试断言；主工作区原有 3,013 个测试文件哈希未变，两个原先已缺失的冻结测试文件没有擅自恢复。历史失败、三条缺少冻结来源哈希的别名、跨 ABI 子进程未准入记录及零宽度统计差异分别保留。历史 495 项不能直接视为当前源码通过。</p>
+ <p><strong>前十项各 50% 仍未达标：</strong>当前 PennyLane 76 条、Qiskit 73 条，其余八项暂无当前完整合同计数；0 / 10 项达标，距原冻结门槛合计仍差 6,660 条。完整分母未封闭、全套严格验收未完成，2027-05-11 硬截止不变，交付风险仍为高风险、未验证。</p>
+ <p>集成后实际工作区两套 Native 环境各通过 2,036 条新增回归用例，未导入上游 SDK；这是补充验证，不替代全库严格门禁。</p>
+ <p>源码集成回执保留集成瞬间“待登记”的原状态；后续登记已由<a href="./src/progress/data/current-established-contract-registration-d02c19f5-20261217.json" download>Qiskit 登记回执</a>和<a href="./src/progress/data/shared-protocol-contract-registration-d02c19f5-20261217.json" download>共享协议登记回执</a>分别确认，不回写早先观察的时间或状态。</p>
+ <p><a data-current-acceptance-report href="./src/progress/data/core-update-20261217-qiskit-192-d02c19f5.json.gz" download>下载当前验收摘要、逐模块差距与收据索引（JSON.gz）</a> · <a data-current-function-proof href="./src/progress/data/function-established-contracts-d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4-20261217.json.gz" download>Qiskit 逐入口合同证据（JSON.gz）</a> · <a href="./src/progress/data/function-shared-protocol-contracts-d02c19f5fb91b9c352562ad27e4b3a20b2867a6d1dd236b5a8a27f419c0663c4-20261217.json.gz" download>共享协议逐入口合同证据（JSON.gz）</a> · <a href="./src/progress/data/current-established-contract-requalification-d02c19f5-20261217.json" download>Qiskit 核对报告</a> · <a href="./src/progress/data/shared-protocol-contract-requalification-d02c19f5-20261217.json" download>共享协议核对报告</a> · <a href="./src/progress/data/primitives-source-integration-d02c19f5-20261217.json" download>精确源码集成回执</a> · <a href="./src/progress/data/primitives-worktree-regression-d02c19f5-20261217.json" download>集成后实际工作区验证</a> · <a href="./src/progress/data/current-qiskit-scientific-requalification-d02c19f5-20261217.json.gz" download>19 个 Qiskit 测试进程与原合同关联（JSON.gz）</a>。</p>
+ <details><summary>当前源码：前十项冻结入口与距 50% 差额</summary><ul><li><code>openfermion</code>：0 / 80；门槛 40，仍差 40。</li><li><code>pennylane</code>：76 / 5835；门槛 2918，仍差 2842。</li><li><code>plugins / plugin-adjacent discovery</code>：0 / 19；门槛 10，仍差 10。</li><li><code>qiskit</code>：73 / 3915；门槛 1958，仍差 1885。</li><li><code>qiskit_aer</code>：0 / 464；门槛 232，仍差 232。</li><li><code>qiskit_algorithms</code>：0 / 715；门槛 358，仍差 358。</li><li><code>qiskit_ibm_runtime</code>：0 / 693；门槛 347，仍差 347。</li><li><code>qiskit_nature</code>：0 / 913；门槛 457，仍差 457。</li><li><code>qml</code>：0 / 858；门槛 429，仍差 429。</li><li><code>qml top-level</code>：0 / 120；门槛 60，仍差 60。</li></ul></details>
+ <p><strong>页面时间与证据时间分开：</strong>工程页更新时间使用本次实际发布时间；下方完整清单与模块图仍是 12 月 15 日的历史快照，不冒充当前源码全部复验。夸父历史证据仍为 2026-11-19，本批没有新真机或收费任务。观察页发布不等于完整核心交付。</p>
+ <details id="historical-engineering-publications-qiskit"><summary>历史验收与观察（保留原日期，不作为当前源码通过）</summary>
+ <p><strong>12 月 17 日工程更新：当前源码已复验 192 项合同，149 条冻结目标入口</strong></p>
+ <p data-historical-local-native="192" data-historical-local-target="149" data-local-source="517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0">本批恢复 Qiskit 线路构建、量子信息、Primitives 任务与结果容器的 84 项既有 Native 合同、73 条冻结 Qiskit 入口；此前同源码的 108 项共享协议合同保留。不是新增 84 个独立函数，也不是完整库通过。</p>
  <p>合同登记于 <time datetime="2026-12-17T10:19:22.487Z">2026/12/17 18:19:22</time>（北京时间）。19 个科学测试进程均正常退出；两个固定 Qiskit 版本、Native 和实际 SDK-free 安装分别验证。另有 2 个 SDK-only 和 1 个安装包定义身份观察进程；元数据观察不计函数验收。</p>
  <p>复验保留全部原数学输入、容差、资源和测试断言；历史失败、三条缺少冻结来源哈希的别名及初次启动错误分别保留。历史 495 项不能直接视为当前源码通过。</p>
  <p><strong>前十项各 50% 仍未达标：</strong>当前 PennyLane 76 条、Qiskit 73 条，其余八项暂无当前完整合同计数；0 / 10 项达标，距原冻结门槛合计仍差 6,660 条。完整分母未封闭、全套严格验收未完成，2027-05-11 硬截止不变，交付风险仍为高风险、未验证。</p>
- <p><a data-current-acceptance-report href="./src/progress/data/core-update-20261217-qiskit-192-517fef4c.json.gz" download>下载当前验收摘要、逐模块差距与收据索引（JSON.gz）</a> · <a data-current-function-proof href="./src/progress/data/function-established-contracts-517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0-20261217.json.gz" download>下载本批 157 条逐入口审查与冻结合同证据（JSON.gz）</a> · <a href="./src/progress/data/current-established-contract-requalification-517fef4c-20261217.json" download>合同核对报告</a> · <a href="./src/progress/data/current-qiskit-scientific-requalification-517fef4c-20261217.json.gz" download>19 个实际测试进程与原合同关联（JSON.gz）</a>。</p>
+ <p><a data-historical-acceptance-report href="./src/progress/data/core-update-20261217-qiskit-192-517fef4c.json.gz" download>下载当前验收摘要、逐模块差距与收据索引（JSON.gz）</a> · <a data-historical-function-proof href="./src/progress/data/function-established-contracts-517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0-20261217.json.gz" download>下载本批 157 条逐入口审查与冻结合同证据（JSON.gz）</a> · <a href="./src/progress/data/current-established-contract-requalification-517fef4c-20261217.json" download>合同核对报告</a> · <a href="./src/progress/data/current-qiskit-scientific-requalification-517fef4c-20261217.json.gz" download>19 个实际测试进程与原合同关联（JSON.gz）</a>。</p>
  <details><summary>当前源码：前十项冻结入口与距 50% 差额</summary><ul><li><code>openfermion</code>：0 / 80；门槛 40，仍差 40。</li><li><code>pennylane</code>：76 / 5835；门槛 2918，仍差 2842。</li><li><code>plugins / plugin-adjacent discovery</code>：0 / 19；门槛 10，仍差 10。</li><li><code>qiskit</code>：73 / 3915；门槛 1958，仍差 1885。</li><li><code>qiskit_aer</code>：0 / 464；门槛 232，仍差 232。</li><li><code>qiskit_algorithms</code>：0 / 715；门槛 358，仍差 358。</li><li><code>qiskit_ibm_runtime</code>：0 / 693；门槛 347，仍差 347。</li><li><code>qiskit_nature</code>：0 / 913；门槛 457，仍差 457。</li><li><code>qml</code>：0 / 858；门槛 429，仍差 429。</li><li><code>qml top-level</code>：0 / 120；门槛 60，仍差 60。</li></ul></details>
  <p><strong>页面时间与证据时间分开：</strong>工程页更新时间使用本次实际发布时间；下方完整清单与模块图仍是 12 月 15 日的历史快照，不冒充当前源码全部复验。夸父历史证据仍为 2026-11-19，本批没有新真机或收费任务。观察页发布不等于完整核心交付。</p>
  <details id="historical-engineering-publications-qiskit"><summary>历史验收与观察（保留原日期，不作为当前源码通过）</summary>
@@ -125,9 +136,10 @@
     </details>
   </details>
   </details>
+ </details>
  </aside>
   <div id="engineering-app" aria-busy="true">
-    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/17 18:22:08</span></span><br>正在读取工程快照…</p>
+    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/17 21:19:38</span></span><br>正在读取工程快照…</p>
   </div>
   <script type="module" src="./src/progress/main.js?observer=current-source-20261217-517fef4c"></script>
 </body>
