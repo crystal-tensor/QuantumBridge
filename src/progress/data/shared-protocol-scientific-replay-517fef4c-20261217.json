@@ -1,0 +1,170 @@
+{
+  "source_fingerprint": "517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0",
+  "source_manifest_sha256": "c5ad51f3c2badae20e4dc9f2bac98b3b2e76f8e90699cf7f1a22e49021bd53f5",
+  "execution_plan_sha256": "23b4ed292fdb68ac0c684e3abcd5e60e7ff3aa64ade25b10bbb0433ed16e14c8",
+  "selected_original_reviews_sha256": "3d7f1e81f9d4736a7056993ac134b079760bac6c4622770b05ea56a4e67122bf",
+  "runs": [
+    {
+      "cohort": "main-native",
+      "profile": "main",
+      "stage": "native-v1",
+      "counts": {
+        "passed": 1367
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:07:48.355Z",
+      "terminal_sha256": "db36ffdcda7f00dafe3e0d57d19459351295060fa4d9b19f2d78b7b096d0e900",
+      "junit_sha256": "6e7e3214a5419dbd3573453e60daf741b1dbd03793e37c420f57acd2175de672",
+      "environment_sha256": "94b87ae00f0d426693396f3a77d1d7e216ec9a84027ebeb0195df357f385c55f",
+      "maximum_sampled_system_cpu": 63.16,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "alternate-native",
+      "profile": "alternate",
+      "stage": "native-v1",
+      "counts": {
+        "passed": 1367
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:09:27.476Z",
+      "terminal_sha256": "3c1343b2384e8cd1b986adbea436e4f0c991160393656303043e5d3ee72b416c",
+      "junit_sha256": "efee1f08f78216b9131f425233816369f2d46a49bf6d825fd77cb6bcf2d556c4",
+      "environment_sha256": "ed6fbf1b150e7906940300f5d6544a7b70510416cd27e708f30fee605c360687",
+      "maximum_sampled_system_cpu": 50,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "main-reference",
+      "profile": "main-arrow25-reference-v1",
+      "stage": "reference-v1",
+      "counts": {
+        "passed": 1027
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:10:05.003Z",
+      "terminal_sha256": "9710feb3a522a5688840bfe53d0babeec7dd7f4717519eb6d49a0436844703d3",
+      "junit_sha256": "e2136959de5ed014a5df464ffcd8afa012bb2355d578e9a9f152b18d4ef9dae6",
+      "environment_sha256": "2e96d34e2755215d49333ad686b159e0872eaa85634ab9adff9fad7d8752f24f",
+      "maximum_sampled_system_cpu": 38.21,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "alternate-reference",
+      "profile": "alternate-arrow25-reference-v1",
+      "stage": "reference-v1",
+      "counts": {
+        "passed": 1027
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:10:41.429Z",
+      "terminal_sha256": "141eaf99b17f40aa1c7793308c97263338555be3bf2a8301442de3a3f6f38288",
+      "junit_sha256": "f5f7c06e50b077632fbf7dcaaecee3dea15a789910352c80f1e869f616e31cf0",
+      "environment_sha256": "f8562230a1e2d09823cb32b7f7011b49f0987b2b2f3a9d12d901b697777804e4",
+      "maximum_sampled_system_cpu": 29.17,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "sdk-free-installed",
+      "profile": "sdk-free-installed-v1",
+      "stage": "installed-v1",
+      "counts": {
+        "passed": 1218
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:12:21.997Z",
+      "terminal_sha256": "a1f6247bb55047b52aa7f9c1611570fd60d75c40c3d720627f404e29f9ba1cc3",
+      "junit_sha256": "ab6223fb04dc439afb378d30df75f7a6e90e35d8dfac435e5cf38c07f71b7e07",
+      "environment_sha256": "6c44edd5f2bb22e72042a951db6bd65389d1b8be9984aa9ef5edd8f4411e7690",
+      "maximum_sampled_system_cpu": 47.11,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "sdk-free-native",
+      "profile": "sdk-free",
+      "stage": "sdkfree-source-v1",
+      "counts": {
+        "passed": 140
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:12:53.983Z",
+      "terminal_sha256": "27ac803dd65b640553595d75ed3039b5b872285f6e637413832ec813963fcd29",
+      "junit_sha256": "8b8d146c75b5c88cdebb698db7bd29466fff1d7ee105fe7c47d047708e4123b9",
+      "environment_sha256": "8031e3b541e038cc42609bcc617643ad441690eb18b755059340de295d056c0e",
+      "maximum_sampled_system_cpu": 16.42,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "sdk-free-installed-plain",
+      "profile": "sdk-free",
+      "stage": "installed-plain-v1",
+      "counts": {
+        "passed": 121
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:13:25.927Z",
+      "terminal_sha256": "b6a2239460daab0609d99220e5706a58ea71362bf6e305dad56ee11cb9276ed1",
+      "junit_sha256": "345cce0533a149c60056976de41febc4113f6fbe625c2e269fc3198d1c26d6f5",
+      "environment_sha256": "f81bcae4d7bbe200b9b5c8447f2eb8c5358a13b36c9b89124ef1163f3085bfa6",
+      "maximum_sampled_system_cpu": 56.67,
+      "pauses": 0,
+      "sdk_only": false
+    },
+    {
+      "cohort": "main-pure",
+      "profile": "main-arrow25-reference-v1",
+      "stage": "pure-v1",
+      "counts": {
+        "passed": 178
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:13:59.799Z",
+      "terminal_sha256": "6708f74efab03bc3f3b327318c8259c501294df9e933635af28d90589bc43598",
+      "junit_sha256": "79d31943c37f936b697eef512ff3720053776fca0f4f837aa917d3f2b8289560",
+      "environment_sha256": "6694e3fa5c2825b4216d625d8836acc6bdab708b9395fec1089e392ba57b1daa",
+      "maximum_sampled_system_cpu": 24.14,
+      "pauses": 0,
+      "sdk_only": true
+    },
+    {
+      "cohort": "alternate-pure",
+      "profile": "alternate-arrow25-reference-v1",
+      "stage": "pure-v1",
+      "counts": {
+        "passed": 178
+      },
+      "actual_exit": 0,
+      "finished_at": "2026-12-17T09:14:33.243Z",
+      "terminal_sha256": "3e4bad865bf586d9a6b77299f61c22c07c149d5d9c41564d21f3a6e2b0cf5545",
+      "junit_sha256": "d6e661c7bb815e75f5af381ba70580e1fd3054764509899401acbffed61a43ca",
+      "environment_sha256": "403fde68e1804052fd4ca67799bbf1552c2250305f6675b361ff96c29e42918d",
+      "maximum_sampled_system_cpu": 22.22,
+      "pauses": 0,
+      "sdk_only": true
+    }
+  ],
+  "canonical_verification_sha256": "6a5c1f52415fac71519148568b34770649ee9e6a072ea00a8d84f03874449ba7",
+  "sdk_only_verification_sha256": "92e5d03b64153bcbda465cb4d2472a5bca07dbf8ff4fc23c201ce5b06e8c1d18",
+  "all_selected_cases_passed": true,
+  "original_assertions_changed": false,
+  "original_mathematics_and_tolerances_changed": false,
+  "current_complete_native_contract_count_unchanged": 0,
+  "new_complete_function_acceptances": 0,
+  "contract_requalification_pending": true,
+  "remaining_scope_reviews": [
+    "per-clause original environment roles including legacy queue policy",
+    "original optional SDK definition identities",
+    "per-function axes and target mapping"
+  ],
+  "whole_strict_suite_accepted": false,
+  "denominator_closed": false,
+  "new_hardware_tasks": 0,
+  "source_pushed": false,
+  "pages_published": false
+}

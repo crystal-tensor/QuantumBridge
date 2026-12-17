@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="engineering-page-updated-at" content="2026-12-16T22:00:26.286Z">
+  <meta name="engineering-page-updated-at" content="2026-12-17T09:41:29.319Z">
   <meta name="description" content="QuantumBridge 工程验收：逐函数证据、严格失败与真实任务收据。">
   <title>QuantumBridge · 工程进展</title>
   <link rel="icon" href="./assets/ecosystem-icon.svg">
@@ -11,16 +11,34 @@
 </head>
 <body>
   <aside class="publication-note" id="current-engineering-summary" aria-label="当前工程验收摘要">
-    <p data-engineering-observation="20261217-0600"><strong>12 月 17 日 06:00 档工程观察：</strong>Qiskit <code>BitArray</code> 的布尔数组构造、位切片、shot 切片和寄存器拼接：三套 Native／安装环境各通过 855 项，两套固定 Qiskit 对照逐项匹配 56 个观察输入。上游批次 <code>concatenate</code> 的 4 个负轴失败仍保留。 Runtime 执行时段与 Native 采样结果的组合已验证，三套环境各通过 74 项；夸父 Baihua 提交与结果路径各通过 37 项离线测试，未向真机提交任务。<a data-current-morning-report href="./src/progress/data/observer-20261217-0600.json" download>下载本次观察、源码指纹和退出回执</a>。</p>
+    <strong>12 月 17 日工程更新：当前源码已复验 108 项合同，76 条冻结目标入口</strong>
+    <p data-current-local-native="108" data-current-local-target="76" data-local-source="517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0">覆盖 Wires、队列、Shots、Tracker、Fermi/Pauli 与 QuantumScript。108 是既有入口在当前源码下的完整合同复验，不是新增 108 个独立函数；历史 495 项及此前源码的 210 项不能直接视为本次源码通过。</p>
+    <p>证据登记于 <time datetime="2026-12-17T09:25:56.433Z">2026/12/17 17:25:56（北京时间）</time>。主、备 Native 各通过 1,367 项，真实 SDK 对照各通过 1,027 项；SDK-free 安装组通过 1,218 项。各组有交叠，不相加成全套通过。另有独立 SDK-only、Legacy 队列、资源释放与双前端组合检查。</p>
+    <p>已修复旧格式测量线路的字节兼容回归，保留显式谱、标签类型和正负零。两套环境各通过原 5,455 项组合及 339 项定向检查，SDK-free 新安装调用通过 339 项。本次没有修改原测试断言、数学输入、容差、工作量或 Hessian 限制。</p>
+    <p><strong>前十项各 50% 尚未达标：</strong>当前源码有 76 条已复验冻结入口，均属 PennyLane；0 / 10 项达标，距原冻结门槛合计尚差 6,733 条。旧失败、异常进程和三条缺少来源哈希的别名继续保留。完整分母尚未封闭，2027-05-11 硬截止不变，交付风险仍为高风险、未验证。</p>
+    <p><a data-current-acceptance-report href="./src/progress/data/core-update-20261217-shared-protocol-517fef4c.json.gz" download>下载当前验收摘要、逐模块差距与回执索引（JSON.gz）</a> · <a data-current-function-proof href="./src/progress/data/function-shared-protocol-contracts-517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0-20261217.json.gz" download>下载 184 条审查记录及冻结合同证据（JSON.gz）</a> · <a href="./src/progress/data/shared-protocol-contract-requalification-517fef4c-20261217.json" download>合同审查报告</a>。</p>
+    <details id="latest-frozen-module-progress"><summary>当前源码：前十项冻结入口与距 50% 差额</summary><ul><li><code>openfermion</code>：0 / 80，距本项 50% 差 40 条</li>
+<li><code>pennylane</code>：76 / 5,835，距本项 50% 差 2,842 条</li>
+<li><code>plugins / plugin-adjacent discovery</code>：0 / 19，距本项 50% 差 10 条</li>
+<li><code>qiskit</code>：0 / 3,915，距本项 50% 差 1,958 条</li>
+<li><code>qiskit_aer</code>：0 / 464，距本项 50% 差 232 条</li>
+<li><code>qiskit_algorithms</code>：0 / 715，距本项 50% 差 358 条</li>
+<li><code>qiskit_ibm_runtime</code>：0 / 693，距本项 50% 差 347 条</li>
+<li><code>qiskit_nature</code>：0 / 913，距本项 50% 差 457 条</li>
+<li><code>qml</code>：0 / 858，距本项 50% 差 429 条</li>
+<li><code>qml top-level</code>：0 / 120，距本项 50% 差 60 条</li></ul></details>
+    <p><strong>清单与实验日期分别保留：</strong>下方模块图及完整函数清单仍是 12 月 15 日的历史快照，不代表当前源码全部复验。页面更新时间单独显示，不将旧采集或旧测试改成今天。夸父历史证据仍为 2026-11-19；本批没有新真机或收费任务。此更新不是提前完成的 18:00 日检，也不是完整核心发布验收。</p>
+    <details id="historical-engineering-publications"><summary>历史验收与观察记录（原日期保留，不作为当前源码通过）</summary>
+    <p data-engineering-observation="20261217-0600"><strong>12 月 17 日 06:00 档工程观察：</strong>Qiskit <code>BitArray</code> 的布尔数组构造、位切片、shot 切片和寄存器拼接：三套 Native／安装环境各通过 855 项，两套固定 Qiskit 对照逐项匹配 56 个观察输入。上游批次 <code>concatenate</code> 的 4 个负轴失败仍保留。 Runtime 执行时段与 Native 采样结果的组合已验证，三套环境各通过 74 项；夸父 Baihua 提交与结果路径各通过 37 项离线测试，未向真机提交任务。<a data-historical-morning-report href="./src/progress/data/observer-20261217-0600.json" download>下载本次观察、源码指纹和退出回执</a>。</p>
     <p>以上是定向验证，不计新增完整合同，不刷新完整清单时间。4 项 TensorFlow 缓存混合求导失败仍未关闭；前十模块没有可验证的全部达标路径，原期限不变。</p>
     <strong>12 月 16 日工程进展：已按完整合同验收 495 项，前十模块冻结入口 440 条</strong>
-    <p data-current-local-native="495" data-current-local-target="440" data-local-source="c99c83cc1c990189d9d045f0d2a0addd9ed883f840ad14a4136bc3de78c8105c">本批新增 PennyLane 的 <code>FermiA</code>、<code>FermiC</code> 各自的构造和 <code>adjoint</code>，共四个完整方法合同。完整复数矩阵、三种映射和实际电路已验证；整个类、继承方法和顶层别名不计入。</p>
+    <p data-historical-local-native="495" data-historical-local-target="440" data-local-source="c99c83cc1c990189d9d045f0d2a0addd9ed883f840ad14a4136bc3de78c8105c">本批新增 PennyLane 的 <code>FermiA</code>、<code>FermiC</code> 各自的构造和 <code>adjoint</code>，共四个完整方法合同。完整复数矩阵、三种映射和实际电路已验证；整个类、继承方法和顶层别名不计入。</p>
     <p>验收登记于 <time datetime="2026-12-15T09:44:32.085487+00:00">12 月 15 日 17:44（北京时间）</time>。979 个既有正式范围、188 个独立 SDK 范围逐例复核，原有 45 个正式失败组与 30 个独立参考失败组保留。夸父最新历史收据保持原日期 2026-11-19，本批未新增真机任务。</p>
-    <p data-owner-sprint="20261201" data-owner-extension="20261215"><strong>前十项独立门槛：0 / 10。</strong>冻结清单需分别达到 50%，最低合计 6,809 条；已验收 440 条，合计还差 6,369 条。本轮期限为 12 月 17 日 13:25（北京时间）；未发现能在此期限内全部达标的验证路径。完整目标截止 2027-05-11 23:59（北京时间）不变。<a data-current-acceptance-report href="./src/progress/data/core-update-20261215-contracts495-fermi-ladders.json.gz" download>下载本批验收摘要及逐模块差距（JSON.gz）</a>。</p>
-    <p data-engineering-observation="20261216-0600"><strong>12 月 16 日早间工程观察：</strong>OpenFermion 的 5 个旋转入口已在当前源码验证矩阵执行、符号参数、求导和 QPY 往返。三套环境各通过 176 项定向测试；各自更宽的回归仍有 4 个原有失败，两套 SDK 对照的 <code>float32</code> 差异仍待解决。本批未新增完整验收；495 项为此前已登记的完整合同。此观察不刷新完整清单时间。<a data-current-observer-report href="./src/progress/data/observer-20261216-0600-openfermion.json" download>下载验证摘要和证据哈希</a>。</p>
+    <p data-owner-sprint="20261201" data-owner-extension="20261215"><strong>前十项独立门槛：0 / 10。</strong>冻结清单需分别达到 50%，最低合计 6,809 条；已验收 440 条，合计还差 6,369 条。本轮期限为 12 月 17 日 13:25（北京时间）；未发现能在此期限内全部达标的验证路径。完整目标截止 2027-05-11 23:59（北京时间）不变。<a data-historical-acceptance-report href="./src/progress/data/core-update-20261215-contracts495-fermi-ladders.json.gz" download>下载本批验收摘要及逐模块差距（JSON.gz）</a>。</p>
+    <p data-engineering-observation="20261216-0600"><strong>12 月 16 日早间工程观察：</strong>OpenFermion 的 5 个旋转入口已在当前源码验证矩阵执行、符号参数、求导和 QPY 往返。三套环境各通过 176 项定向测试；各自更宽的回归仍有 4 个原有失败，两套 SDK 对照的 <code>float32</code> 差异仍待解决。本批未新增完整验收；495 项为此前已登记的完整合同。此观察不刷新完整清单时间。<a data-historical-observer-report href="./src/progress/data/observer-20261216-0600-openfermion.json" download>下载验证摘要和证据哈希</a>。</p>
     <p data-engineering-observation="20261216-aer-binding"><strong>12 月 16 日 Aer 局部验证：</strong>带类型的状态设置、观测量和噪声指令已接通参数绑定、Native IR 往返及 Primitives V2。两套 Native 源码环境及无上游 SDK 安装环境各通过 1,468 项定向用例；两套实际 Aer 0.17.2 对照各通过 40 项，保留 18 项显式读出失败。<a href="./src/progress/data/observer-20261216-aer-binding.json" download>下载验证范围和退出回执哈希</a>。这些结果不计入新增完整合同。</p>
     <p data-engineering-observation="20261216-aer-model"><strong>Aer 噪声模型：</strong>验证了标签绑定、噪声应用顺序、复数 Kraus 与紧凑 Pauli–Lindblad 模型的保存、恢复和执行。两套 Native 源码环境及无上游 SDK 安装环境各通过 1,481 项，另有 124 项需上游 SDK 的用例未在隔离环境运行。同版 Aer 的两套对照各通过 47 项（含 7 项新模型用例），保留原 18 项失败；这些范围有重叠。<a href="./src/progress/data/observer-20261216-aer-model.json" download>下载逐环境验证摘要</a>。尚未验收后端校准导入或完整类兼容。</p>
-    <p data-engineering-daily="20261216-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-16T18:00:19+08:00">12 月 16 日 18:00:19（北京时间）</time>。上一日检为 495 项完整合同，今天新增完整合同 0 项，仍为 495 项；前十模块冻结入口仍为 440 条。上述 Aer 局部用例不计为新增完整合同。<a data-current-daily-report href="./src/progress/data/daily-20261216-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261215-1800.json" download>上一份日检记录</a>。</p>
+    <p data-engineering-daily="20261216-1800"><strong>最近一次 18:00 工程日检：</strong><time datetime="2026-12-16T18:00:19+08:00">12 月 16 日 18:00:19（北京时间）</time>。上一日检为 495 项完整合同，今天新增完整合同 0 项，仍为 495 项；前十模块冻结入口仍为 440 条。上述 Aer 局部用例不计为新增完整合同。<a data-historical-daily-report href="./src/progress/data/daily-20261216-1800.json" download>下载日检记录</a>；<a href="./src/progress/data/daily-20261215-1800.json" download>上一份日检记录</a>。</p>
     <p>本次更新发布观察和日检；下方完整清单与模块图沿用已核验的冻结快照。首月的完整分母和严格测试未闭合；旧验收、独立参考和历史硬件证据仍保留原始时间与范围。</p>
     <details id="latest-frozen-module-progress">
       <summary>前十项：当前验收数与距 50% 差额</summary>
@@ -52,7 +70,7 @@
     <p>下方模块图和逐函数清单已重新采集。历史测试、运行时清点及真机收据保留各自的原始日期；今日清单不是对这些证据的重跑。</p>
     <p><a href="./src/progress/data/core-update-20261215-contracts480-channel-integrated.json.gz" download>上一份线上验收摘要：480 项</a>。</p>
     <p><a href="./src/progress/data/core-update-20261215-contracts491-packed-coefficients.json.gz" download>上一份线上验收摘要：491 项</a>。</p>
-    <details data-current-contracts="270" data-current-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
+    <details data-historical-contracts="270" data-historical-native-contracts="319" data-previous-contracts="264" data-new-contracts="6" data-contract-source="833da1d2e45bd6274700f0c58801073f36211fdcb6234c31289896967c8d82ce" data-checkpoint-phase="historical-contracts"><summary>查看历史完整快照、旧验收摘要及严格失败</summary>
       <p>12 月 5 日完整快照：319 项 Native 合同、270 条目标入口。12 月 11 日曾验收 381 项完整合同。这些都不是当前数字。</p>
       <p>12 月 5 日清单原始文件：<a href="https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/ac60e192bfe97bab675074d418a0439c46c4890c/src/progress/data/native.json.gz">Native</a> · <a href="https://raw.githubusercontent.com/crystal-tensor/QuantumBridge/ac60e192bfe97bab675074d418a0439c46c4890c/src/progress/data/target.json.gz">目标 API</a>。</p>
       <p><a href="./src/progress/data/core-update-20261215-contracts480-channel-candidate.json.gz" download>12 月 15 日早间通道候选验证回执</a>。</p>
@@ -96,10 +114,11 @@
       <p>完整清单采用有界分片和不可变共享数组，保留每个原记录与顺序。打包和恢复不增加函数验收，也不刷新科学实验日期。运行时清点和夸父证据保留原采集时间；夸父历史收据仍为 2026-11-19。本批不调用硬件或收费任务、不升级 SDK、不创建 tag 或 release。</p>
       <p>工作区证据不等于完整验收的发布版交付。完整函数分母尚未封闭；450 MiB 进展数据与 1 GB 全站门禁不放宽。仅更新工程页白名单，保留远端其他内容。旧失败不删除，Studio 和非必要页面开发继续暂停。</p>
     </details>
+  </details>
   </aside>
   <div id="engineering-app" aria-busy="true">
-    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/17 06:00:26</span></span><br>正在读取工程快照…</p>
+    <p class="loading"><span class="page-update">工程页更新时间（北京时间） <span data-loading-page-updated-at>2026/12/17 17:41:29</span></span><br>正在读取工程快照…</p>
   </div>
-  <script type="module" src="./src/progress/main.js?observer=publication-clock-fallback-20261216"></script>
+  <script type="module" src="./src/progress/main.js?observer=current-source-20261217-517fef4c"></script>
 </body>
 </html>

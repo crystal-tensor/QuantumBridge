@@ -1,7 +1,7 @@
 import { domains, directions } from "../framework/data.js";
 import { resources, engineeringReviewDownload, resourceHref } from "../framework/resources.js?observer=20261119-review";
 import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename } from "./model.js?manifest=contracts254-native303-2750019a-20261204";
-import { verifiedJSON, verifiedEvidence } from "./transport.js?http=bundle-20261205";
+import { verifiedJSON, verifiedEvidence } from "./transport.js?http=range-budget-20261217";
 import { snapshotDownload } from "./snapshot-download.js?observer=bundle-20261205";
 import { scheduleIconLibrary } from "../icon-library.js";
 import { restoreMigrationPool } from "./migration-pool.js?observer=delivery-20261123";

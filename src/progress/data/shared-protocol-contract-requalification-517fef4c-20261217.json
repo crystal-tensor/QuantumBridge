@@ -1,0 +1,1631 @@
+{
+  "source_fingerprint": "517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0",
+  "source_manifest_sha256": "c5ad51f3c2badae20e4dc9f2bac98b3b2e76f8e90699cf7f1a22e49021bd53f5",
+  "original_selected_reviews_sha256": "3d7f1e81f9d4736a7056993ac134b079760bac6c4622770b05ea56a4e67122bf",
+  "scientific_replay_proof_sha256": "476996900c1f2dda8aaab53b42e122a87ae25095420aca9b470f2dc96d218af2",
+  "scientific_processes": [
+    {
+      "cohort": "main-native",
+      "terminal_sha256": "db36ffdcda7f00dafe3e0d57d19459351295060fa4d9b19f2d78b7b096d0e900",
+      "actual_exit": 0,
+      "cases": 1367
+    },
+    {
+      "cohort": "alternate-native",
+      "terminal_sha256": "3c1343b2384e8cd1b986adbea436e4f0c991160393656303043e5d3ee72b416c",
+      "actual_exit": 0,
+      "cases": 1367
+    },
+    {
+      "cohort": "main-reference",
+      "terminal_sha256": "9710feb3a522a5688840bfe53d0babeec7dd7f4717519eb6d49a0436844703d3",
+      "actual_exit": 0,
+      "cases": 1027
+    },
+    {
+      "cohort": "alternate-reference",
+      "terminal_sha256": "141eaf99b17f40aa1c7793308c97263338555be3bf2a8301442de3a3f6f38288",
+      "actual_exit": 0,
+      "cases": 1027
+    },
+    {
+      "cohort": "sdk-free-installed",
+      "terminal_sha256": "a1f6247bb55047b52aa7f9c1611570fd60d75c40c3d720627f404e29f9ba1cc3",
+      "actual_exit": 0,
+      "cases": 1218
+    },
+    {
+      "cohort": "sdk-free-native",
+      "terminal_sha256": "27ac803dd65b640553595d75ed3039b5b872285f6e637413832ec813963fcd29",
+      "actual_exit": 0,
+      "cases": 140
+    },
+    {
+      "cohort": "sdk-free-installed-plain",
+      "terminal_sha256": "b6a2239460daab0609d99220e5706a58ea71362bf6e305dad56ee11cb9276ed1",
+      "actual_exit": 0,
+      "cases": 121
+    },
+    {
+      "cohort": "main-legacy-policy",
+      "terminal_sha256": "67cdec34be17cda34d9260b3efbde24fb2e4076bde9cd4d1dd452c607ac966d6",
+      "actual_exit": 0,
+      "cases": 2
+    },
+    {
+      "cohort": "alternate-legacy-policy",
+      "terminal_sha256": "a611bd7f51ac107ffe0508924b4bea7cff0eb8aa8b30db53ed852ad90d905f09",
+      "actual_exit": 0,
+      "cases": 2
+    },
+    {
+      "cohort": "main-extra-axes",
+      "terminal_sha256": "a6416bc1fb44e3f427f1248e055efafc0788e0b2b3512ad3380b99c725b5739d",
+      "actual_exit": 0,
+      "cases": 61
+    },
+    {
+      "cohort": "alternate-extra-axes",
+      "terminal_sha256": "8d1aaa57cb573feb7914a8e6aa953ba1ec4b48ba5172aa0bf2058a992e2e55f8",
+      "actual_exit": 0,
+      "cases": 61
+    },
+    {
+      "cohort": "sdk-free-extra-axes",
+      "terminal_sha256": "0bdef9d38dfc02d61709effbb2513d573a599d6faa054a2f29058098f0abc4e8",
+      "actual_exit": 0,
+      "cases": 61
+    },
+    {
+      "cohort": "main-capabilities-sdk-only",
+      "terminal_sha256": "71f51980a1c1f99fa96e556a46db4962fc14da03e03a182f3e84d7cf05727dff",
+      "actual_exit": 0,
+      "cases": 48
+    },
+    {
+      "cohort": "alternate-capabilities-sdk-only",
+      "terminal_sha256": "36a3980920db486a694e1bbb87253535e505994c002808e61803cb2b55ad1a17",
+      "actual_exit": 0,
+      "cases": 48
+    },
+    {
+      "cohort": "main-original-sdk-only",
+      "terminal_sha256": "6708f74efab03bc3f3b327318c8259c501294df9e933635af28d90589bc43598",
+      "actual_exit": 0,
+      "cases": 178
+    },
+    {
+      "cohort": "alternate-original-sdk-only",
+      "terminal_sha256": "3e4bad865bf586d9a6b77299f61c22c07c149d5d9c41564d21f3a6e2b0cf5545",
+      "actual_exit": 0,
+      "cases": 178
+    }
+  ],
+  "current_definition_processes": [
+    {
+      "profile": "main",
+      "terminal_sha256": "1e590de267bfd3f99fd94b7270c8e7a3f6443c64830301e8224dca23b4feb7bd",
+      "observations_sha256": "e17573b821b884b7b3d298c374474533bd92662f43aff794f26f5c2db7dc676a",
+      "symbols": 187,
+      "optional_accessors": 50,
+      "distribution_record_sha256": "905050c4a8dfd47cc31c6b967fe89fb655d8245e318adff8fdb3455dc0f3718a"
+    },
+    {
+      "profile": "alternate",
+      "terminal_sha256": "aee49471f3de82dad5bb229c454052c7603320b9d85509dddaec929944ac8ad8",
+      "observations_sha256": "374a8c81d6ff776c4949bcc37f75cc5df285acc9833cb05c7a3cbeb700d53091",
+      "symbols": 187,
+      "optional_accessors": 50,
+      "distribution_record_sha256": "59cab2fa59609fb55dca9828c339e164ba86880b98fc342ceca6d7d98b00a53c"
+    },
+    {
+      "profile": "sdk-free",
+      "terminal_sha256": "b5eb6859fe34f6fc042ee03ffb647d3c093fc6f96bd641d5b91b719cb477fb21",
+      "observations_sha256": "b18c3b991ec62b811b1ad93d05a25e9c8620937c521af47dece9ffec7d13a37d",
+      "symbols": 108,
+      "optional_accessors": 0,
+      "distribution_record_sha256": "4f98d85d89c9881b372f0c7671a1c6f9153bfc3ab807637972bb8b02662f5057"
+    }
+  ],
+  "axes": [
+    {
+      "id": "quantumbridge.fermi.FermiWord.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.to_string",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiWord.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiWord.to_string",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiWord.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.__add__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.__add__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.all_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.all_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.contains_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.contains_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.difference",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.difference",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.index",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.index",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.indices",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.indices",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.intersection",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.intersection",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.labels",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.labels",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.map",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.map",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.select_random",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.select_random",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.shared_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.shared_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.subset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.subset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.symmetric_difference",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.symmetric_difference",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.toarray",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.toarray",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.tolist",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.tolist",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.toset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.toset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.union",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.union",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.wires.Wires.unique_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.wires.Wires.unique_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__hash__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__str__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__repr__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__copy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__deepcopy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiWord.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiWord.__setitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__hash__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__str__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__repr__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__copy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__deepcopy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliWord.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.__setitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.devices.tracker.Tracker",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.devices.tracker.Tracker.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.__enter__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.__exit__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.reset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.devices.tracker.Tracker.reset",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.devices.tracker.Tracker.update",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.execution.tracker.Tracker.record",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.devices.tracker.Tracker.record",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.ShotCopies",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.measurements.shots.ShotCopies",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.ShotCopies.__str__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.ShotCopies.__repr__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__iter__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.bins",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.measurements.shots.Shots.bins",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__bool__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__hash__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__repr__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__str__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__copy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__deepcopy__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.__mul__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.measurements.shots.Shots.__mul__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.num_copies",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.measurements.shots.Shots.num_copies",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.public_shots.Shots.has_partitioned_shots",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.measurements.shots.Shots.has_partitioned_shots",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.WrappedObj",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.WrappedObj",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.WrappedObj.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.WrappedObj.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.WrappedObj.__hash__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.WrappedObj.__eq__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.WrappedObj.__repr__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingError",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingError",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.__enter__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.__exit__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.__setitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.__contains__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.append",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.append",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.remove",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.remove",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.update_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.update_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.get_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.get_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.items",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.items",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.AnnotatedQueue.queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.AnnotatedQueue.queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.add_active_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.add_active_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.remove_active_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.remove_active_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.active_context",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.active_context",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.recording",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.recording",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.append",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.append",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.remove",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.remove",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.update_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.update_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.get_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.get_info",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.QueuingManager.stop_recording",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.QueuingManager.stop_recording",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.queuing.process_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.queuing.process_queue",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.circuit",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.circuit",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.__len__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.__iter__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.__getitem__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.num_preps",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.num_preps",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 0,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.op_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.op_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.samples_computational_basis",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.samples_computational_basis",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.num_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.num_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.observables",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.observables",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.data",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.data",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.num_params",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.num_params",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.get_operation",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.get_operation",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.commutes_with",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliWord.commutes_with",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.pauli_rep",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliWord.pauli_rep",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliWord.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliWord.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliSentence.pauli_rep",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliSentence.pauli_rep",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.pauli.PauliSentence.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.pauli.pauli_arithmetic.PauliSentence.wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.obs_sharing_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.obs_sharing_wires",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.obs_sharing_wires_id",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.obs_sharing_wires_id",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.qml.script.QuantumScript.get_parameters",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.tape.qscript.QuantumScript.get_parameters",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiA.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiA.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiA.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiA.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiC.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiC.__init__",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "quantumbridge.fermi.FermiC.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    },
+    {
+      "id": "pennylane.fermi.fermionic.FermiC.adjoint",
+      "all_original_case_clauses_passed": true,
+      "all_axis_file_hashes_current": true,
+      "optional_sdk_only_clause_count": 2,
+      "legacy_policy_specific_evidence_preserved": true
+    }
+  ],
+  "requalified_native_ids": [
+    "quantumbridge.execution.tracker.Tracker",
+    "quantumbridge.execution.tracker.Tracker.__enter__",
+    "quantumbridge.execution.tracker.Tracker.__exit__",
+    "quantumbridge.execution.tracker.Tracker.__init__",
+    "quantumbridge.execution.tracker.Tracker.record",
+    "quantumbridge.execution.tracker.Tracker.reset",
+    "quantumbridge.execution.tracker.Tracker.update",
+    "quantumbridge.fermi.FermiA.__init__",
+    "quantumbridge.fermi.FermiA.adjoint",
+    "quantumbridge.fermi.FermiC.__init__",
+    "quantumbridge.fermi.FermiC.adjoint",
+    "quantumbridge.fermi.FermiWord.__copy__",
+    "quantumbridge.fermi.FermiWord.__deepcopy__",
+    "quantumbridge.fermi.FermiWord.__hash__",
+    "quantumbridge.fermi.FermiWord.__repr__",
+    "quantumbridge.fermi.FermiWord.__setitem__",
+    "quantumbridge.fermi.FermiWord.__str__",
+    "quantumbridge.fermi.FermiWord.adjoint",
+    "quantumbridge.fermi.FermiWord.to_string",
+    "quantumbridge.fermi.FermiWord.update",
+    "quantumbridge.fermi.FermiWord.wires",
+    "quantumbridge.pauli.PauliSentence.pauli_rep",
+    "quantumbridge.pauli.PauliSentence.wires",
+    "quantumbridge.pauli.PauliWord.__copy__",
+    "quantumbridge.pauli.PauliWord.__deepcopy__",
+    "quantumbridge.pauli.PauliWord.__hash__",
+    "quantumbridge.pauli.PauliWord.__repr__",
+    "quantumbridge.pauli.PauliWord.__setitem__",
+    "quantumbridge.pauli.PauliWord.__str__",
+    "quantumbridge.pauli.PauliWord.commutes_with",
+    "quantumbridge.pauli.PauliWord.pauli_rep",
+    "quantumbridge.pauli.PauliWord.update",
+    "quantumbridge.pauli.PauliWord.wires",
+    "quantumbridge.qml.public_shots.ShotCopies",
+    "quantumbridge.qml.public_shots.ShotCopies.__repr__",
+    "quantumbridge.qml.public_shots.ShotCopies.__str__",
+    "quantumbridge.qml.public_shots.Shots.__bool__",
+    "quantumbridge.qml.public_shots.Shots.__copy__",
+    "quantumbridge.qml.public_shots.Shots.__deepcopy__",
+    "quantumbridge.qml.public_shots.Shots.__hash__",
+    "quantumbridge.qml.public_shots.Shots.__iter__",
+    "quantumbridge.qml.public_shots.Shots.__mul__",
+    "quantumbridge.qml.public_shots.Shots.__repr__",
+    "quantumbridge.qml.public_shots.Shots.__str__",
+    "quantumbridge.qml.public_shots.Shots.bins",
+    "quantumbridge.qml.public_shots.Shots.has_partitioned_shots",
+    "quantumbridge.qml.public_shots.Shots.num_copies",
+    "quantumbridge.qml.queuing.AnnotatedQueue.__contains__",
+    "quantumbridge.qml.queuing.AnnotatedQueue.__enter__",
+    "quantumbridge.qml.queuing.AnnotatedQueue.__exit__",
+    "quantumbridge.qml.queuing.AnnotatedQueue.__getitem__",
+    "quantumbridge.qml.queuing.AnnotatedQueue.__setitem__",
+    "quantumbridge.qml.queuing.AnnotatedQueue.append",
+    "quantumbridge.qml.queuing.AnnotatedQueue.get_info",
+    "quantumbridge.qml.queuing.AnnotatedQueue.items",
+    "quantumbridge.qml.queuing.AnnotatedQueue.queue",
+    "quantumbridge.qml.queuing.AnnotatedQueue.remove",
+    "quantumbridge.qml.queuing.AnnotatedQueue.update_info",
+    "quantumbridge.qml.queuing.QueuingError",
+    "quantumbridge.qml.queuing.QueuingManager.active_context",
+    "quantumbridge.qml.queuing.QueuingManager.add_active_queue",
+    "quantumbridge.qml.queuing.QueuingManager.append",
+    "quantumbridge.qml.queuing.QueuingManager.get_info",
+    "quantumbridge.qml.queuing.QueuingManager.recording",
+    "quantumbridge.qml.queuing.QueuingManager.remove",
+    "quantumbridge.qml.queuing.QueuingManager.remove_active_queue",
+    "quantumbridge.qml.queuing.QueuingManager.stop_recording",
+    "quantumbridge.qml.queuing.QueuingManager.update_info",
+    "quantumbridge.qml.queuing.WrappedObj",
+    "quantumbridge.qml.queuing.WrappedObj.__eq__",
+    "quantumbridge.qml.queuing.WrappedObj.__hash__",
+    "quantumbridge.qml.queuing.WrappedObj.__init__",
+    "quantumbridge.qml.queuing.WrappedObj.__repr__",
+    "quantumbridge.qml.queuing.process_queue",
+    "quantumbridge.qml.script.QuantumScript.__getitem__",
+    "quantumbridge.qml.script.QuantumScript.__iter__",
+    "quantumbridge.qml.script.QuantumScript.__len__",
+    "quantumbridge.qml.script.QuantumScript.circuit",
+    "quantumbridge.qml.script.QuantumScript.data",
+    "quantumbridge.qml.script.QuantumScript.get_operation",
+    "quantumbridge.qml.script.QuantumScript.get_parameters",
+    "quantumbridge.qml.script.QuantumScript.num_params",
+    "quantumbridge.qml.script.QuantumScript.num_preps",
+    "quantumbridge.qml.script.QuantumScript.num_wires",
+    "quantumbridge.qml.script.QuantumScript.obs_sharing_wires",
+    "quantumbridge.qml.script.QuantumScript.obs_sharing_wires_id",
+    "quantumbridge.qml.script.QuantumScript.observables",
+    "quantumbridge.qml.script.QuantumScript.op_wires",
+    "quantumbridge.qml.script.QuantumScript.samples_computational_basis",
+    "quantumbridge.wires.Wires.__add__",
+    "quantumbridge.wires.Wires.__getitem__",
+    "quantumbridge.wires.Wires.all_wires",
+    "quantumbridge.wires.Wires.contains_wires",
+    "quantumbridge.wires.Wires.difference",
+    "quantumbridge.wires.Wires.index",
+    "quantumbridge.wires.Wires.indices",
+    "quantumbridge.wires.Wires.intersection",
+    "quantumbridge.wires.Wires.labels",
+    "quantumbridge.wires.Wires.map",
+    "quantumbridge.wires.Wires.select_random",
+    "quantumbridge.wires.Wires.shared_wires",
+    "quantumbridge.wires.Wires.subset",
+    "quantumbridge.wires.Wires.symmetric_difference",
+    "quantumbridge.wires.Wires.toarray",
+    "quantumbridge.wires.Wires.tolist",
+    "quantumbridge.wires.Wires.toset",
+    "quantumbridge.wires.Wires.union",
+    "quantumbridge.wires.Wires.unique_wires"
+  ],
+  "requalified_target_ids": [
+    "pennylane.devices.tracker.Tracker",
+    "pennylane.devices.tracker.Tracker.__init__",
+    "pennylane.devices.tracker.Tracker.record",
+    "pennylane.devices.tracker.Tracker.reset",
+    "pennylane.devices.tracker.Tracker.update",
+    "pennylane.fermi.fermionic.FermiA.__init__",
+    "pennylane.fermi.fermionic.FermiA.adjoint",
+    "pennylane.fermi.fermionic.FermiC.__init__",
+    "pennylane.fermi.fermionic.FermiC.adjoint",
+    "pennylane.fermi.fermionic.FermiWord.adjoint",
+    "pennylane.fermi.fermionic.FermiWord.to_string",
+    "pennylane.fermi.fermionic.FermiWord.update",
+    "pennylane.fermi.fermionic.FermiWord.wires",
+    "pennylane.measurements.shots.ShotCopies",
+    "pennylane.measurements.shots.Shots.__mul__",
+    "pennylane.measurements.shots.Shots.bins",
+    "pennylane.measurements.shots.Shots.has_partitioned_shots",
+    "pennylane.measurements.shots.Shots.num_copies",
+    "pennylane.pauli.pauli_arithmetic.PauliSentence.pauli_rep",
+    "pennylane.pauli.pauli_arithmetic.PauliSentence.wires",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.commutes_with",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.pauli_rep",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.update",
+    "pennylane.pauli.pauli_arithmetic.PauliWord.wires",
+    "pennylane.queuing.AnnotatedQueue.__getitem__",
+    "pennylane.queuing.AnnotatedQueue.append",
+    "pennylane.queuing.AnnotatedQueue.get_info",
+    "pennylane.queuing.AnnotatedQueue.items",
+    "pennylane.queuing.AnnotatedQueue.queue",
+    "pennylane.queuing.AnnotatedQueue.remove",
+    "pennylane.queuing.AnnotatedQueue.update_info",
+    "pennylane.queuing.QueuingError",
+    "pennylane.queuing.QueuingManager.active_context",
+    "pennylane.queuing.QueuingManager.add_active_queue",
+    "pennylane.queuing.QueuingManager.append",
+    "pennylane.queuing.QueuingManager.get_info",
+    "pennylane.queuing.QueuingManager.recording",
+    "pennylane.queuing.QueuingManager.remove",
+    "pennylane.queuing.QueuingManager.remove_active_queue",
+    "pennylane.queuing.QueuingManager.stop_recording",
+    "pennylane.queuing.QueuingManager.update_info",
+    "pennylane.queuing.WrappedObj",
+    "pennylane.queuing.WrappedObj.__init__",
+    "pennylane.queuing.process_queue",
+    "pennylane.tape.qscript.QuantumScript.__getitem__",
+    "pennylane.tape.qscript.QuantumScript.circuit",
+    "pennylane.tape.qscript.QuantumScript.data",
+    "pennylane.tape.qscript.QuantumScript.get_operation",
+    "pennylane.tape.qscript.QuantumScript.get_parameters",
+    "pennylane.tape.qscript.QuantumScript.num_params",
+    "pennylane.tape.qscript.QuantumScript.num_preps",
+    "pennylane.tape.qscript.QuantumScript.num_wires",
+    "pennylane.tape.qscript.QuantumScript.obs_sharing_wires",
+    "pennylane.tape.qscript.QuantumScript.obs_sharing_wires_id",
+    "pennylane.tape.qscript.QuantumScript.observables",
+    "pennylane.tape.qscript.QuantumScript.op_wires",
+    "pennylane.tape.qscript.QuantumScript.samples_computational_basis",
+    "pennylane.wires.Wires.__add__",
+    "pennylane.wires.Wires.__getitem__",
+    "pennylane.wires.Wires.all_wires",
+    "pennylane.wires.Wires.contains_wires",
+    "pennylane.wires.Wires.difference",
+    "pennylane.wires.Wires.index",
+    "pennylane.wires.Wires.indices",
+    "pennylane.wires.Wires.intersection",
+    "pennylane.wires.Wires.labels",
+    "pennylane.wires.Wires.map",
+    "pennylane.wires.Wires.select_random",
+    "pennylane.wires.Wires.shared_wires",
+    "pennylane.wires.Wires.subset",
+    "pennylane.wires.Wires.symmetric_difference",
+    "pennylane.wires.Wires.toarray",
+    "pennylane.wires.Wires.tolist",
+    "pennylane.wires.Wires.toset",
+    "pennylane.wires.Wires.union",
+    "pennylane.wires.Wires.unique_wires"
+  ],
+  "requalified_native_contract_ids": 108,
+  "requalified_frozen_target_ids": 76,
+  "original_selected_review_rows": 187,
+  "admitted_review_rows": 184,
+  "unresolved_historical_aliases_retained": [
+    "plugins / plugin-adjacent discovery.Tracker",
+    "qml.devices.Tracker",
+    "qml.measurements.ShotCopies"
+  ],
+  "unresolved_alias_reason": "Original frozen display-name records have no static source hash; actual SDK object execution is not silently promoted into a new frozen source projection.",
+  "previous_current_native_contracts": 0,
+  "current_native_contract_ids": 108,
+  "previous_frozen_module_entries": 0,
+  "current_frozen_module_entries": 76,
+  "count_unit": "distinct_per_entry_contract_ids_not_new_or_independently_deduplicated_callable_definitions",
+  "new_independent_native_functions": 0,
+  "new_target_functions": 0,
+  "whole_strict_suite_accepted": false,
+  "denominator_closed": false,
+  "original_assertions_changed": false,
+  "new_hardware_tasks": 0,
+  "source_pushed": false,
+  "pages_published": false
+}

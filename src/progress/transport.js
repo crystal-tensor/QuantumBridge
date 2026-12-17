@@ -3,7 +3,8 @@ import { parseStructuredJSON } from "./structured-json.js?observer=relative-2026
 import { restoreEvidencePool, restoreShardedEvidencePool } from "./evidence-pool.js?observer=bundle-20261205";
 import { snapshotDownload, snapshotRecipe } from "./snapshot-download.js?observer=bundle-20261205";
 
-const CHUNK_BYTES = 1024 * 1024;
+// Some intermediaries stall on bodies over 512 KiB, even for static assets.
+const CHUNK_BYTES = 256 * 1024;
 const CONCURRENCY = 8;
 const DEFAULT_CONCURRENCY = 2;
 const REQUEST_TIMEOUT_MS = 60000;
@@ -119,7 +120,10 @@ export async function verifiedBytes(url, descriptor, { fetcher = globalThis.fetc
     async function worker() {
       while (cursor < chunks.length) {
         const index = cursor++, start = index * chunkBytes, end = Math.min(size - 1, start + chunkBytes - 1);
-        const chunk = await transferBytes(fetcher, target, { ...options, signal: controller.signal, headers: { Range: `bytes=${start}-${end}` } }, response => {
+        // Give each slice its own cache key, even when an intermediary ignores Range when caching.
+        const slice = new URL(target);
+        slice.searchParams.set("range", `${start}-${end}`);
+        const chunk = await transferBytes(fetcher, slice, { ...options, signal: controller.signal, headers: { Range: `bytes=${start}-${end}` } }, response => {
           if (response.status !== 206 || response.headers.get("content-range") !== `bytes ${start}-${end}/${size}`) throw new Error("Invalid artifact range response");
         });
         if (chunk.byteLength !== end - start + 1) throw new Error("Incomplete artifact range");

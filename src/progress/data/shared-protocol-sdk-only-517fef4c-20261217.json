@@ -1,0 +1,1582 @@
+{
+  "runs": [
+    {
+      "name": "shared-protocol-517fef4c-sdk-only-20261217--main",
+      "profile": "main-arrow25-reference-v1",
+      "sdk_only": true,
+      "recorded_at": "2026-12-17T09:13:59.799Z",
+      "Native_imported": false,
+      "source_fingerprint": "517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0",
+      "source_manifest_sha256": "c5ad51f3c2badae20e4dc9f2bac98b3b2e76f8e90699cf7f1a22e49021bd53f5",
+      "actual_exit": 0,
+      "counts": {
+        "passed": 178
+      },
+      "evidence_hash": "79d31943c37f936b697eef512ff3720053776fca0f4f837aa917d3f2b8289560",
+      "terminal_sha256": "6708f74efab03bc3f3b327318c8259c501294df9e933635af28d90589bc43598",
+      "actual_reference_identity_sha256": "0f38f49319b4a52b61ecbc0a4c1eb3e99461e0d80123e96a3e1632c66a1dbb56",
+      "reference_validation": {
+        "verified": true,
+        "configuration_id": "main-arrow25-reference-v1",
+        "decision_sha256": "8a681d990d029ab2912717f71abc8312861bfb75d334024300c00af4fc4818ff",
+        "receipt_sha256": "0f38f49319b4a52b61ecbc0a4c1eb3e99461e0d80123e96a3e1632c66a1dbb56",
+        "terminal_sha256": "4140930a84334b28f78943880726addc3e347a6760171be5edcfe16ac4b12dfb",
+        "environment_sha256": "6694e3fa5c2825b4216d625d8836acc6bdab708b9395fec1089e392ba57b1daa",
+        "required_sdks": [
+          "pennylane"
+        ],
+        "observed_sdks": [
+          "pennylane"
+        ],
+        "roots": {
+          "qiskit": {
+            "installed_version": "2.4.1",
+            "loaded": false,
+            "actual_version": null,
+            "entry_sha256": "96349691e282c6a55d3db72f71e2603801d8242344e65df9a28b88a73d2fdebe",
+            "distribution_metadata_sha256": "a74c06d5a841fb1fffd625a79616f364a67f92b8c0577333350bad0336832493"
+          },
+          "pennylane": {
+            "installed_version": "0.44.1",
+            "loaded": true,
+            "actual_version": "0.44.1",
+            "entry_sha256": "2565bcee01f73bdae7d078e9c55a05dc605ad404f9df777eb689637ec3c90645",
+            "distribution_metadata_sha256": "f7746ab5824ffa864b6364bc2e33447fb6a73ee21b74ffb313712205272b2e41"
+          },
+          "pyarrow": {
+            "installed_version": "25.0.1",
+            "loaded": true,
+            "actual_version": "25.0.1",
+            "entry_sha256": "04ef85e330eb3cda057b5f4f8e9c06891536bf06d7b26341d392153ecaa861e2",
+            "distribution_metadata_sha256": "12ed8d0988a6f7153fec923ee47b7fc1d6134463a86b1b89fa36f24c250163ff"
+          },
+          "tensorflow": {
+            "installed_version": "2.21.0",
+            "loaded": false,
+            "actual_version": null,
+            "entry_sha256": "db1e3500e6470e14dd70b8d1e0c376c1112b0d030de51f6cfe77155d8c5ecadd",
+            "distribution_metadata_sha256": "33f160692d5fd9690b644f5fa6a6cd05b3d5732f26c30ff1b8b6841b4cf2c04f"
+          },
+          "numpy": {
+            "installed_version": "2.4.6",
+            "loaded": true,
+            "actual_version": "2.4.6",
+            "entry_sha256": "92a46f791e453926d3292af2582b89995a289475f0eaaea71a949823200b838a",
+            "distribution_metadata_sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+          }
+        },
+        "sdk_reference_required": true,
+        "inter_op_threads": 1,
+        "native_exclusion_verified": true,
+        "runtime_controls_scope": "requested process controls, not observed framework pool sizes",
+        "scope": "core SDK and declared dependency root entries, not complete packages, optional plugins or function definitions",
+        "native_origin_verified_here": false,
+        "whole_sdk_equivalence_verified": false,
+        "full_function_accepted": false
+      },
+      "cases": [
+        {
+          "id": "tests.compat.test_historical_qml_namespace_execution::test_shot_copies_alias_is_used_by_the_real_shot_vector",
+          "status": "passed"
+        },
+        {
+          "id": "tests.compat.test_historical_qml_namespace_execution::test_tracker_alias_records_a_real_qnode_execution",
+          "status": "passed"
+        },
+        {
+          "id": "tests.device_capabilities_contracts.test_live_device_discovery::test_tracker_export_is_the_registry_device_tracker_and_counts_real_work[default.mixed]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.device_capabilities_contracts.test_live_device_discovery::test_tracker_export_is_the_registry_device_tracker_and_counts_real_work[default.qubit]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_adjoint_uses_public_orbital_metadata_without_mutating_the_word_key[FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_adjoint_uses_public_orbital_metadata_without_mutating_the_word_key[FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[128-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[128-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[True-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[True-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_binding_has_the_public_concrete_type_and_call_signature[FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_binding_has_the_public_concrete_type_and_call_signature[FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[0-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[0-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1000000000000000000000000000000-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1000000000000000000000000000000-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[127-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[127-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[128-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[128-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[67-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[67-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[False-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[False-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[True-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[True-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-1-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-1-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-3-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-3-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[0.0-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[0.0-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[1j-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[1j-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2.5-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2.5-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[None-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[None-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital10-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital10-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital7-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital7-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital8-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital8-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital9-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital9-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-bravyi_kitaev]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-jordan_wigner]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-parity_transform]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-bravyi_kitaev]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-jordan_wigner]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-parity_transform]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_symbolic_products_keep_wide_orbital_labels_without_a_dense_matrix",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_copy_and_roundtrip_have_distinct_source_ownership_contracts",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_parameter_view_exposes_the_live_matrix_owner_not_the_constructor_buffer",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.mixed-authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.mixed-roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.qubit-authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.qubit-roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[classical_shadow]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[density_matrix]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[shadow_expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[state]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_method_argument_names_match_actual_public_positional_and_keyword_calls",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[classical_shadow]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[density_matrix]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[shadow_expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[state]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_operation_wire_order_and_total_wire_count_do_not_sort_or_include_unobserved_labels",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_parameter_information_uses_actual_source_owners_and_circuit_positions",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[copy]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[deepcopy]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[pickle4]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[pickle5]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-3]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[0_0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[0_1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[1.2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[index8]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_authored_fixed_product_keeps_the_observable_owner_and_no_synthetic_parameter",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_computational_basis_flag_agrees_with_actual_finite_shot_query[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_computational_basis_flag_agrees_with_actual_finite_shot_query[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_num_wires_counts_public_operands_not_declared_but_unused_work_slots",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_op_wires_uses_control_and_target_order_without_work_or_measurement_wires",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[None]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[state1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[state2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_wire_and_observable_views_drive_entangled_measurements[authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_wire_and_observable_views_drive_entangled_measurements[roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_wire_workspaces::test_public_wire_count_keeps_workspace_available_to_controlled_execution",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_extra_positional_parameters_are_still_rejected",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[False-False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[False-True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[True-False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[True-True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_selected_arrays_drive_compiled_measurements_and_remain_live_after_sorted_rebinding",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_script_observable_overlap::test_controlled_entanglement_and_multiwire_observable_occurrences",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_uses_stored_support_and_not_a_pauli_sentence_tensor_product",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_pauli_sentence_operation_executes_independent_real_observable[default.mixed]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_pauli_sentence_operation_executes_independent_real_observable[default.qubit]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc3]",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "name": "shared-protocol-517fef4c-sdk-only-20261217--alternate",
+      "profile": "alternate-arrow25-reference-v1",
+      "sdk_only": true,
+      "recorded_at": "2026-12-17T09:14:33.243Z",
+      "Native_imported": false,
+      "source_fingerprint": "517fef4cfbab99aa5571e77c3e5738fa601ac2c89ae204178f3b092764a73cc0",
+      "source_manifest_sha256": "c5ad51f3c2badae20e4dc9f2bac98b3b2e76f8e90699cf7f1a22e49021bd53f5",
+      "actual_exit": 0,
+      "counts": {
+        "passed": 178
+      },
+      "evidence_hash": "d6e661c7bb815e75f5af381ba70580e1fd3054764509899401acbffed61a43ca",
+      "terminal_sha256": "3e4bad865bf586d9a6b77299f61c22c07c149d5d9c41564d21f3a6e2b0cf5545",
+      "actual_reference_identity_sha256": "dc55a38c46406de28f13ff27d5ca8cd2f6c03b12890f06b68d4a32f9b18d13c2",
+      "reference_validation": {
+        "verified": true,
+        "configuration_id": "alternate-arrow25-reference-v1",
+        "decision_sha256": "8a681d990d029ab2912717f71abc8312861bfb75d334024300c00af4fc4818ff",
+        "receipt_sha256": "dc55a38c46406de28f13ff27d5ca8cd2f6c03b12890f06b68d4a32f9b18d13c2",
+        "terminal_sha256": "3ca5f02c8d9c8937c3d4fdaa804b59c85e980d6796d043e194176efe96bbc26c",
+        "environment_sha256": "403fde68e1804052fd4ca67799bbf1552c2250305f6675b361ff96c29e42918d",
+        "required_sdks": [
+          "pennylane"
+        ],
+        "observed_sdks": [
+          "pennylane"
+        ],
+        "roots": {
+          "qiskit": {
+            "installed_version": "2.6.0",
+            "loaded": false,
+            "actual_version": null,
+            "entry_sha256": "5ef94be56c84e4f0f7e20a339b760873d6166f45b29b0b79f9b930b696164833",
+            "distribution_metadata_sha256": "c0f921fde61a59d43553f2d40859d680e543b1bf29731ba8d2866954fb6ee7b9"
+          },
+          "pennylane": {
+            "installed_version": "0.42.3",
+            "loaded": true,
+            "actual_version": "0.42.3",
+            "entry_sha256": "7d244f799cc43110ce874fb19bac62131fb14a864aef433897f29680f29256f7",
+            "distribution_metadata_sha256": "7a58223be2bd95f4bcc1fa7c16546d4147e1b8ab4b7fa0a00a47f542d75ae4e2"
+          },
+          "pyarrow": {
+            "installed_version": "25.0.1",
+            "loaded": true,
+            "actual_version": "25.0.1",
+            "entry_sha256": "04ef85e330eb3cda057b5f4f8e9c06891536bf06d7b26341d392153ecaa861e2",
+            "distribution_metadata_sha256": "12ed8d0988a6f7153fec923ee47b7fc1d6134463a86b1b89fa36f24c250163ff"
+          },
+          "tensorflow": {
+            "installed_version": "2.21.0",
+            "loaded": false,
+            "actual_version": null,
+            "entry_sha256": "db1e3500e6470e14dd70b8d1e0c376c1112b0d030de51f6cfe77155d8c5ecadd",
+            "distribution_metadata_sha256": "33f160692d5fd9690b644f5fa6a6cd05b3d5732f26c30ff1b8b6841b4cf2c04f"
+          },
+          "numpy": {
+            "installed_version": "2.4.6",
+            "loaded": true,
+            "actual_version": "2.4.6",
+            "entry_sha256": "92a46f791e453926d3292af2582b89995a289475f0eaaea71a949823200b838a",
+            "distribution_metadata_sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0"
+          }
+        },
+        "sdk_reference_required": true,
+        "inter_op_threads": 1,
+        "native_exclusion_verified": true,
+        "runtime_controls_scope": "requested process controls, not observed framework pool sizes",
+        "scope": "core SDK and declared dependency root entries, not complete packages, optional plugins or function definitions",
+        "native_origin_verified_here": false,
+        "whole_sdk_equivalence_verified": false,
+        "full_function_accepted": false
+      },
+      "cases": [
+        {
+          "id": "tests.compat.test_historical_qml_namespace_execution::test_shot_copies_alias_is_used_by_the_real_shot_vector",
+          "status": "passed"
+        },
+        {
+          "id": "tests.compat.test_historical_qml_namespace_execution::test_tracker_alias_records_a_real_qnode_execution",
+          "status": "passed"
+        },
+        {
+          "id": "tests.device_capabilities_contracts.test_live_device_discovery::test_tracker_export_is_the_registry_device_tracker_and_counts_real_work[default.mixed]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.device_capabilities_contracts.test_live_device_discovery::test_tracker_export_is_the_registry_device_tracker_and_counts_real_work[default.qubit]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_adjoint_uses_public_orbital_metadata_without_mutating_the_word_key[FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_adjoint_uses_public_orbital_metadata_without_mutating_the_word_key[FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[128-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[128-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[True-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_copy_and_every_pickle_protocol_serialize_the_word_not_a_mutated_orbital[True-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_binding_has_the_public_concrete_type_and_call_signature[FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_binding_has_the_public_concrete_type_and_call_signature[FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[0-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[0-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1000000000000000000000000000000-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[1000000000000000000000000000000-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[127-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[127-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[128-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[128-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[67-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[67-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[False-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[False-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[True-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_metadata_and_both_adjoint_types_preserve_the_exact_orbital[True-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-1-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-1-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-3-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[-3-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[0.0-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[0.0-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[1j-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[1j-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2.5-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[2.5-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[None-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[None-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital10-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital10-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital7-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital7-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital8-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital8-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital9-FermiA-FermiC--]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_factor_refuses_unsupported_orbital_values_with_the_original_error[orbital9-FermiC-FermiA-+]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_ladder_products_and_reversed_actions_match_independent_complex_fock_matrices[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-bravyi_kitaev]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-jordan_wigner]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.15-parity_transform]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-bravyi_kitaev]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-jordan_wigner]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_public_number_operator_reaches_a_named_wire_and_actual_circuit[0.41-parity_transform]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_symbolic_products_keep_wide_orbital_labels_without_a_dense_matrix",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qchem.test_public_fermi_ladders::test_zero_power_is_the_empty_word_with_an_identity_execution[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_copy_and_roundtrip_have_distinct_source_ownership_contracts",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_parameter_view_exposes_the_live_matrix_owner_not_the_constructor_buffer",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.mixed-authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.mixed-roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.qubit-authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_composite_source_contract::test_real_complex_sum_members_keep_parameter_coordinates_and_execution[default.qubit-roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[classical_shadow]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[density_matrix]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[shadow_expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[state]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_computational_basis_flag_comes_from_actual_measurement_kind_and_observable[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_method_argument_names_match_actual_public_positional_and_keyword_calls",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_basis_sampling_does_not_advertise_computational_basis[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[classical_shadow]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[density_matrix]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[shadow_expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[state]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_observable_views_preserve_exact_observable_or_measurement_objects[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_operation_wire_order_and_total_wire_count_do_not_sort_or_include_unobserved_labels",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_parameter_information_uses_actual_source_owners_and_circuit_positions",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[copy]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[deepcopy]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[pickle4]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_sequence_parameter_aliases_and_real_complex_arrays_survive_owned_roundtrip[pickle5]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[counts]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[expval]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[probs]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[sample]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_terminal_mid_circuit_record_queries_retain_the_actual_public_basis_flag[var]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[-3]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[0_0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[0_1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[1.2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_script_sequence_protocol::test_trainable_operation_lookup_returns_actual_owner_and_public_argument_address[index8]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_authored_fixed_product_keeps_the_observable_owner_and_no_synthetic_parameter",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_computational_basis_flag_agrees_with_actual_finite_shot_query[False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_computational_basis_flag_agrees_with_actual_finite_shot_query[True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_num_wires_counts_public_operands_not_declared_but_unused_work_slots",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_op_wires_uses_control_and_target_order_without_work_or_measurement_wires",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[None]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[state1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_parameter_views_keep_broadcast_and_complex_observable_members[state2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_wire_and_observable_views_drive_entangled_measurements[authored]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_tape_view_contract::test_wire_and_observable_views_drive_entangled_measurements[roundtrip]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.qml.test_public_wire_workspaces::test_public_wire_count_keeps_workspace_available_to_controlled_execution",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_extra_positional_parameters_are_still_rejected",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[False-False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[False-True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[True-False]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_public_queries_keep_occurrences_while_ignoring_auxiliary_keywords[True-True]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_parameter_query_protocol::test_selected_arrays_drive_compiled_measurements_and_remain_live_after_sorted_rebinding",
+          "status": "passed"
+        },
+        {
+          "id": "tests.script_output_contracts.test_public_script_observable_overlap::test_controlled_entanglement_and_multiwire_observable_occurrences",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-I-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-X-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Y-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations0-Z-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-I-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-X-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Y-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-I]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-X]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-Y]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_on_word_and_plain_mapping_measures_phase_not_wire_sort_order[locations1-Z-Z]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_commutation_uses_stored_support_and_not_a_pauli_sentence_tensor_product",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_pauli_sentence_operation_executes_independent_real_observable[default.mixed]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_pauli_sentence_operation_executes_independent_real_observable[default.qubit]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc0]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc1]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc2]",
+          "status": "passed"
+        },
+        {
+          "id": "tests.shared_pauli_contracts.test_pennylane_pauli::test_word_representation_is_a_fresh_owned_sentence_with_original_wires[desc3]",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}
