@@ -1,13 +1,12 @@
 import { domains, directions } from "../framework/data.js";
 import { resources, engineeringReviewDownload, resourceHref } from "../framework/resources.js?observer=20261119-review";
-import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename } from "./model.js?manifest=contracts254-native303-2750019a-20261204";
+import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename, frozenStrictCount, contractTotals } from "./model.js?manifest=contract-history-20261220";
 import { verifiedJSON, verifiedEvidence } from "./transport.js?http=range-budget-20261217";
 import { snapshotDownload } from "./snapshot-download.js?observer=bundle-20261205";
 import { scheduleIconLibrary } from "../icon-library.js";
 import { restoreMigrationPool } from "./migration-pool.js?observer=delivery-20261123";
 import { archiveDescriptor } from "./history.js?observer=delivery-20261123";
 import { historyIndexReference, historyIndexSpanFormat, restoreHistoryIndex } from "./history-index.js?observer=spans-20261127";
-import { frozenStrictCount } from "./model.js?manifest=contracts254-native303-2750019a-20261204";
 
 const root = document.querySelector("#engineering-app");
 const params = new URLSearchParams(location.search);
@@ -43,13 +42,36 @@ function publishedAcceptance() {
   if (!/^\d+$/.test(currentLocalNative || "") || !Number.isSafeInteger(native) ||
       !/^[a-f0-9]{64}$/.test(localSource || "") || !Number.isFinite(Date.parse(recordedAt)) ||
       !/^\.\/src\/progress\/data\/core-update-[a-z0-9-]+\.json(?:\.gz)?$/.test(report || "")) return null;
-  return { native, source: localSource, recordedAt, report };
+  const data = note.querySelector("script[data-contract-history]")?.textContent;
+  let totals = null;
+  if (data) {
+    try {
+      totals = contractTotals(JSON.parse(data), localSource, native);
+    } catch {
+      // An invalid archive cannot replace the independent current-source count.
+    }
+    const download = note.querySelector("[data-contract-ids]");
+    if (totals && download) {
+      download.href = URL.createObjectURL(new Blob([data], { type: "application/json" }));
+      download.hidden = false;
+    }
+  }
+  return { native, source: localSource, recordedAt, report, totals };
 }
 function acceptanceMetric() {
   const label = t("已按完整合同验收", "Full-contract accepted");
   if (!observedAcceptance) return `<div data-overview-acceptance><small>${label}</small><strong>--</strong><span>${t("当前验收摘要不可用", "Current acceptance summary unavailable")}</span></div>`;
-  const { native, source, recordedAt, report } = observedAcceptance;
+  const { native, source, recordedAt, report, totals } = observedAcceptance;
   const stale = isStale(recordedAt);
+  if (totals) {
+    const title = t("累计完整验收（跨版本去重）", "Accepted across versions (distinct)");
+    const split = t(`当前版本 ${fmt(native)} · 仅历史版本 ${fmt(totals.historicalOnly)}`,
+      `Current ${fmt(native)} · Earlier only ${fmt(totals.historicalOnly)}`);
+    return `<div data-overview-acceptance data-acceptance-source="${esc(source)}" data-stale="${stale}">
+      <small>${title}</small><strong data-cumulative-count>${fmt(totals.cumulative)}</strong>
+      <span data-current-count="${native}">${split}</span>
+      <span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download>${stale ? t("验收摘要已过期", "Stale summary") : t("验收摘要", "Summary")}</a></span></div>`;
+  }
   const note = stale ? t("本地冻结合同 · 摘要已过期", "Local frozen contracts · stale summary") : t("本地冻结合同", "Local frozen contracts");
   return `<div data-overview-acceptance data-acceptance-source="${esc(source)}" data-stale="${stale}"><small>${label}</small><strong>${fmt(native)}</strong><span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download>${note}</a></span></div>`;
 }

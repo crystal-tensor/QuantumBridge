@@ -16,6 +16,24 @@ export function filterRows(rows, filters) {
     (!query || `${row.name} ${row.signature || ""} ${row.file || ""} ${(row.exposures || []).join(" ")}`.toLowerCase().includes(query)));
 }
 export const isStale = (generatedAt, now = Date.now()) => now - Date.parse(generatedAt) > 12 * 3600000;
+export function contractTotals(history, source, currentCount) {
+  const fingerprint = /^[0-9a-f]{64}$/;
+  const groups = history?.by_fingerprint;
+  if (history?.current_fingerprint !== source || !fingerprint.test(source) ||
+      !fingerprint.test(history.review_index_sha256) || !Array.isArray(groups?.[source])) return null;
+  const all = new Set();
+  for (const [key, ids] of Object.entries(groups)) {
+    if (!fingerprint.test(key) || !Array.isArray(ids)) return null;
+    for (const id of ids) {
+      if (typeof id !== "string" || !id.startsWith("quantumbridge.") || /\s/.test(id)) return null;
+      all.add(id);
+    }
+  }
+  const current = new Set(groups[source]).size;
+  if (current !== currentCount || current !== history.current_native_ids ||
+      all.size !== history.distinct_native_ids || all.size - current !== history.historical_only_ids) return null;
+  return { cumulative: all.size, current, historicalOnly: all.size - current };
+}
 export function fullContractReview(row, fingerprint) {
   const review = row.review;
   return row.status === "implemented" && review?.status === "implemented" &&
