@@ -34,6 +34,18 @@ export function contractTotals(history, source, currentCount) {
       all.size !== history.distinct_native_ids || all.size - current !== history.historical_only_ids) return null;
   return { cumulative: all.size, current, historicalOnly: all.size - current };
 }
+export function matchesContractSummary(report, history, recordedAt, targetCount) {
+  const totals = contractTotals(history, report?.source_fingerprint, report?.current_native_contracts);
+  return Boolean(totals && report.schema === 1 &&
+    Number.isFinite(Date.parse(recordedAt)) && report.recorded_at === recordedAt &&
+    report.review_index_sha256 === history.review_index_sha256 &&
+    report.contract_history?.cumulative === totals.cumulative &&
+    report.contract_history.historical_only === totals.historicalOnly &&
+    Number.isSafeInteger(targetCount) && targetCount >= 0 && report.current_frozen_target_entries === targetCount &&
+    Array.isArray(report.modules) && report.modules.length > 0 &&
+    report.modules.every(m => Number.isSafeInteger(m?.current_complete_contracts) && m.current_complete_contracts >= 0) &&
+    report.modules.reduce((sum, m) => sum + m.current_complete_contracts, 0) === targetCount);
+}
 export function fullContractReview(row, fingerprint) {
   const review = row.review;
   return row.status === "implemented" && review?.status === "implemented" &&

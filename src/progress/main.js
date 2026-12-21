@@ -1,6 +1,6 @@
 import { domains, directions } from "../framework/data.js";
 import { resources, engineeringReviewDownload, resourceHref } from "../framework/resources.js?observer=20261119-review";
-import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename, frozenStrictCount, contractTotals } from "./model.js?manifest=contract-history-20261220";
+import { statuses, statusNames, countStatuses, filterRows, aggregate, isStale, verificationWindow, currentVerification, pendingIntegration, approvedMigrations, abnormalObservations, originalChildFollowup, decodeDataset, restoreManifest, fullContractReview, functionEvidenceFilename, frozenStrictCount, contractTotals, matchesContractSummary } from "./model.js?manifest=contract-summary-20261220";
 import { verifiedJSON, verifiedEvidence } from "./transport.js?http=range-budget-20261217";
 import { snapshotDownload } from "./snapshot-download.js?observer=bundle-20261205";
 import { scheduleIconLibrary } from "../icon-library.js";
@@ -35,18 +35,27 @@ function publishedAcceptance() {
   const note = document.querySelector(".publication-note");
   const summary = note?.querySelector("[data-current-local-native][data-local-source]");
   const recordedAt = note?.querySelector("time[datetime]")?.getAttribute("datetime");
-  const report = note?.querySelector("[data-current-acceptance-report][download]")?.getAttribute("href");
-  const { currentLocalNative, localSource } = summary?.dataset || {};
+  const link = note?.querySelector("[data-current-acceptance-report][download]");
+  let report = link?.getAttribute("href");
+  const { currentLocalNative, currentLocalTarget, localSource } = summary?.dataset || {};
   // The historical manifest lists target entries, not current Native contracts.
   const native = Number(currentLocalNative);
-  if (!/^\d+$/.test(currentLocalNative || "") || !Number.isSafeInteger(native) ||
+  if (!link || !/^\d+$/.test(currentLocalNative || "") || !Number.isSafeInteger(native) ||
       !/^[a-f0-9]{64}$/.test(localSource || "") || !Number.isFinite(Date.parse(recordedAt)) ||
-      !/^\.\/src\/progress\/data\/core-update-[a-z0-9-]+\.json(?:\.gz)?$/.test(report || "")) return null;
+      (report !== null && !/^\.\/src\/progress\/data\/core-update-[a-z0-9-]+\.json(?:\.gz)?$/.test(report))) return null;
   const data = note.querySelector("script[data-contract-history]")?.textContent;
   let totals = null;
   if (data) {
     try {
-      totals = contractTotals(JSON.parse(data), localSource, native);
+      const history = JSON.parse(data);
+      totals = contractTotals(history, localSource, native);
+      if (totals && report === null) {
+        const embedded = note.querySelector("script[type='application/json'][data-contract-report]")?.textContent;
+        if (!embedded || !matchesContractSummary(JSON.parse(embedded), history, recordedAt, Number(currentLocalTarget))) return null;
+        report = URL.createObjectURL(new Blob([embedded], { type: "application/json" }));
+        link.href = report;
+        link.hidden = false;
+      }
     } catch {
       // An invalid archive cannot replace the independent current-source count.
     }
@@ -56,7 +65,7 @@ function publishedAcceptance() {
       download.hidden = false;
     }
   }
-  return { native, source: localSource, recordedAt, report, totals };
+  return report ? { native, source: localSource, recordedAt, report, totals } : null;
 }
 function acceptanceMetric() {
   const label = t("已按完整合同验收", "Full-contract accepted");
@@ -70,7 +79,7 @@ function acceptanceMetric() {
     return `<div data-overview-acceptance data-acceptance-source="${esc(source)}" data-stale="${stale}">
       <small>${title}</small><strong data-cumulative-count>${fmt(totals.cumulative)}</strong>
       <span data-current-count="${native}">${split}</span>
-      <span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download>${stale ? t("验收摘要已过期", "Stale summary") : t("验收摘要", "Summary")}</a></span></div>`;
+      <span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download="${report.startsWith("blob:") ? "quantumbridge-acceptance.json" : ""}">${stale ? t("验收摘要已过期", "Stale summary") : t("验收摘要", "Summary")}</a></span></div>`;
   }
   const note = stale ? t("本地冻结合同 · 摘要已过期", "Local frozen contracts · stale summary") : t("本地冻结合同", "Local frozen contracts");
   return `<div data-overview-acceptance data-acceptance-source="${esc(source)}" data-stale="${stale}"><small>${label}</small><strong>${fmt(native)}</strong><span><a href="${esc(report)}" title="${esc(date(recordedAt))}" download>${note}</a></span></div>`;
